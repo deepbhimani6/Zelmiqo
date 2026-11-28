@@ -413,6 +413,59 @@
       z-index: 99999;
       display: none;
     }
+    .default-icons-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      background: linear-gradient(135deg, #fcfaf3 0%, #ffffff 100%);
+      border: 1px solid rgba(201, 162, 75, 0.4);
+      border-radius: 8px;
+      padding: 8px 12px;
+      margin-bottom: 10px;
+    }
+    .default-icons-bar .icons-bar-label {
+      font-size: 10px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      color: #927125;
+      margin-right: 4px;
+      flex-shrink: 0;
+    }
+    .icon-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 6px;
+      padding: 4px 9px;
+      font-size: 11px;
+      color: #0d1c2a;
+      box-shadow: 0 1px 2px rgba(13, 28, 42, 0.04);
+    }
+    .icon-chip img {
+      width: 18px;
+      height: 18px;
+      object-fit: contain;
+      flex-shrink: 0;
+    }
+    .icon-chip .icon-meta {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.2;
+    }
+    .icon-chip .icon-item-title {
+      font-weight: 700;
+      color: #0d1c2a;
+      font-size: 11px;
+    }
+    .icon-chip .icon-search-key {
+      font-size: 10px;
+      color: #64748b;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
   </style>
 </head>
 <body>
@@ -591,9 +644,13 @@
               <div class="old-tag">Live Site Existing Content:</div>
               <div class="old-text">• All devices in one place<br>• Clean desk, no cable mess<br>• Phone upright while charging<br>• Built-in watch stand</div>
             </div>
+            <div class="default-icons-bar">
+              <span class="icons-bar-label">Icons (default-icons):</span>
+              <span class="icon-chip" title="default-icons/image (31).png -&gt; ri-typhoon-line"><img src="../assets/default-icons/typhoon.png" alt="ri-typhoon-line"><span class="icon-meta"><span class="icon-item-title">65kPa Safe Vacuum Extraction</span><span class="icon-search-key">ri-typhoon-line</span></span></span><span class="icon-chip" title="default-icons/image (46).png -&gt; ri-tv-2-line"><img src="../assets/default-icons/tv_screen.png" alt="ri-tv-2-line"><span class="icon-meta"><span class="icon-item-title">Smart HD LED Power Display</span><span class="icon-search-key">ri-tv-2-line</span></span></span><span class="icon-chip" title="default-icons/image (46).png -&gt; ri-equalizer-line"><img src="../assets/default-icons/equalizer.png" alt="ri-equalizer-line"><span class="icon-meta"><span class="icon-item-title">5 Adjustable Suction Levels</span><span class="icon-search-key">ri-equalizer-line</span></span></span><span class="icon-chip" title="default-icons/image (30).png -&gt; ri-sparkling-line"><img src="../assets/default-icons/sparkles.png" alt="ri-sparkling-line"><span class="icon-meta"><span class="icon-item-title">4 Interchangeable Beauty Probes</span><span class="icon-search-key">ri-sparkling-line</span></span></span>
+            </div>
             <div class="copy-box">
               <div class="content-preview" id="hero-bullets-en">• 🌪️ 65kPa Safe Vacuum Extraction
-• 💡 Smart HD LED Power Display
+• 🖥️ Smart HD LED Power Display
 • 🎚️ 5 Adjustable Suction Levels
 • 💎 4 Interchangeable Beauty Probes</div>
               <div class="copy-btn-bar">
@@ -602,7 +659,7 @@
             </div>
             <div class="copy-box">
               <div class="content-preview arabic" id="hero-bullets-ar">• 🌪️ قوة شفط دقيقة وآمنة حتى 65 كيلو باسكال
-• 💡 شاشة LED رقمية لعرض المستوى والبطارية
+• 🖥️ شاشة LED رقمية لعرض المستوى والبطارية
 • 🎚️ 5 مستويات تناسب البشرة الحساسة والدهنية
 • 💎 4 رؤوس مختلفة تناسب زوايا الأنف والوجه</div>
               <div class="copy-btn-bar">
@@ -824,6 +881,10 @@
               <div class="old-tag">Live Site Existing Content:</div>
               <div class="old-text">Fast & Free Delivery | 100% Money Back Guarantee | Safe Checkout</div>
             </div>
+            <div class="default-icons-bar">
+              <span class="icons-bar-label">Icons (default-icons):</span>
+              <span class="icon-chip" title="default-icons/image (24).png -&gt; ri-truck-line"><img src="../assets/default-icons/truck.png" alt="ri-truck-line"><span class="icon-meta"><span class="icon-item-title">Fast 7–8 Days Delivery</span><span class="icon-search-key">ri-truck-line</span></span></span><span class="icon-chip" title="default-icons/image (40).png -&gt; ri-shield-check-line"><img src="../assets/default-icons/shield_check.png" alt="ri-shield-check-line"><span class="icon-meta"><span class="icon-item-title">7-Day Golden Guarantee</span><span class="icon-search-key">ri-shield-check-line</span></span></span><span class="icon-chip" title="default-icons/image (20).png -&gt; ri-bank-card-line"><img src="../assets/default-icons/bank_card.png" alt="ri-bank-card-line"><span class="icon-meta"><span class="icon-item-title">Secure Mada &amp; Apple Pay</span><span class="icon-search-key">ri-bank-card-line</span></span></span>
+            </div>
             <div class="copy-box">
               <div class="content-preview" id="twocol-cards-en">Card 1: 🚚 Fast 7–8 Days Delivery
 Card 2: 🛡️ 7-Day Golden Guarantee
@@ -901,6 +962,10 @@ Card 3: 💳 Secure Mada & Apple Pay</div>
               <div class="old-tag">Live Site Existing Content:</div>
               <div class="old-text">Charges Three Devices<br>Phone, AirPods and Apple Watch together in one dock</div>
             </div>
+            <div class="default-icons-bar">
+              <span class="icons-bar-label">Icon (default-icons):</span>
+              <span class="icon-chip" title="default-icons/image (46).png -&gt; ri-equalizer-line"><img src="../assets/default-icons/equalizer.png" alt="ri-equalizer-line"><span class="icon-meta"><span class="icon-item-title">5 Power Suction Levels</span><span class="icon-search-key">ri-equalizer-line</span></span></span>
+            </div>
             <div class="copy-box">
               <div class="content-preview" id="center-b1-en">5 Power Suction Levels<br>Customized intensity from gentle sensitive care to stubborn pore clearing.</div>
               <div class="copy-btn-bar">
@@ -927,6 +992,10 @@ Card 3: 💳 Secure Mada & Apple Pay</div>
             <div class="old-content-box">
               <div class="old-tag">Live Site Existing Content:</div>
               <div class="old-text">Upright Phone Stand<br>Keep your screen visible while charging</div>
+            </div>
+            <div class="default-icons-bar">
+              <span class="icons-bar-label">Icon (default-icons):</span>
+              <span class="icon-chip" title="default-icons/image (31).png -&gt; ri-focus-3-line"><img src="../assets/default-icons/target.png" alt="ri-focus-3-line"><span class="icon-meta"><span class="icon-item-title">4 Ergonomic Probe Heads</span><span class="icon-search-key">ri-focus-3-line</span></span></span>
             </div>
             <div class="copy-box">
               <div class="content-preview" id="center-b2-en">4 Ergonomic Probe Heads<br>Interchangeable shapes target corners of the nose, cheeks, and forehead.</div>
@@ -955,6 +1024,10 @@ Card 3: 💳 Secure Mada & Apple Pay</div>
               <div class="old-tag">Live Site Existing Content:</div>
               <div class="old-text">Charges Phone Upright<br>Keep screen visible for notifications, calls, and videos.</div>
             </div>
+            <div class="default-icons-bar">
+              <span class="icons-bar-label">Icon (default-icons):</span>
+              <span class="icon-chip" title="default-icons/image (46).png -&gt; ri-tv-2-line"><img src="../assets/default-icons/tv_screen.png" alt="ri-tv-2-line"><span class="icon-meta"><span class="icon-item-title">Crystal Clear LED Screen</span><span class="icon-search-key">ri-tv-2-line</span></span></span>
+            </div>
             <div class="copy-box">
               <div class="content-preview" id="center-b3-en">Crystal Clear LED Screen<br>Instantly displays selected power level and remaining battery percentage.</div>
               <div class="copy-btn-bar">
@@ -981,6 +1054,10 @@ Card 3: 💳 Secure Mada & Apple Pay</div>
             <div class="old-content-box">
               <div class="old-tag">Live Site Existing Content:</div>
               <div class="old-text">Dedicated AirPods Slot<br>A secure charging area keeps earouds stored and ready.</div>
+            </div>
+            <div class="default-icons-bar">
+              <span class="icons-bar-label">Icon (default-icons):</span>
+              <span class="icon-chip" title="default-icons/image (44).png -&gt; ri-battery-2-charge-line"><img src="../assets/default-icons/battery_charge.png" alt="ri-battery-2-charge-line"><span class="icon-meta"><span class="icon-item-title">USB Rechargeable Freedom</span><span class="icon-search-key">ri-battery-2-charge-line</span></span></span>
             </div>
             <div class="copy-box">
               <div class="content-preview" id="center-b4-en">USB Rechargeable Freedom<br>Long-lasting lithium battery delivers over 120 minutes of continuous runtime.</div>
@@ -1055,6 +1132,10 @@ Card 3: 💳 Secure Mada & Apple Pay</div>
               <div class="old-tag">Live Site Existing Content:</div>
               <div class="old-text">Less Cable Clutter<br>One dock helps keep multiple charging cables off your desk.</div>
             </div>
+            <div class="default-icons-bar">
+              <span class="icons-bar-label">Icon (default-icons):</span>
+              <span class="icon-chip" title="default-icons/image (54).png -&gt; ri-eraser-line"><img src="../assets/default-icons/eraser.png" alt="ri-eraser-line"><span class="icon-meta"><span class="icon-item-title">Clear Clogged Pores</span><span class="icon-search-key">ri-eraser-line</span></span></span>
+            </div>
             <div class="copy-box">
               <div class="content-preview" id="grid-b1-en">Clear Clogged Pores<br>Extracts oxidized black sebum and debris for a refined complexion.</div>
               <div class="copy-btn-bar">
@@ -1081,6 +1162,10 @@ Card 3: 💳 Secure Mada & Apple Pay</div>
             <div class="old-content-box">
               <div class="old-tag">Live Site Existing Content:</div>
               <div class="old-text">Phone Stays Visible<br>Keep your screen angled toward you so incoming messages, calls, and alarms are easy to see.</div>
+            </div>
+            <div class="default-icons-bar">
+              <span class="icons-bar-label">Icon (default-icons):</span>
+              <span class="icon-chip" title="default-icons/image (38).png -&gt; ri-eye-line"><img src="../assets/default-icons/eye.png" alt="ri-eye-line"><span class="icon-meta"><span class="icon-item-title">Minimizes Visible Pore Size</span><span class="icon-search-key">ri-eye-line</span></span></span>
             </div>
             <div class="copy-box">
               <div class="content-preview" id="grid-b2-en">Minimizes Visible Pore Size<br>Clean pores naturally contract, creating a tighter, smoother appearance.</div>
@@ -1109,6 +1194,10 @@ Card 3: 💳 Secure Mada & Apple Pay</div>
               <div class="old-tag">Live Site Existing Content:</div>
               <div class="old-text">Everything in One Place<br>Charge your everyday essentials in a single, dedicated location instead of spreading them around the room.</div>
             </div>
+            <div class="default-icons-bar">
+              <span class="icons-bar-label">Icon (default-icons):</span>
+              <span class="icon-chip" title="default-icons/image (55).png -&gt; ri-magic-line"><img src="../assets/default-icons/magic_wand.png" alt="ri-magic-line"><span class="icon-meta"><span class="icon-item-title">Flawless Makeup Application</span><span class="icon-search-key">ri-magic-line</span></span></span>
+            </div>
             <div class="copy-box">
               <div class="content-preview" id="grid-b3-en">Flawless Makeup Application<br>Eliminates bumpy texture on the nose and chin for silky smooth foundation.</div>
               <div class="copy-btn-bar">
@@ -1135,6 +1224,10 @@ Card 3: 💳 Secure Mada & Apple Pay</div>
             <div class="old-content-box">
               <div class="old-tag">Live Site Existing Content:</div>
               <div class="old-text">Cleaner Bedside Setup<br>Create a neat, distraction-free charging station on your nightstand without tangled cords.</div>
+            </div>
+            <div class="default-icons-bar">
+              <span class="icons-bar-label">Icon (default-icons):</span>
+              <span class="icon-chip" title="default-icons/image (40).png -&gt; ri-shield-check-line"><img src="../assets/default-icons/shield_check.png" alt="ri-shield-check-line"><span class="icon-meta"><span class="icon-item-title">Safe for Delicate Skin</span><span class="icon-search-key">ri-shield-check-line</span></span></span>
             </div>
             <div class="copy-box">
               <div class="content-preview" id="grid-b4-en">Safe for Delicate Skin<br>Smooth probe edges glide comfortably without scratching or scarring.</div>
@@ -1289,6 +1382,10 @@ Row 5: 🚚 Fast KSA Delivery | Zelmiqo (✓ Fast 7–8 days across Saudi Arabia
             <div class="old-content-box">
               <div class="old-tag">Live Site Existing Content:</div>
               <div class="old-text">Privacy Protected | Trusted Quality Guarantee | Fast Worldwide Shipping | Secure Global Delivery</div>
+            </div>
+            <div class="default-icons-bar">
+              <span class="icons-bar-label">Icons (default-icons):</span>
+              <span class="icon-chip" title="default-icons/image (24).png -&gt; ri-truck-line"><img src="../assets/default-icons/truck.png" alt="ri-truck-line"><span class="icon-meta"><span class="icon-item-title">Fast 7–8 Days Delivery Across Saudi Arabia</span><span class="icon-search-key">ri-truck-line</span></span></span><span class="icon-chip" title="default-icons/image (40).png -&gt; ri-shield-check-line"><img src="../assets/default-icons/shield_check.png" alt="ri-shield-check-line"><span class="icon-meta"><span class="icon-item-title">7-Day Golden Guarantee</span><span class="icon-search-key">ri-shield-check-line</span></span></span><span class="icon-chip" title="default-icons/image (20).png -&gt; ri-bank-card-line"><img src="../assets/default-icons/bank_card.png" alt="ri-bank-card-line"><span class="icon-meta"><span class="icon-item-title">Mada, Apple Pay, Visa &amp; Mastercard Accepted</span><span class="icon-search-key">ri-bank-card-line</span></span></span><span class="icon-chip" title="default-icons/image (39).png -&gt; ri-lock-line"><img src="../assets/default-icons/lock.png" alt="ri-lock-line"><span class="icon-meta"><span class="icon-item-title">Privacy Protected &amp; Encrypted Checkout</span><span class="icon-search-key">ri-lock-line</span></span></span>
             </div>
             <div class="copy-box">
               <div class="content-preview" id="marquee-text-en">🚚 Fast 7–8 Days Delivery Across Saudi Arabia • 🛡️ 7-Day Golden Guarantee • 💳 Mada, Apple Pay, Visa & Mastercard Accepted • 🔒 Privacy Protected & Encrypted Checkout</div>
