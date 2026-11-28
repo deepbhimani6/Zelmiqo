@@ -52,7 +52,7 @@ new english content: 🚚 Free Express Delivery Across Saudi Arabia on Orders Ov
 new arabic content: 🚚 شحن سريع ومجاني لكافة مدن المملكة للطلبات فوق 199 ر.س • توصيل سريع خلال 7–8 أيام • تسوق الآن
 
 Rotating Marquee Option (Multi-Value Proposition):
-new english content: 🌍 Global Lifestyle Innovations | ⚡️ Fast 7–8 Days Delivery in KSA | 💳 Safe Checkout: Mada, Apple Pay & COD | 🚚 Free Shipping Over SAR 199
+new english content: 🌍 Global Lifestyle Innovations | ⚡️ Fast 7–8 Days Delivery in KSA | 💳 Safe Checkout: Mada, Apple Pay, Visa & Mastercard | 🚚 Free Shipping Over SAR 199
 new arabic content: 🌍 ابتكارات ذكية عالمية | ⚡️ توصيل سريع خلال 7–8 أيام لمدن المملكة | 💳 دفع آمن عبر مدى وأبل باي | 🚚 شحن مجاني للطلبات فوق 199 ر.س
 ```
 
@@ -130,11 +130,11 @@ Trust & Compliance Footer Ribbon:
 new english content: • Commercial Certification: Registered & Certified Saudi E-Commerce Entity (CR No. 1010XXXXXX • Saudi Business Center / Maroof Verified).
 • Tax Compliance: 100% Registered & VAT-Compliant (VAT Reg. 310XXXXXXXX0003 • 15% KSA VAT Included).
 • Golden Guarantee: 7-Day Direct Replacement & 1-Year Official Hardware Warranty.
-• Accepted Payment Gateways: Mada, Apple Pay, Visa, Mastercard, and Cash on Delivery (COD).
+• Accepted Payment Gateways: Mada, Apple Pay, Visa, and Mastercard.
 new arabic content: • التوثيق التجاري: كيان تجارة إلكترونية مسجل ومعتمد بالمملكة (سجل تجاري رقم: 1010XXXXXX • موثق لدى المركز السعودي للأعمال ومنصة معروف).
 • الامتثال الضريبي: مسجل رسمياً وخاضع لضريبة القيمة المضافة (الرقم الضريبي: 310XXXXXXXX0003 • الأسعار شاملة 15% ضريبة القيمة المضافة).
 • الضمان الذهبي: استبدال فوري خلال 7 أيام وضمان صيانة معتمد لمدة عام كامل.
-• بوابات الدفع المعتمدة: بطاقات مدى البنكية، أبل باي، فيزا، ماستركارد، والدفع نقداً عند الاستلام.
+• بوابات الدفع المعتمدة: بطاقات مدى البنكية، أبل باي، فيزا، وماستركارد.
 
 Footer Columns Navigation (أقسام وروابط الفوتر):
 Column 1: Customer Care (خدمة العملاء والمساعدة):

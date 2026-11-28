@@ -6,12 +6,12 @@
 - **Meta Title** (HTML `<title>` tag):
   `3-in-1 Fast Charging Dock for Phone, AirPods & Apple Watch | Zelmiqo® KSA`
 - **Meta Description** (HTML `<meta name="description">`):
-  `Eliminate cable clutter with the 3-in-1 Fast Charging Dock. Simultaneously powers your iPhone, Apple Watch, and AirPods on one sleek dock. Fast 7–8 days delivery across Saudi Arabia with Mada, Apple Pay & Cash on Delivery.`
+  `Eliminate cable clutter with the 3-in-1 Fast Charging Dock. Simultaneously powers your iPhone, Apple Watch, and AirPods on one sleek dock. Fast 7–8 days delivery across Saudi Arabia with Mada, Apple Pay, Visa & Mastercard.`
 - **Meta Keywords** (HTML `<meta name="keywords">`):
   `3 in 1 wireless charging dock saudi arabia, fast charging station riyadh, iphone apple watch airpods stand, wireless charger ksa 7-8 days delivery, mada apple pay charger`
 - **Open Graph / Social Media Tags**:
   - `og:title`: `3-in-1 Fast Charging Dock for Phone, AirPods & Apple Watch | Zelmiqo® KSA`
-  - `og:description`: `Eliminate cable clutter with the 3-in-1 Fast Charging Dock. Simultaneously powers your iPhone, Apple Watch, and AirPods on one sleek dock. Fast 7–8 days delivery across Saudi Arabia with Mada, Apple Pay & Cash on Delivery.`
+  - `og:description`: `Eliminate cable clutter with the 3-in-1 Fast Charging Dock. Simultaneously powers your iPhone, Apple Watch, and AirPods on one sleek dock. Fast 7–8 days delivery across Saudi Arabia with Mada, Apple Pay, Visa & Mastercard.`
   - `og:type`: `product`
   - `og:price:amount`: `129.00`
   - `og:price:currency`: `SAR`
@@ -81,7 +81,7 @@ Social Proof & Trust Badges:
 
 Pricing & Flexible Payment Display:
 • Retail Price: SAR 129.00 (Inclusive of 15% VAT)
-• Payment Badge: Secure checkout via Mada, Apple Pay, Visa, Mastercard & COD
+• Payment Badge: Secure checkout via Mada, Apple Pay, Visa & Mastercard
 
 Buy Box CTAs:
 • Primary CTA: Add to Bag — Fast 7–8 Days Delivery
@@ -97,7 +97,7 @@ Value Proposition Ribbon (Directly Below Buy Box):
 • 🚚 Fast Domestic Shipping: Fast 7–8 days delivery across all Saudi provinces.
 • 🛡️ Golden 7-Day Guarantee: 100% Free Doorstep Replacement for any manufacturing defects.
 • ⚡️ 1-Year Comprehensive Warranty: Full internal coil and electrical surge protection.
-• 💵 Cash on Delivery Available: Pay upon arrival with zero prepayment pressure.
+• 🔒 Bank-Grade Encryption: 100% SSL-protected digital transactions.
 
 Color & Inventory Selection:
 • Color Finishes: Matte Obsidian Black (Most Popular) | Arctic Pearl White
@@ -125,7 +125,7 @@ Consolidate your Apple & Qi-compatible ecosystem into one architecturally refine
 
 عرض السعر وخيارات الدفع:
 • السعر الإجمالي: 129.00 ر.س (شامل ضريبة القيمة المضافة 15%)
-• شارة الدفع الآمن: دفع إلكتروني آمن عبر مدى، أبل باي، فيزا، ماستركارد، أو الدفع عند الاستلام
+• شارة الدفع الآمن: دفع إلكتروني آمن عبر مدى، أبل باي، فيزا، وماستركارد
 
 أزرار صندوق الشراء (CTAs):
 • الزر الأساسي: أضف إلى السلة — توصيل سريع خلال 7–8 أيام
@@ -141,7 +141,7 @@ Consolidate your Apple & Qi-compatible ecosystem into one architecturally refine
 • 🚚 توصيل سريع وموثوق: توصيل خلال 7–8 أيام لكافة مناطق ومدن المملكة.
 • 🛡️ الضمان الذهبي 7 أيام: استبدال فوري مجاني من باب منزلك عند وجود أي عيب مصنعي.
 • ⚡️ ضمان صيانة معتمد لمدة عام: حماية شاملة للدوائر الكهربائية وملفات الشحن اللاسلكي.
-• 💵 الدفع عند الاستلام متاح: تسوق باطمئنان وادفع نقداً عند استلام شحنتك.
+• 🔒 تشفير بنكي متكامل: حماية إلكترونية 100% لكافة مدفوعاتك.
 
 خيارات الألوان والمخزون:
 • الألوان المتوفرة: أسود مطفي فاخر (الأكثر طلباً) | أبيض لؤلؤي أنيق
@@ -249,7 +249,7 @@ ALL-IN-ONE POWER HUB<br>Streamline Your Daily Charging Routine<br>Keep your phon
 3 Concise Trust Cards:
 • Card 1: 🚚 Fast 7–8 Days KSA Delivery
 • Card 2: 🛡️ 7-Day Golden Guarantee
-• Card 3: 💳 100% Secure Mada Checkout
+• Card 3: 💳 Secure Mada, Apple Pay, Visa & Mastercard
 ```
 
 ### New Authentic Gulf Arabic Copy (فصحى تسويقية سعودية راقية)
@@ -260,7 +260,7 @@ ALL-IN-ONE POWER HUB<br>Streamline Your Daily Charging Routine<br>Keep your phon
 3 بطاقات ثقة وضمان موجزة:
 • البطاقة 1: 🚚 توصيل سريع خلال 7–8 أيام
 • البطاقة 2: 🛡️ الضمان الذهبي 7 أيام
-• البطاقة 3: 💳 دفع آمن 100% عبر مدى
+• البطاقة 3: 💳 دفع آمن بمدى، أبل باي، فيزا وماستركارد
 ```
 
 ### 🛠️ FatherShops CMS Admin Location & Advice:
@@ -387,14 +387,14 @@ Section Header:
 ENGINEERED QUALITY BENCHMARK<br>Why Zelmiqo Outperforms Generic Chargers<br>Featuring dual 15W fast coils, active heat management, and reliable 7–8 days delivery across Saudi Arabia.
 
 Secure Payments Ribbon:
-🔒 100% Certified Safe Saudi Payments: Mada • Apple Pay • Visa • Mastercard • Cash on Delivery
+🔒 100% Certified Safe Saudi Payments: Mada • Apple Pay • Visa • Mastercard
 
 Comparison Table Matrix:
 • Row 1: ⚡️ 15W Qi Fast Charging | Zelmiqo (✓ Dual Orientation) | Generic Chargers (✕ Slow 7.5W single coil)
 • Row 2: 🛡️ Smart Heat Management | Zelmiqo (✓ Safe in Saudi Heat) | Generic Chargers (✕ Overheats phone battery)
 • Row 3: 📱 5mm Case Penetration | Zelmiqo (✓ Charges through cases) | Generic Chargers (✕ Fails on thick cases)
 • Row 4: 🚚 Fast KSA Delivery | Zelmiqo (✓ Fast 7–8 Days + 1-Year Warranty) | Generic Chargers (✕ 3–4 weeks untracked, no warranty)
-• Row 5: 💳 Certified Local Payment | Zelmiqo (✓ Mada, Apple Pay & COD) | Generic Chargers (✕ Credit card only)
+• Row 5: 💳 Certified Local Payment | Zelmiqo (✓ Mada, Apple Pay, Visa & MC) | Generic Chargers (✕ Limited payment support)
 ```
 
 ### New Authentic Gulf Arabic Copy (فصحى تسويقية سعودية راقية)
@@ -403,14 +403,14 @@ Comparison Table Matrix:
 معيار الجودة والأمان المتطور<br>لماذا تتفوق منصة زيلميكو على الشواحن العادية؟<br>ملفات شحن مزدوجة 15 واط، نظام حماية حرارية ذكي، وتوصيل سريع وموثوق خلال 7–8 أيام لكافة مدن المملكة.
 
 شريط الدفع الآمن بالمملكة:
-🔒 بوابات دفع آمنة ومعتمدة في المملكة: مدى • أبل باي • فيزا • ماستركارد • الدفع عند الاستلام
+🔒 بوابات دفع آمنة ومعتمدة في المملكة: مدى • أبل باي • فيزا • ماستركارد
 
 جدول المقارنة الذكي:
 • الصف 1: ⚡️ شحن لاسلكي سريع 15 واط | منصة زيلميكو (✓ ملفات شحن مزدوجة) | الشواحن التجارية (✕ شحن بطيء 7.5 واط)
 • الصف 2: 🛡️ حماية حرارية ذكية | منصة زيلميكو (✓ آمنة في صيف المملكة) | الشواحن التجارية (✕ تحبس الحرارة وتتلف البطارية)
 • الصف 3: 📱 شحن عبر كفرات الحماية | منصة زيلميكو (✓ يدعم الكفرات حتى 5 ملم) | الشواحن التجارية (✕ يفشل مع الكفرات العادية)
 • الصف 4: 🚚 توصيل سريع بالمملكة | منصة زيلميكو (✓ توصيل سريع 7-8 أيام وضمان عام) | الشواحن التجارية (✕ انتظار أسابيع بلا تتبع أو ضمان)
-• الصف 5: 💳 طرق دفع سعودية معتمدة | منصة زيلميكو (✓ مدى، أبل باي، الدفع عند الاستلام) | الشواحن التجارية (✕ بطاقة ائتمان فقط)
+• الصف 5: 💳 طرق دفع سعودية معتمدة | منصة زيلميكو (✓ مدى، أبل باي، فيزا وماستركارد) | الشواحن التجارية (✕ خيارات دفع محدودة)
 ```
 
 ### 🛠️ FatherShops CMS Admin Location & Advice:
@@ -432,13 +432,13 @@ Comparison Table Matrix:
 ### New International English Copy (Luxury D2C • High-Converting)
 ```text
 Continuous Trust Ribbon:
-🚚 Fast 7–8 Days Delivery Across Saudi Arabia • 🛡️ 7-Day Golden Guarantee • 💳 Safe Checkout: Mada, Apple Pay & COD • 🔒 100% Secure Mada Checkout
+🚚 Fast 7–8 Days Delivery Across Saudi Arabia • 🛡️ 7-Day Golden Guarantee • 💳 Mada, Apple Pay, Visa & Mastercard Accepted • 🔒 Privacy Protected & Encrypted Checkout
 ```
 
 ### New Authentic Gulf Arabic Copy (فصحى تسويقية سعودية راقية)
 ```text
 شريط الثقة المستمر:
-🚚 توصيل سريع خلال 7–8 أيام لكافة مدن المملكة • 🛡️ الضمان الذهبي 7 أيام • 💳 دفع آمن عبر مدى وأبل باي • 🔒 دفع آمن 100% عبر مدى
+🚚 توصيل سريع خلال 7–8 أيام لكافة مدن المملكة • 🛡️ الضمان الذهبي 7 أيام • 💳 نقبل مدى، أبل باي، فيزا وماستركارد • 🔒 خصوصية محمية ودفع إلكتروني مشفّر
 ```
 
 ### 🛠️ FatherShops CMS Admin Location & Advice:
@@ -543,13 +543,13 @@ Select 3 More Items
 ### New International English Copy (Luxury D2C • High-Converting)
 ```text
 Section Header:
-COMPLETE YOUR SETUP<br>Smart Essentials Frequently Paired Together<br>Enhance your everyday tech ecosystem with complementary fast-charging accessories—delivered across Saudi Arabia in 7–8 days.
+MORE TO EXPLORE<br>You May Also Like<br>Smart lifestyle essentials designed for your everyday comfort—delivered in 7–8 days across Saudi Arabia.
 ```
 
 ### New Authentic Gulf Arabic Copy (فصحى تسويقية سعودية راقية)
 ```text
 العنوان التمهيدي والرئيسي:
-أكمل منظومة أجهزتك الذكية<br>ملحقات شحن مثالية يفضل شراؤها معاً<br>ارتقِ بتجربتك اليومية مع إكسسوارات شحن ذكية وسريعة — تصلك إلى باب منزلك في المملكة خلال 7–8 أيام.
+المزيد لتستكشفه<br>منتجات مختارة قد تنال إعجابك<br>ابتكارات وإكسسوارات ذكية مصممة لراحتك اليومية — مع توصيل خلال 7–8 أيام لكافة مدن المملكة.
 ```
 
 ### 🛠️ FatherShops CMS Admin Location & Advice:

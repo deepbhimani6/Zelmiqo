@@ -3,7 +3,7 @@
 > **Brand**: Zelmiqo (زيلميكو) — International Smart Living & Lifestyle Tech  
 > **Regional Launch Market**: Kingdom of Saudi Arabia (المملكة العربية السعودية)  
 > **Currency**: Saudi Riyal (SAR / ر.س)  
-> **Payment Partners**: Mada (مدى), Apple Pay, Visa, Mastercard, Cash on Delivery (الدفع عند الاستلام)  
+> **Payment Partners**: Mada (مدى), Apple Pay, Visa, Mastercard  
 > **Regional Logistics**: SMSA Express, Aramex, Redbox, SPL (سبل)  
 > **Content Directory**: [`/Users/shunyavkashminim2/Downloads/Test/new-content/`](file:///Users/shunyavkashminim2/Downloads/Test/new-content)  
 > **Image Asset Directory**: [`/Users/shunyavkashminim2/Downloads/Test/images/`](file:///Users/shunyavkashminim2/Downloads/Test/images)
@@ -14,7 +14,7 @@
 
 This content architecture strikes the ultimate sweet spot requested for Zelmiqo:
 1. **Global Brand Authority**: Positioned as an international direct-to-consumer technology & lifestyle house (comparable in tone to Dyson, Apple, and Anker), emphasizing world-class engineering, precision craftsmanship, and minimalist luxury.
-2. **Dedicated Saudi Regional Fulfillment**: Caters directly to Saudi shoppers by providing local regional warehouses in KSA, fast 7–8 days delivery across all Saudi provinces, secure checkout via Mada and Apple Pay, and Cash on Delivery.
+2. **Dedicated Saudi Regional Fulfillment**: Caters directly to Saudi shoppers by providing local regional warehouses in KSA, fast 7–8 days delivery across all Saudi provinces, and secure checkout via Mada, Apple Pay, Visa, and Mastercard.
 3. **Saudi Cultural & Practical Fit**: Solves specific regional challenges with elegance:
    - Surviving 45°C–50°C summer heat in Riyadh, Mecca, Medina, and the Eastern Province.
    - High-end vehicle cabin and leather seat UV thermal protection.
@@ -32,7 +32,7 @@ This content architecture strikes the ultimate sweet spot requested for Zelmiqo:
 - [`00_HOME_PAGE.md`](file:///Users/shunyavkashminim2/Downloads/Test/new-content/00_HOME_PAGE.md) — Hero banner, trust pillars, featured collections, Saudi testimonials, and global/local FAQ.
 - [`01_CATALOG_PRODUCTS_LISTING.md`](file:///Users/shunyavkashminim2/Downloads/Test/new-content/01_CATALOG_PRODUCTS_LISTING.md) — Catalog header, collection filters, international quality badges, and SAR price tags.
 - [`22_PAGE_ABOUT_US.md`](file:///Users/shunyavkashminim2/Downloads/Test/new-content/22_PAGE_ABOUT_US.md) — Global brand manifesto, testing standards, and dedicated Saudi regional vision.
-- [`23_PAGE_DELIVERY_AND_SHIPPING.md`](file:///Users/shunyavkashminim2/Downloads/Test/new-content/23_PAGE_DELIVERY_AND_SHIPPING.md) — Local KSA dispatch timelines, Aramex/SMSA/Redbox networks, and COD terms.
+- [`23_PAGE_DELIVERY_AND_SHIPPING.md`](file:///Users/shunyavkashminim2/Downloads/Test/new-content/23_PAGE_DELIVERY_AND_SHIPPING.md) — Local KSA dispatch timelines, Aramex/SMSA/Redbox networks, and fulfillment workflows.
 - [`24_PAGE_WARRANTY_AND_RETURNS.md`](file:///Users/shunyavkashminim2/Downloads/Test/new-content/24_PAGE_WARRANTY_AND_RETURNS.md) — 7-day Golden Guarantee, free return shipping for defects, and 1-year electronics warranty.
 - [`25_PAGE_CONTACT_US.md`](file:///Users/shunyavkashminim2/Downloads/Test/new-content/25_PAGE_CONTACT_US.md) — VIP WhatsApp concierge (+966), bilingual support, and Riyadh operations center.
 - [`26_PAGE_PRIVACY_AND_TERMS.md`](file:///Users/shunyavkashminim2/Downloads/Test/new-content/26_PAGE_PRIVACY_AND_TERMS.md) — Saudi E-Commerce Law & Personal Data Protection Law (PDPL) compliance.

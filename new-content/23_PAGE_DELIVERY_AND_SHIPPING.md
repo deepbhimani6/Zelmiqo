@@ -6,12 +6,12 @@
 - **Meta Title** (HTML `<title>` tag):
   `Shipping & Delivery Across Saudi Arabia | Zelmiqo® Domestic Logistics`
 - **Meta Description** (HTML `<meta name="description">`):
-  `Fast domestic delivery in 7–8 days across Riyadh, Jeddah, and all Saudi provinces via SMSA, Aramex & Redbox. Free shipping on orders over SAR 199. Cash on Delivery available.`
+  `Fast domestic delivery in 7–8 days across Riyadh, Jeddah, and all Saudi provinces via SMSA, Aramex & Redbox. Free shipping on orders over SAR 199. Secure Mada, Apple Pay, Visa & Mastercard checkout.`
 - **Meta Keywords** (HTML `<meta name="keywords">`):
-  `zelmiqo shipping policy, fast delivery riyadh jeddah, smsa aramex ksa tracking, free shipping saudi arabia, cash on delivery electronics`
+  `zelmiqo shipping policy, fast delivery riyadh jeddah, smsa aramex ksa tracking, free shipping saudi arabia, mada apple pay visa mastercard`
 - **Open Graph / Social Media Tags**:
   - `og:title`: `Shipping & Delivery Across Saudi Arabia | Zelmiqo® Domestic Logistics`
-  - `og:description`: `Fast domestic delivery in 7–8 days across Riyadh, Jeddah, and all Saudi provinces via SMSA, Aramex & Redbox. Free shipping on orders over SAR 199. Cash on Delivery available.`
+  - `og:description`: `Fast domestic delivery in 7–8 days across Riyadh, Jeddah, and all Saudi provinces via SMSA, Aramex & Redbox. Free shipping on orders over SAR 199. Secure Mada, Apple Pay, Visa & Mastercard checkout.`
   - `og:type`: `website`
   - `og:locale`: `en_US` (Alternate: `ar_SA`)
 
@@ -19,12 +19,12 @@
 - **عنوان الصفحة (Meta Title)**:
   `الشحن والتوصيل لكافة مدن المملكة | التوصيل المحلي السريع من زيلميكو®`
 - **وصف الصفحة (Meta Description)**:
-  `شحن وتوصيل محلي سريع خلال 7–8 أيام في الرياض وجدة وكافة مدن ومحافظات المملكة عبر سمسا وأرامكس وريدبوكس. شحن مجاني للطلبات فوق 199 ر.س والدفع عند الاستلام متاح.`
+  `شحن وتوصيل محلي سريع خلال 7–8 أيام في الرياض وجدة وكافة مدن ومحافظات المملكة عبر سمسا وأرامكس وريدبوكس. شحن مجاني للطلبات فوق 199 ر.س ودفع آمن عبر مدى، أبل باي، فيزا وماستركارد.`
 - **الكلمات المفتاحية (Meta Keywords)**:
-  `شحن وتوصيل السعودية, مدة توصيل زيلميكو, شحن سمسا أرامكس الرياض, شحن مجاني للمشتريات, الدفع عند الاستلام متاح`
+  `شحن وتوصيل السعودية, مدة توصيل زيلميكو, شحن سمسا أرامكس الرياض, شحن مجاني للمشتريات, دفع مدى أبل باي فيزا ماستركارد`
 - **وسوم التواصل الاجتماعي (Open Graph Tags)**:
   - `og:title`: `الشحن والتوصيل لكافة مدن المملكة | التوصيل المحلي السريع من زيلميكو®`
-  - `og:description`: `شحن وتوصيل محلي سريع خلال 7–8 أيام في الرياض وجدة وكافة مدن ومحافظات المملكة عبر سمسا وأرامكس وريدبوكس. شحن مجاني للطلبات فوق 199 ر.س والدفع عند الاستلام متاح.`
+  - `og:description`: `شحن وتوصيل محلي سريع خلال 7–8 أيام في الرياض وجدة وكافة مدن ومحافظات المملكة عبر سمسا وأرامكس وريدبوكس. شحن مجاني للطلبات فوق 199 ر.س ودفع آمن عبر مدى، أبل باي، فيزا وماستركارد.`
   - `og:type`: `website`
   - `og:locale`: `ar_SA` (Alternate: `en_US`)
 ---
@@ -93,11 +93,11 @@ new english content: Fast-Track Fulfillment: Fast 7–8 Days Delivery
 new arabic content: معالجة فورية وتجهيز فائق: توصيل خلال 7–8 أيام
 
 Processing Standards:
-new english content: 1. Electronic Verification: Immediate order validation and automated payment confirmation via Mada, Apple Pay, Visa, Mastercard, or COD.
+new english content: 1. Electronic Verification: Immediate order validation and automated payment confirmation via Mada, Apple Pay, Visa, and Mastercard.
 2. Premium White-Glove Quality Inspection: Verification of device seals, battery safety standards, and factory serial numbers.
 3. Reinforced Thermal Packaging: Custom padded packaging designed to safeguard sensitive electronics against summer ambient temperatures.
 4. Express Courier Handover: Daily scheduled pickups from our Riyadh warehouse ensuring fast 7–8 days nationwide delivery.
-new arabic content: 1. توثيق إلكتروني فوري: تأكيد الطلب فوراً واعتماد عمليات الدفع عبر مدى، أبل باي، فيزا، ماستركارد، أو الدفع عند الاستلام.
+new arabic content: 1. توثيق إلكتروني فوري: تأكيد الطلب فوراً واعتماد عمليات الدفع عبر مدى، أبل باي، فيزا، وماستركارد.
 2. فحص الجودة الشامل: مراجعة سلامة الأختام الأصلية، معايير أمان البطاريات، ومطابقة الأرقام التسلسلية.
 3. تغليف حراري معزز: عبوات شحن فاخرة ومبطنة تحمي الأجهزة الإلكترونية الحساسة من درجات الحرارة المرتفعة أثناء النقل.
 4. تسليم سريع لشركات الشحن: تسليم منتظم للشحنات من مستودعات الرياض لتصلك خلال 7–8 أيام.
@@ -134,10 +134,8 @@ new arabic content: • الرياض، جدة، الدمام، والخبر: ت�
 
 Shipping Rates & Promotions:
 new english content: • 🚚 Free Express Domestic Delivery: Free shipping on all orders over SAR 199 (Standard delivery SAR 19 for orders below SAR 199). Fast 7–8 days delivery from Riyadh.
-• 💵 Cash on Delivery (COD): Available across all major Saudi cities with a nominal courier handling fee of SAR 15.
 • 💳 Electronic Payments (Mada, Apple Pay, Visa, Mastercard): 100% Free processing with zero additional fees.
 new arabic content: • 🚚 شحن محلي سريع ومجاني: شحن مجاني لكافة الطلبات بقيمة 199 ر.س أو أكثر (رسوم شحن رمزية 19 ر.س للطلبات الأقل من ذلك). توصيل سريع خلال 7–8 أيام من مستودعات الرياض.
-• 💵 خدمة الدفع عند الاستلام (COD): متاحة في كافة المدن الرئيسية بالمملكة برسم خدمة رمزي لشركة الشحن بقيمة 15 ر.س فقط.
 • 💳 الدفع الإلكتروني (مدى، أبل باي، فيزا، ماستركارد): مجاني 100% وبدون أي رسوم إضافية.
 ```
 

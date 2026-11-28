@@ -194,7 +194,7 @@ r36s-retro-handheld-game-console-3-5-ipsscreen-64g-15000-games-pocket
 <h2>✨ Timeless Nostalgia. Pure Entertainment.</h2>
 <p><strong>Play &bull; Save &bull; Relive &bull; Travel &bull; Enjoy</strong></p>
 <p>Bring the timeless excitement of arcade classics and childhood memories into your pocket with the <strong>Zelmiqo R36S Retro Handheld Game Console</strong>.</p>
-<p><strong>Fast 7–8 days delivery across Saudi Arabia, 7-day Golden Guarantee, and secure Mada, Apple Pay & COD checkout.</strong></p>
+<p><strong>Fast 7–8 days delivery across Saudi Arabia, 7-day Golden Guarantee, and secure Mada, Apple Pay, Visa & Mastercard checkout.</strong></p>
 ```
 
 ---
@@ -289,4 +289,4 @@ r36s-retro-handheld-game-console-3-5-ipsscreen-64g-15000-games-pocket
 <h2>✨ ذكريات لا تُنسى. ترفيه لا ينتهي.</h2>
 <p><strong>العب &bull; احفظ &bull; استرجع ذكرياتك &bull; سافر &bull; استمتع</strong></p>
 <p>اجعل أوقات فراغك وسفرك عامرة بالحماس مع <strong>جهاز ألعاب الطيبين المحمول R36S من زيلميكو</strong>.</p>
-<p><strong>توصيل سريع خلال 7–8 أيام لكافة مدن المملكة، الضمان الذهبي لمدة 7 أيام، ودفع آمن عبر مدى وأبل باي والدفع عند الاستلام.</strong></p>
+<p><strong>توصيل سريع خلال 7–8 أيام لكافة مدن المملكة، الضمان الذهبي لمدة 7 أيام، ودفع آمن عبر مدى، أبل باي، فيزا وماستركارد.</strong></p>

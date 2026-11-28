@@ -6,12 +6,12 @@
 - **Meta Title** (HTML `<title>` tag):
   `Zelmiqo® | Global Smart Living & Innovation • Now in Saudi Arabia`
 - **Meta Description** (HTML `<meta name="description">`):
-  `Shop world-class smart living gadgets, personal cooling tech, and luxury wellness. Fast 7–8 days delivery across Saudi Arabia. Safe checkout via Mada, Apple Pay & COD.`
+  `Shop world-class smart living gadgets, personal cooling tech, and luxury wellness. Fast 7–8 days delivery across Saudi Arabia. Safe checkout via Mada, Apple Pay, Visa & Mastercard.`
 - **Meta Keywords** (HTML `<meta name="keywords">`):
   `zelmiqo, smart lifestyle gadgets, wearable cooling fan, wireless charger stand, car interior care, saudi arabia online shopping, mada apple pay ksa`
 - **Open Graph / Social Media Tags**:
   - `og:title`: `Zelmiqo® | Global Smart Living & Innovation • Now in Saudi Arabia`
-  - `og:description`: `Shop world-class smart living gadgets, personal cooling tech, and luxury wellness. Fast 7–8 days delivery across Saudi Arabia. Safe checkout via Mada, Apple Pay & COD.`
+  - `og:description`: `Shop world-class smart living gadgets, personal cooling tech, and luxury wellness. Fast 7–8 days delivery across Saudi Arabia. Safe checkout via Mada, Apple Pay, Visa & Mastercard.`
   - `og:type`: `website`
   - `og:locale`: `en_US` (Alternate: `ar_SA`)
 
@@ -19,12 +19,12 @@
 - **عنوان الصفحة (Meta Title)**:
   `زيلميكو® | ابتكارات ذكية عالمية لرفاهية استثنائية • متوفرة في السعودية`
 - **وصف الصفحة (Meta Description)**:
-  `اكتشف أحدث الأجهزة الذكية، حلول التبريد الصيفي، ومنتجات العناية بالمنزل والسيارة من زيلميكو. شحن محلي سريع لكافة مدن المملكة، ودفع آمن عبر مدى وأبل باي والدفع عند الاستلام.`
+  `اكتشف أحدث الأجهزة الذكية، حلول التبريد الصيفي، ومنتجات العناية بالمنزل والسيارة من زيلميكو. شحن محلي سريع لكافة مدن المملكة، ودفع آمن عبر مدى، أبل باي، فيزا وماستركارد.`
 - **الكلمات المفتاحية (Meta Keywords)**:
-  `زيلميكو, متجر إلكتروني سعودي, أجهزة ذكية منزلية, مراوح تبريد صيفية, شواحن لاسلكية, مستلزمات سيارات فاخرة, دفع عند الاستلام الرياض جدة`
+  `زيلميكو, متجر إلكتروني سعودي, أجهزة ذكية منزلية, مراوح تبريد صيفية, شواحن لاسلكية, مستلزمات سيارات فاخرة, شحن سريع الرياض جدة`
 - **وسوم التواصل الاجتماعي (Open Graph Tags)**:
   - `og:title`: `زيلميكو® | ابتكارات ذكية عالمية لرفاهية استثنائية • متوفرة في السعودية`
-  - `og:description`: `اكتشف أحدث الأجهزة الذكية، حلول التبريد الصيفي، ومنتجات العناية بالمنزل والسيارة من زيلميكو. شحن محلي سريع لكافة مدن المملكة، ودفع آمن عبر مدى وأبل باي والدفع عند الاستلام.`
+  - `og:description`: `اكتشف أحدث الأجهزة الذكية، حلول التبريد الصيفي، ومنتجات العناية بالمنزل والسيارة من زيلميكو. شحن محلي سريع لكافة مدن المملكة، ودفع آمن عبر مدى، أبل باي، فيزا وماستركارد.`
   - `og:type`: `website`
   - `og:locale`: `ar_SA` (Alternate: `en_US`)
 ---
@@ -99,8 +99,8 @@ new english content: 🛡️ Golden 7-Day Replacement Guarantee: Complete peace 
 new arabic content: 🛡️ الضمان الذهبي والاستبدال السهل: تسوق بثقة تامة مع ضمان الاستبدال الفوري خلال 7 أيام وضمان شامل لمدة عام كامل.
 
 Pillar 3: Safe & Certified Checkout:
-new english content: 💳 Certified Secure Payments: Pay securely via Mada, Apple Pay, Cash on Delivery, and Visa/Mastercard with bank-grade encryption.
-new arabic content: 💳 دفع إلكتروني آمن ومعتمد: ادفع بأمان تام عبر مدى، أبل باي، الدفع عند الاستلام، فيزا، أو ماستركارد.
+new english content: 💳 Certified Secure Payments: Pay securely via Mada, Apple Pay, Visa, and Mastercard with bank-grade encryption.
+new arabic content: 💳 دفع إلكتروني آمن ومعتمد: ادفع بأمان تام عبر مدى، أبل باي، فيزا، أو ماستركارد.
 ```
 
 ---
@@ -242,12 +242,12 @@ new english content: 🛡️ Golden 7-Day Replacement Guarantee
 new arabic content: 🛡️ الضمان الذهبي للاستبدال الفوري خلال 7 أيام
 
 Item 3: Certified Payments:
-new english content: 💳 Safe Checkout with Mada, Apple Pay & Cash on Delivery
-new arabic content: 💳 دفع آمن عبر مدى، أبل باي، والدفع عند الاستلام
+new english content: 💳 Mada, Apple Pay, Visa & Mastercard Accepted
+new arabic content: 💳 نقبل مدى، أبل باي، فيزا وماستركارد
 
-Item 4: Certified Checkout:
-new english content: 🔒 100% Certified Safe Checkout with Mada & Apple Pay
-new arabic content: 🔒 دفع آمن وموثق 100% عبر مدى وأبل باي
+Item 4: Privacy & Encryption:
+new english content: 🔒 Privacy Protected & Encrypted Checkout
+new arabic content: 🔒 خصوصية محمية ودفع إلكتروني مشفّر
 
 Item 5: VIP Concierge:
 new english content: 💬 Bilingual VIP Concierge Support on WhatsApp (+966)

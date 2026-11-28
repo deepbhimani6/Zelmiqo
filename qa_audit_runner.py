@@ -122,7 +122,6 @@ KSA_VALUE_PROPS = {
     'Mada Payment / مدى': [r'Mada', r'مدى'],
     'Apple Pay / أبل باي': [r'Apple Pay', r'أبل باي'],
     '7-Day Golden Guarantee / الضمان الذهبي': [r'Golden Guarantee', r'الضمان الذهبي', r'7-Day', r'7\s*أيام'],
-    'Cash on Delivery / الدفع عند الاستلام': [r'Cash on Delivery', r'COD', r'الدفع عند الاستلام'],
     'SAR Currency / ر.س': [r'SAR', r'ر\.س']
 }
 

@@ -76,7 +76,7 @@ Social Proof & Scarcity Badges:
 Pricing & Flexible Payment Display:
 • Special Promotional Price: SAR 89.00 (Includes 15% VAT)
 • Original Price: SAR 149.00 (Save 40% — Limited Summer Heatwave Discount)
-• Payment Badge: Secure checkout via Mada, Apple Pay, Visa, Mastercard & COD
+• Payment Badge: Secure checkout via Mada, Apple Pay, Visa & Mastercard
 
 Buy Box CTAs:
 • Primary CTA: Add to Bag — Free Shipping on Orders Over SAR 199
@@ -86,7 +86,7 @@ Value Proposition Ribbon (Directly Below Buy Box):
 • 🚚 Fast Domestic Shipping: Free delivery over SAR 199 across all Saudi provinces (Riyadh & Jeddah in 7-8 days).
 • 🛡️ Golden 7-Day Guarantee: 100% Free Doorstep Replacement for any manufacturing defects.
 • ⚡️ 1-Year Comprehensive Warranty: Full internal turbine and lithium battery protection.
-• 💵 Cash on Delivery Available: Pay upon arrival with zero prepayment pressure.
+• 🔒 Bank-Grade Encryption: 100% SSL-protected digital transactions.
 
 Color & Inventory Selection:
 • Color Finishes: Polar White (Most Popular for Sun Reflection) | Midnight Obsidian Navy | Sage Mint Green
@@ -109,7 +109,7 @@ Beat the extreme 48°C Gulf summer heat with hands-free, whisper-quiet personal 
 عرض السعر وخيارات الدفع:
 • سعر العرض الصيفي الخاص: 89.00 ر.س (شامل ضريبة القيمة المضافة 15%)
 • السعر الأصلي السابق: 149.00 ر.س (وفّر 40% — عرض موجة حرارة الصيف لفترة محدودة)
-• شارة الدفع الآمن: دفع إلكتروني آمن عبر مدى، أبل باي، فيزا، ماستركارد، أو الدفع عند الاستلام
+• شارة الدفع الآمن: دفع إلكتروني آمن عبر مدى، أبل باي، فيزا، وماستركارد
 
 أزرار صندوق الشراء (CTAs):
 • الزر الأساسي: أضف إلى السلة — شحن مجاني للطلبات فوق 199 ر.س
@@ -119,7 +119,7 @@ Beat the extreme 48°C Gulf summer heat with hands-free, whisper-quiet personal 
 • 🚚 توصيل محلي سريع وموثوق: شحن مجاني للطلبات فوق 199 ر.س لكافة مدن المملكة (الرياض وجدة 7-8 أيام).
 • 🛡️ الضمان الذهبي 7 أيام: استبدال فوري مجاني من باب منزلك عند وجود أي عيب مصنعي.
 • ⚡️ ضمان صيانة معتمد لمدة عام: حماية شاملة للمحركات التوربينية وخلايا بطارية الليثيوم.
-• 💵 الدفع عند الاستلام متاح: تسوق باطمئنان وادفع نقداً عند استلام شحنتك.
+• 🔒 تشفير بنكي متكامل: حماية إلكترونية 100% لكافة مدفوعاتك.
 
 خيارات الألوان والمخزون:
 • الألوان المتوفرة: أبيض قطبي عاكس للشمس (الأكثر طلباً) | كحلي ليلي فاخر | أخضر نعناعي هادئ
@@ -481,7 +481,7 @@ Hook 2: 💇‍♀️ 100% Enclosed Hair-Safe Bladeless Turbines
 Hook 3: 💡 Real-Time Smart Digital LED Battery % Display
 Hook 4: ⚡️ Express 7-8 days Domestic Dispatch from Riyadh Hub
 Hook 5: 🛡️ Golden 7-Day Hassle-Free Direct Replacement Guarantee
-Hook 6: 💳 Safe Checkout via Mada, Apple Pay & COD
+Hook 6: 💳 Safe Checkout via Mada, Apple Pay, Visa & Mastercard
 ```
 
 ### New Authentic Gulf Arabic Copy (فصحى تسويقية سعودية راقية)
@@ -491,7 +491,7 @@ Hook 6: 💳 Safe Checkout via Mada, Apple Pay & COD
 الركيزة 3: 💡 شاشة رقمية LED ذكية تعرض النسبة المئوية الدقيقة لطاقة البطارية
 الركيزة 4: ⚡️ شحن محلي سريع من مستودعات الرياض خلال 7-8 أيام لكافة المناطق
 الركيزة 5: 🛡️ الضمان الذهبي للاستبدال الفوري خلال 7 أيام من باب منزلك مجاناً
-الركيزة 6: 💳 دفع إلكتروني آمن عبر مدى وأبل باي والدفع عند الاستلام
+الركيزة 6: 💳 دفع إلكتروني آمن عبر مدى، أبل باي، فيزا وماستركارد
 ```
 
 ### 🛠️ FatherShops CMS Admin Location & Advice:

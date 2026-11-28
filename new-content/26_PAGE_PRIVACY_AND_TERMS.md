@@ -63,8 +63,8 @@ new english content: Zelmiqo International Terms of Service & Digital Agreement
 new arabic content: الشروط والأحكام الرسمية لمتجر زيلميكو العالمي
 
 Agreement Framework:
-new english content: Welcome to Zelmiqo (زيلميكو). By accessing our official store, browsing products, or completing an order via card, Apple Pay, or Cash on Delivery, you enter into a binding consumer agreement governed by the Saudi E-Commerce Law and international digital commercial standards.
-new arabic content: أهلاً بكم في متجر زيلميكو (Zelmiqo). يمثل استخدامكم للموقع أو إتمام أي عملية شراء عبر البطاقات البنكية، أبل باي، أو الدفع عند الاستلام، موافقة قانونية ملزمة وفقاً لأحكام نظام التجارة الإلكترونية ولائحته التنفيذية المعمول بها في المملكة العربية السعودية والأنظمة الدولية ذات العلاقة.
+new english content: Welcome to Zelmiqo (زيلميكو). By accessing our official store, browsing products, or completing an order via Mada, Apple Pay, Visa, or Mastercard, you enter into a binding consumer agreement governed by the Saudi E-Commerce Law and international digital commercial standards.
+new arabic content: أهلاً بكم في متجر زيلميكو (Zelmiqo). يمثل استخدامكم للموقع أو إتمام أي عملية شراء عبر مدى، أبل باي، فيزا، أو ماستركارد، موافقة قانونية ملزمة وفقاً لأحكام نظام التجارة الإلكترونية ولائحته التنفيذية المعمول بها في المملكة العربية السعودية والأنظمة الدولية ذات العلاقة.
 ```
 
 ---
