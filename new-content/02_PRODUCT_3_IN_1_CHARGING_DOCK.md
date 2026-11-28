@@ -543,13 +543,13 @@ Select 3 More Items
 ### New International English Copy (Luxury D2C • High-Converting)
 ```text
 Section Header:
-MORE TO EXPLORE<br>You May Also Like<br>Smart lifestyle essentials designed for your everyday comfort—delivered in 7–8 days across Saudi Arabia.
+MORE TO EXPLORE<br>You May Also Like<br>Thoughtfully selected essentials for your everyday comfort and convenience.
 ```
 
 ### New Authentic Gulf Arabic Copy (فصحى تسويقية سعودية راقية)
 ```text
 العنوان التمهيدي والرئيسي:
-المزيد لتستكشفه<br>منتجات مختارة قد تنال إعجابك<br>ابتكارات وإكسسوارات ذكية مصممة لراحتك اليومية — مع توصيل خلال 7–8 أيام لكافة مدن المملكة.
+المزيد لتستكشفه<br>منتجات مختارة قد تنال إعجابك<br>ابتكارات وإكسسوارات مختارة بعناية لراحتك وسهولة استخدامك كل يوم.
 ```
 
 ### 🛠️ FatherShops CMS Admin Location & Advice:
