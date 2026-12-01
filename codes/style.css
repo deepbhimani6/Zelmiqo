@@ -136,6 +136,10 @@ input[name="captcha"] + img {
   pointer-events: auto !important;
 }
 
+.module-testimonials.testimonials-grid.tm-masonry .module-item {
+  display: block !important;
+}
+
 /* --------------------------------------------------------------------------------------------- */
 /* 3. Header & Navigation */
 header .header > * {
