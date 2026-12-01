@@ -23,6 +23,18 @@ html.route-product-product .zm-viewer {
   --fs-sticky-offset: 80px;
 }
 
+.product-blocks-default > [data-row="7"] .module-body.info_blocks > * {
+  width: calc(100% / 3 - 0.01px - 60px);
+}
+
+.product-blocks-default > [data-row="7"] .module-body.info_blocks > *:nth-child(3n + 1) {
+  width: calc(100% / 3 - 0.01px + 120px);
+}
+
+.product-blocks-default > [data-row="7"] .module-body.info_blocks > *:nth-child(3n + 1) .info-block {
+  justify-content: start;
+}
+
 .route-product-product .scroll-top {
   bottom: 10px !important;
   translate: none !important;
@@ -35,5 +47,15 @@ html.route-product-product .zm-viewer {
 
   .route-product-product:not(:has(.box-productbundles)) #WAButton.floating-wpp {
     bottom: 120px !important;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .product-blocks-default > [data-row="7"] .module-body.info_blocks > * {
+    width: calc(100% / 3 - 0.01px - 35px);
+  }
+
+  .product-blocks-default > [data-row="7"] .module-body.info_blocks > *:nth-child(3n + 1) {
+    width: calc(100% / 3 - 0.01px + 70px);
   }
 }
