@@ -1,0 +1,15 @@
+# Zelmiqo Store Workspace Agents & Rules (`Test` Folder Only)
+
+This workspace bundles three specialized custom subagents for every conversation in the `Test` repository (`Downloads/Test`), without affecting other folders:
+
+1. **`content_creator_agent`**: Bilingual English + Gulf Arabic e-commerce copywriter for product pages, policies, headers/footers, and FatherShops pasteable HTML.
+2. **`image_creation_agent`**: Visual screenshot annotator (`#e61919` 3px red bounding boxes + numbered pills) and icon cropper (`default-icons/` -> `new-content-html-pages/assets/default-icons/`).
+3. **`qa_testing_agent`**: End-to-end HTML/asset/copy validator and runner of `qa_audit_runner.py`.
+
+## Mandatory Store & Workflow Standards
+- **Delivery**: Strictly `7–8 days` across Saudi Arabia (never 24–48h or same-day).
+- **Payments**: `Mada`, `Apple Pay`, `Visa`, and `Mastercard` only — NO Tabby, Tamara, EMI, installments, or Cash on Delivery (`COD`).
+- **Support & Guarantees**: `7-Day Golden Guarantee`, `1-Year Hardware Warranty`, email `zelmiqo@gmail.com`, phone `+916359268709`.
+- **Visual System**: Navy `#0d1c2a` + Gold `#c9a24b` on crisp `#ffffff` surfaces.
+- **Verification**: Always run `python3 qa_audit_runner.py` after final edits and verify 100% pass across all 7 suites.
+- **Autonomy**: When task intent and workspace patterns are clear, decide cleanly from codebase evidence and complete execution without asking unnecessary follow-up questions.

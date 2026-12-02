@@ -1,0 +1,11 @@
+{
+  "name": "zelmiqo-store-agents",
+  "displayName": "Zelmiqo Store Agents",
+  "version": "1.0.0",
+  "description": "Workspace-scoped custom subagents (content_creator_agent, image_creation_agent, qa_testing_agent) and Zelmiqo Saudi Arabia e-commerce rules for the Test repository.",
+  "suggestedPrompts": [
+    "Update or draft bilingual EN + AR product copy using content_creator_agent",
+    "Annotate product screenshots with numbered red boxes using image_creation_agent",
+    "Audit workstation HTML pages, assets, and copy parity using qa_testing_agent"
+  ]
+}
