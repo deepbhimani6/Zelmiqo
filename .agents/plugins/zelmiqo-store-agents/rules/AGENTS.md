@@ -12,4 +12,5 @@ This workspace bundles three specialized custom subagents for every conversation
 - **Support & Guarantees**: `7-Day Golden Guarantee`, `1-Year Hardware Warranty`, email `zelmiqo@gmail.com`, phone `+916359268709`.
 - **Visual System**: Navy `#0d1c2a` + Gold `#c9a24b` on crisp `#ffffff` surfaces.
 - **Verification**: Always run `python3 qa_audit_runner.py` after final edits and verify 100% pass across all 7 suites.
+- **Auto-Push to GitHub**: Whenever any file in this repository is created, modified, or deleted during a chat, you MUST automatically stage (`git add -A`), commit with a clear descriptive message, and push to GitHub (`git push origin main`) before delivering your final reply—without waiting for the user to ask.
 - **Autonomy**: When task intent and workspace patterns are clear, decide cleanly from codebase evidence and complete execution without asking unnecessary follow-up questions.
