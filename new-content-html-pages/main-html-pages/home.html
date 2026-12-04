@@ -1,6 +1,5 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -20,20 +19,14 @@
       --red-accent: #e61919;
       --green: #10b981;
     }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
+    * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
       background: #f1f5f9;
       color: var(--text-main);
       line-height: 1.5;
     }
-
+    
     /* Top Header Bar */
     header.top-header {
       background: var(--primary);
@@ -46,22 +39,19 @@
       top: 0;
       z-index: 100;
       border-bottom: 2px solid var(--gold);
-      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
     }
-
     .brand-title {
       display: flex;
       align-items: center;
       gap: 12px;
     }
-
     .brand-title h1 {
       font-size: 20px;
       font-weight: 700;
       color: #fff;
       letter-spacing: 0.5px;
     }
-
     .brand-title .badge {
       background: var(--gold);
       color: var(--primary);
@@ -72,13 +62,11 @@
       text-transform: uppercase;
       letter-spacing: 0.5px;
     }
-
     .header-actions {
       display: flex;
       align-items: center;
       gap: 12px;
     }
-
     .hub-link-btn {
       background: #1e293b;
       color: var(--gold);
@@ -93,12 +81,10 @@
       gap: 6px;
       transition: all 0.2s;
     }
-
     .hub-link-btn:hover {
       background: var(--gold);
       color: var(--primary);
     }
-
     .header-tip {
       color: #94a3b8;
       font-size: 13px;
@@ -120,7 +106,6 @@
       flex-direction: column;
       overflow: hidden;
     }
-
     .visual-toolbar {
       background: #111e2e;
       padding: 10px 14px;
@@ -130,7 +115,6 @@
       border-bottom: 1px solid var(--border-dark);
       z-index: 10;
     }
-
     .visual-toolbar button {
       background: #0f172a;
       color: #94a3b8;
@@ -144,15 +128,13 @@
       outline: none;
       transition: all 0.2s;
     }
-
     .visual-toolbar button.active {
       background: var(--gold);
       color: var(--primary);
       border-color: var(--gold);
       font-weight: 800;
-      box-shadow: 0 0 10px rgba(212, 175, 55, 0.4);
+      box-shadow: 0 0 10px rgba(212,175,55,0.4);
     }
-
     .visual-content {
       flex: 1;
       overflow-y: auto;
@@ -161,25 +143,22 @@
       flex-direction: column;
       align-items: center;
     }
-
     .image-wrapper {
       position: relative;
       width: 100%;
       max-width: 900px;
-      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.5);
       border-radius: 8px;
       overflow: hidden;
       background: #000;
       margin-bottom: 16px;
     }
-
     .image-wrapper img {
       width: 100%;
       height: auto;
       display: block;
       border-radius: 8px;
     }
-
     .slider-hint-box {
       width: 100%;
       max-width: 900px;
@@ -190,7 +169,7 @@
       color: #cbd5e1;
       font-size: 13px;
       margin-top: 4px;
-      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
     }
 
     /* RIGHT PANE: Workstation Copy Cards */
@@ -215,7 +194,6 @@
       z-index: 50;
       border-bottom: 1px solid var(--border);
     }
-
     .section-nav-pills a {
       background: #fff;
       border: 1px solid #cbd5e1;
@@ -231,7 +209,6 @@
       outline: none;
       transition: all 0.2s;
     }
-
     .section-nav-pills a.active {
       background: var(--gold);
       color: var(--primary);
@@ -247,19 +224,16 @@
       border: 1px solid var(--border);
       border-radius: 10px;
       margin-bottom: 24px;
-      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+      box-shadow: 0 2px 8px rgba(0,0,0,0.04);
       transition: all 0.3s ease;
     }
-
     .content-card.highlight {
       border: 2px solid var(--gold);
       box-shadow: 0 0 22px rgba(212, 175, 55, 0.35);
     }
-
     .content-card:hover {
-      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+      box-shadow: 0 4px 16px rgba(0,0,0,0.08);
     }
-
     .card-header {
       background: #f1f5f9;
       padding: 12px 20px;
@@ -269,13 +243,11 @@
       justify-content: space-between;
       align-items: center;
     }
-
     .card-header-title {
       display: flex;
       align-items: center;
       gap: 10px;
     }
-
     .card-main-badge {
       background: var(--red-accent);
       color: #fff;
@@ -284,13 +256,11 @@
       padding: 3px 8px;
       border-radius: 4px;
     }
-
     .card-header h3 {
       font-size: 15px;
       font-weight: 700;
       color: var(--primary);
     }
-
     .section-admin-path {
       font-size: 11px;
       color: #64748b;
@@ -299,7 +269,6 @@
       border-radius: 4px;
       font-family: monospace;
     }
-
     .card-admin-tip {
       background: #f8fafc;
       border-left: 3px solid #3b82f6;
@@ -307,36 +276,30 @@
       font-size: 12px;
       color: #334155;
     }
-
     .card-body {
       padding: 16px 20px;
     }
-
     .field-row {
       margin-bottom: 18px;
       padding-bottom: 18px;
       border-bottom: 1px solid #f1f5f9;
     }
-
     .field-row:last-child {
       margin-bottom: 0;
       padding-bottom: 0;
       border-bottom: none;
     }
-
     .field-header {
       display: flex;
       justify-content: space-between;
       align-items: center;
       margin-bottom: 6px;
     }
-
     .field-title-wrap {
       display: flex;
       align-items: center;
       gap: 8px;
     }
-
     .field-callout-pill {
       background: var(--red-accent);
       color: #fff;
@@ -345,18 +308,15 @@
       padding: 2px 6px;
       border-radius: 4px;
     }
-
     .field-title-text {
       font-size: 13px;
       font-weight: 700;
       color: #0f172a;
     }
-
     .field-target-loc {
       font-size: 11px;
       color: #94a3b8;
     }
-
     .old-content-box {
       background: #fff5f5;
       border-left: 3px solid #f87171;
@@ -366,7 +326,6 @@
       margin-bottom: 8px;
       border-radius: 0 4px 4px 0;
     }
-
     .old-tag {
       font-size: 10px;
       font-weight: 800;
@@ -375,7 +334,6 @@
       margin-bottom: 2px;
       color: #b91c1c;
     }
-
     .old-text {
       font-size: 12px;
       color: #7f1d1d;
@@ -383,7 +341,6 @@
       word-break: break-word;
       line-height: 1.5;
     }
-
     .copy-box {
       background: #f8fafc;
       border: 1px solid var(--border);
@@ -392,11 +349,7 @@
       margin-bottom: 8px;
       position: relative;
     }
-
-    .copy-box:last-child {
-      margin-bottom: 0;
-    }
-
+    .copy-box:last-child { margin-bottom: 0; }
     .content-preview {
       font-size: 13px;
       color: #1e293b;
@@ -404,7 +357,6 @@
       word-break: break-word;
       line-height: 1.5;
     }
-
     .content-preview.arabic {
       direction: rtl;
       text-align: right;
@@ -417,13 +369,11 @@
       margin-top: 4px;
       border-radius: 4px;
     }
-
     .copy-btn-bar {
       display: flex;
       justify-content: flex-end;
       margin-top: 6px;
     }
-
     .copy-btn {
       background: #fff;
       color: var(--primary);
@@ -438,19 +388,16 @@
       gap: 4px;
       transition: all 0.2s;
     }
-
     .copy-btn:hover {
       background: var(--gold);
       color: var(--primary);
       border-color: var(--gold);
     }
-
     .copy-btn.copied {
       background: var(--green);
       color: #fff;
       border-color: var(--green);
     }
-
     .toast {
       position: fixed;
       bottom: 24px;
@@ -462,13 +409,12 @@
       border-radius: 6px;
       font-size: 13px;
       font-weight: 600;
-      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.3);
       z-index: 99999;
       display: none;
     }
   </style>
 </head>
-
 <body>
 
   <!-- Top Header Bar -->
@@ -490,20 +436,14 @@
     <!-- LEFT PANE: Visual Website with Pixel-Perfect Embedded Callouts -->
     <div class="visual-pane">
       <div class="visual-toolbar">
-        <button class="active" data-key="hero1" onclick="selectSection('hero1', 'card-hero-slide1')">1. Hero Slide
-          1</button>
+<button class="active" data-key="hero1" onclick="selectSection('hero1', 'card-hero-slide1')">1. Hero Slide 1</button>
         <button data-key="hero2" onclick="selectSection('hero2', 'card-hero-slide2')">2. Hero Slide 2</button>
         <button data-key="trust" onclick="selectSection('trust', 'card-trust-pillars')">3. Trust Pillars</button>
-        <button data-key="categories" onclick="selectSection('categories', 'card-categories-slider')">4.
-          Categories</button>
-        <button data-key="new_collection" onclick="selectSection('new_collection', 'card-new-collection')">5. New
-          Collection</button>
-        <button data-key="mid_banners" onclick="selectSection('mid_banners', 'card-mid-banners')">6. Mid
-          Banners</button>
-        <button data-key="trending" onclick="selectSection('trending', 'card-trending-slider')">7. Trending
-          Products</button>
-        <button data-key="testimonials" onclick="selectSection('testimonials', 'card-testimonials-slider')">8.
-          Testimonials</button>
+        <button data-key="categories" onclick="selectSection('categories', 'card-categories-slider')">4. Categories</button>
+        <button data-key="new_collection" onclick="selectSection('new_collection', 'card-new-collection')">5. New Collection</button>
+        <button data-key="mid_banners" onclick="selectSection('mid_banners', 'card-mid-banners')">6. Mid Banners</button>
+        <button data-key="trending" onclick="selectSection('trending', 'card-trending-slider')">7. Trending Products</button>
+        <button data-key="testimonials" onclick="selectSection('testimonials', 'card-testimonials-slider')">8. Testimonials</button>
         <button data-key="full" onclick="selectSection('full', 'card-seo-metadata')">9. Full Page & SEO</button>
       </div>
 
@@ -514,8 +454,7 @@
         </div>
 
         <div class="slider-hint-box" id="sliderHint">
-          <strong>⚡️ Hero Banner Slider:</strong> Red callout pointers point directly to the live text elements with
-          100% pixel perfection.
+          <strong>⚡️ Hero Banner Slider:</strong> Red callout pointers point directly to the live text elements with 100% pixel perfection.
         </div>
       </div>
     </div>
@@ -525,24 +464,21 @@
 
       <!-- Sticky Navigation Bar for Cards (ScrollSpy Active) -->
       <div class="section-nav-pills" id="sectionNavPills">
-        <a href="javascript:void(0)" class="active" onclick="selectSection('hero1', 'card-hero-slide1')">1. Hero Slide
-          1</a>
+<a href="javascript:void(0)" class="active" onclick="selectSection('hero1', 'card-hero-slide1')">1. Hero Slide 1</a>
         <a href="javascript:void(0)" onclick="selectSection('hero2', 'card-hero-slide2')">2. Hero Slide 2</a>
         <a href="javascript:void(0)" onclick="selectSection('trust', 'card-trust-pillars')">3. Trust Pillars</a>
         <a href="javascript:void(0)" onclick="selectSection('categories', 'card-categories-slider')">4. Categories</a>
-        <a href="javascript:void(0)" onclick="selectSection('new_collection', 'card-new-collection')">5. New
-          Collection</a>
+        <a href="javascript:void(0)" onclick="selectSection('new_collection', 'card-new-collection')">5. New Collection</a>
         <a href="javascript:void(0)" onclick="selectSection('mid_banners', 'card-mid-banners')">6. Mid Banners</a>
         <a href="javascript:void(0)" onclick="selectSection('trending', 'card-trending-slider')">7. Trending</a>
-        <a href="javascript:void(0)" onclick="selectSection('testimonials', 'card-testimonials-slider')">8.
-          Testimonials</a>
+        <a href="javascript:void(0)" onclick="selectSection('testimonials', 'card-testimonials-slider')">8. Testimonials</a>
         <a href="javascript:void(0)" onclick="selectSection('full', 'card-seo-metadata')">9. SEO & Full Page</a>
       </div>
 
       <!-- ============================================================== -->
       <!-- SECTION 1: HERO SLIDER (SLIDE 1 & SLIDE 2)                     -->
       <!-- ============================================================== -->
-
+      
       <!-- Slide 1 -->
       <div class="content-card" id="card-hero-slide1">
         <div class="card-header">
@@ -553,12 +489,10 @@
           <span class="section-admin-path">FatherShops: Modules > Master Slider (324) > Slide 1</span>
         </div>
         <div class="card-admin-tip">
-          💡 <strong>Where to update in FatherShops:</strong> Under <strong>Modules > Master Slider (324)</strong> or
-          your graphic banner designer. This slide links to
-          <code>/products/portable-bladeless-neck-fan-digital-display</code>.
+          💡 <strong>Where to update in FatherShops:</strong> Under <strong>Modules > Master Slider (324)</strong> or your graphic banner designer. This slide links to <code>/products/portable-bladeless-neck-fan-digital-display</code>.
         </div>
         <div class="card-body">
-
+          
           <!-- Sub-Point 1: Top Eyebrow -->
           <div class="field-row">
             <div class="field-header">
@@ -579,8 +513,7 @@
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="h1-tag-ar">ابتكارات ذكية فاخرة • صُممت خصيصاً لرفاهيتك في المملكة
-              </div>
+              <div class="content-preview arabic" id="h1-tag-ar">ابتكارات ذكية فاخرة • صُممت خصيصاً لرفاهيتك في المملكة</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('h1-tag-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -607,8 +540,7 @@
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="h1-title-ar">ارتقِ بأسلوب حياتك اليومي مع ابتكارات عالمية
-                استثنائية</div>
+              <div class="content-preview arabic" id="h1-title-ar">ارتقِ بأسلوب حياتك اليومي مع ابتكارات عالمية استثنائية</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('h1-title-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -626,19 +558,16 @@
             </div>
             <div class="old-content-box">
               <div class="old-tag">Live Site Existing Content:</div>
-              <div class="old-text">Next-Gen Neck Fan with Ice Cooling • Powerful Airflow. Elegant Design. Ultimate
-                Comfort.</div>
+              <div class="old-text">Next-Gen Neck Fan with Ice Cooling • Powerful Airflow. Elegant Design. Ultimate Comfort.</div>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="h1-sub-en">Next-Gen Wearable Ice Cooling & Luxury Smart Gadgets. Fast 7–8
-                Days Delivery Across Saudi Arabia.</div>
+              <div class="content-preview" id="h1-sub-en">Next-Gen Wearable Ice Cooling & Luxury Smart Gadgets. Fast 7–8 Days Delivery Across Saudi Arabia.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('h1-sub-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="h1-sub-ar">أجهزة التبريد الشخصية الذكية وتقنيات الرفاهية المعاصرة.
-                توصيل سريع خلال 7–8 أيام لكافة مدن المملكة.</div>
+              <div class="content-preview arabic" id="h1-sub-ar">أجهزة التبريد الشخصية الذكية وتقنيات الرفاهية المعاصرة. توصيل سريع خلال 7–8 أيام لكافة مدن المملكة.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('h1-sub-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -685,8 +614,7 @@
           <span class="section-admin-path">FatherShops: Modules > Master Slider (324) > Slide 2</span>
         </div>
         <div class="card-admin-tip">
-          💡 <strong>Where to update in FatherShops:</strong> Under <strong>Modules > Master Slider (324) > Slide
-            2</strong>. Second carousel banner slide.
+          💡 <strong>Where to update in FatherShops:</strong> Under <strong>Modules > Master Slider (324) > Slide 2</strong>. Second carousel banner slide.
         </div>
         <div class="card-body">
 
@@ -710,8 +638,7 @@
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="h2-tag-ar">عروض التدشين الحصرية للمملكة • خصومات مميزة تصل حتى 40%
-              </div>
+              <div class="content-preview arabic" id="h2-tag-ar">عروض التدشين الحصرية للمملكة • خصومات مميزة تصل حتى 40%</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('h2-tag-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -759,15 +686,13 @@
               <div class="old-text">Explore Premium Summer Gadgets & Wireless Lifestyle Technology.</div>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="h2-sub-en">Experience premium craftsmanship across wearable cooling,
-                smart home gadgets, and wireless charging ecosystems.</div>
+              <div class="content-preview" id="h2-sub-en">Experience premium craftsmanship across wearable cooling, smart home gadgets, and wireless charging ecosystems.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('h2-sub-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="h2-sub-ar">اكتشف دقة التصميم العالمي في أجهزة التبريد المحمولة،
-                وتقنيات المنزل الذكي، ومنصات الشحن اللاسلكي المبتكرة.</div>
+              <div class="content-preview arabic" id="h2-sub-ar">اكتشف دقة التصميم العالمي في أجهزة التبريد المحمولة، وتقنيات المنزل الذكي، ومنصات الشحن اللاسلكي المبتكرة.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('h2-sub-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -816,8 +741,7 @@
           <span class="section-admin-path">FatherShops: Modules > Info Blocks (529)</span>
         </div>
         <div class="card-admin-tip">
-          💡 <strong>Where to update in FatherShops:</strong> Under <strong>Design > Modules > Info Blocks
-            (529)</strong>. These are the 3 white cards with icons positioned above the footer on the live website.
+          💡 <strong>Where to update in FatherShops:</strong> Under <strong>Design > Modules > Info Blocks (529)</strong>. These are the 3 white cards with icons positioned above the footer on the live website.
         </div>
         <div class="card-body">
 
@@ -838,16 +762,13 @@
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="trust-p1-en">Fast & Free Express Delivery<br>Get your favorite smart
-                living innovations delivered directly to your doorstep across Riyadh, Jeddah, Dammam, and all Saudi
-                cities with fast 7–8 days delivery.</div>
+              <div class="content-preview" id="trust-p1-en">Fast & Free Express Delivery<br>Get your favorite smart living innovations delivered directly to your doorstep across Riyadh, Jeddah, Dammam, and all Saudi cities with fast 7–8 days delivery.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('trust-p1-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="trust-p1-ar">توصيل سريع ومجاني<br>استمتع بتوصيل سريع وموثوق لكافة
-                مدن المملكة خلال 7–8 أيام، مع شحن مجاني للطلبات المؤهلة فوق 199 ر.س.</div>
+              <div class="content-preview arabic" id="trust-p1-ar">توصيل سريع ومجاني<br>استمتع بتوصيل سريع وموثوق لكافة مدن المملكة خلال 7–8 أيام، مع شحن مجاني للطلبات المؤهلة فوق 199 ر.س.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('trust-p1-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -871,15 +792,13 @@
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="trust-p2-en">7-Day Golden Guarantee & Easy Returns<br>Shop with complete
-                peace of mind backed by our 7-day replacement guarantee and full 1-year hardware warranty.</div>
+              <div class="content-preview" id="trust-p2-en">7-Day Golden Guarantee & Easy Returns<br>Shop with complete peace of mind backed by our 7-day replacement guarantee and full 1-year hardware warranty.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('trust-p2-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="trust-p2-ar">الضمان الذهبي والاستبدال الميسر<br>تسوق بثقة تامة مع
-                الضمان الذهبي للاستبدال خلال 7 أيام وضمان شامل لمدة عام كامل مع دعم محلي موثوق.</div>
+              <div class="content-preview arabic" id="trust-p2-ar">الضمان الذهبي والاستبدال الميسر<br>تسوق بثقة تامة مع الضمان الذهبي للاستبدال خلال 7 أيام وضمان شامل لمدة عام كامل مع دعم محلي موثوق.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('trust-p2-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -903,15 +822,13 @@
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="trust-p3-en">Certified Safe & Reliable Checkout<br>Bank-grade encrypted
-                checkout. Pay securely via Mada, Apple Pay, Visa, and Mastercard.</div>
+              <div class="content-preview" id="trust-p3-en">Certified Safe &amp; Reliable Checkout<br>Bank-grade encrypted checkout. Pay securely via Mada, Apple Pay, Visa, and Mastercard.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('trust-p3-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="trust-p3-ar">دفع إلكتروني آمن ومعتمد<br>مدفوعاتك محمية بأعلى
-                معايير التشفير المعتمدة. ادفع بسهولة عبر مدى، أبل باي، فيزا، وماستركارد.</div>
+              <div class="content-preview arabic" id="trust-p3-ar">دفع إلكتروني آمن ومعتمد<br>مدفوعاتك محمية بأعلى معايير التشفير المعتمدة. ادفع بسهولة عبر مدى، أبل باي، فيزا، وماستركارد.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('trust-p3-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -933,8 +850,7 @@
           <span class="section-admin-path">FatherShops: Modules > Categories (423)</span>
         </div>
         <div class="card-admin-tip">
-          💡 <strong>Exact Live Sequence:</strong> Circles 1-6 are visible on initial page load. Slides 7 & 8 rotate
-          into view via carousel autoplay/swipe. All 8 are presented below in identical live order.
+          💡 <strong>Exact Live Sequence:</strong> Circles 1-6 are visible on initial page load. Slides 7 & 8 rotate into view via carousel autoplay/swipe. All 8 are presented below in identical live order.
         </div>
         <div class="card-body">
 
@@ -1169,9 +1085,7 @@
           <span class="section-admin-path">FatherShops: Modules > Products (418)</span>
         </div>
         <div class="card-admin-tip">
-          💡 <strong>Where to update in FatherShops:</strong> Under <strong>Catalog > Products</strong> or
-          <strong>Design > Modules > Products (418)</strong>. Products 1 to 4 are visible on load, 5 & 6 rotate via
-          autoplay.
+          💡 <strong>Where to update in FatherShops:</strong> Under <strong>Catalog > Products</strong> or <strong>Design > Modules > Products (418)</strong>. Products 1 to 4 are visible on load, 5 & 6 rotate via autoplay.
         </div>
         <div class="card-body">
 
@@ -1186,19 +1100,16 @@
             </div>
             <div class="old-content-box">
               <div class="old-tag">Live Site Existing Content:</div>
-              <div class="old-text">5-in-1 Facial Beauty Massager with EMS, Ionic Cleansing, Heat & LED Light Therapy
-              </div>
+              <div class="old-text">5-in-1 Facial Beauty Massager with EMS, Ionic Cleansing, Heat & LED Light Therapy</div>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="p418-1-en">5-in-1 Luxury Sonic Facial Massager • EMS Microcurrent &
-                5-Color LED Photon Therapy</div>
+              <div class="content-preview" id="p418-1-en">5-in-1 Luxury Sonic Facial Massager • EMS Microcurrent & 5-Color LED Photon Therapy</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('p418-1-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="p418-1-ar">جهاز تدليك وشد الوجه الفاخر 5 في 1 • تقنية التحفيز
-                العضلي وتجديد البشرة بالفوتون الضوئي</div>
+              <div class="content-preview arabic" id="p418-1-ar">جهاز تدليك وشد الوجه الفاخر 5 في 1 • تقنية التحفيز العضلي وتجديد البشرة بالفوتون الضوئي</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('p418-1-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -1219,15 +1130,13 @@
               <div class="old-text">Smart Fascia Massage Gun – 9-Speed Deep Muscle Massager for Back, Neck & Body</div>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="p418-2-en">Smart Fascia Massage Gun Pro • 9-Speed Percussion Deep Tissue
-                Muscle Therapy</div>
+              <div class="content-preview" id="p418-2-en">Smart Fascia Massage Gun Pro • 9-Speed Percussion Deep Tissue Muscle Therapy</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('p418-2-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="p418-2-ar">مسدس المساج الذكي للأنسجة العميقة • 9 سرعات احترافية
-                لراحة فورية للعضلات والظهر</div>
+              <div class="content-preview arabic" id="p418-2-ar">مسدس المساج الذكي للأنسجة العميقة • 9 سرعات احترافية لراحة فورية للعضلات والظهر</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('p418-2-en', this)">📋 Copy Arabic</button>
               </div>
@@ -1248,15 +1157,13 @@
               <div class="old-text">Bionic Finger Neck Shoulder Kneading Massager for Deep Muscle Relaxation</div>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="p418-3-en">Bionic Ergonomic Neck & Shoulder Kneading Massager • Infrared
-                Thermal Therapy</div>
+              <div class="content-preview" id="p418-3-en">Bionic Ergonomic Neck & Shoulder Kneading Massager • Infrared Thermal Therapy</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('p418-3-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="p418-3-ar">جهاز تدليك الرقبة والأكتاف بتقنية الأصابع الحيوية •
-                تدليك شياتسو عميق مع حرارة مهدئة</div>
+              <div class="content-preview arabic" id="p418-3-ar">جهاز تدليك الرقبة والأكتاف بتقنية الأصابع الحيوية • تدليك شياتسو عميق مع حرارة مهدئة</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('p418-3-en', this)">📋 Copy Arabic</button>
               </div>
@@ -1277,15 +1184,13 @@
               <div class="old-text">Portable Rechargeable Double Cup Juicer for Fresh Fruit Milkshakes</div>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="p418-4-en">Portable Twin-Cup Rechargeable Blender & Smoothie Maker •
-                USB-C Fast Charge</div>
+              <div class="content-preview" id="p418-4-en">Portable Twin-Cup Rechargeable Blender & Smoothie Maker • USB-C Fast Charge</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('p418-4-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="p418-4-ar">خلاط ومحضر عصائر لاسلكي مزدوج الكوب • شحن سريع متنقل
-                للعصائر والمخفوقات الطازجة</div>
+              <div class="content-preview arabic" id="p418-4-ar">خلاط ومحضر عصائر لاسلكي مزدوج الكوب • شحن سريع متنقل للعصائر والمخفوقات الطازجة</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('p418-4-en', this)">📋 Copy Arabic</button>
               </div>
@@ -1306,15 +1211,13 @@
               <div class="old-text">Portable 6-Blade Juicer Cup for Fresh Smoothies Anywhere</div>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="p418-5-en">High-Power 6-Blade Portable Travel Juicer • Personal Smoothie
-                Maker</div>
+              <div class="content-preview" id="p418-5-en">High-Power 6-Blade Portable Travel Juicer • Personal Smoothie Maker</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('p418-5-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="p418-5-ar">كوب عصارة محمول بـ 6 شفرات فولاذية فائقة القوة • لتحضير
-                السموثي والعصائر أثناء التنقل</div>
+              <div class="content-preview arabic" id="p418-5-ar">كوب عصارة محمول بـ 6 شفرات فولاذية فائقة القوة • لتحضير السموثي والعصائر أثناء التنقل</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('p418-5-en', this)">📋 Copy Arabic</button>
               </div>
@@ -1335,15 +1238,13 @@
               <div class="old-text">Portable USB Citrus Juicer for Fresh Orange and Lemon Juice</div>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="p418-6-en">Automatic Electric Citrus & Orange Press Juicer • One-Touch
-                Wireless Extraction</div>
+              <div class="content-preview" id="p418-6-en">Automatic Electric Citrus & Orange Press Juicer • One-Touch Wireless Extraction</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('p418-6-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="p418-6-ar">عصارة حمضيات وبرتقال كهربائية لاسلكية • عصر نقي بنقرة
-                زر بدون أي جهد</div>
+              <div class="content-preview arabic" id="p418-6-ar">عصارة حمضيات وبرتقال كهربائية لاسلكية • عصر نقي بنقرة زر بدون أي جهد</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('p418-6-en', this)">📋 Copy Arabic</button>
               </div>
@@ -1365,8 +1266,7 @@
           <span class="section-admin-path">FatherShops: Modules > Banners (422)</span>
         </div>
         <div class="card-admin-tip">
-          💡 <strong>Where to update in FatherShops:</strong> Under <strong>Design > Modules > Banners (422)</strong>.
-          Dual promo blocks featuring Electronics and Beauty collections.
+          💡 <strong>Where to update in FatherShops:</strong> Under <strong>Design > Modules > Banners (422)</strong>. Dual promo blocks featuring Electronics and Beauty collections.
         </div>
         <div class="card-body">
 
@@ -1384,17 +1284,13 @@
               <div class="old-text">Electronics & Gadgets (Image Promo Card)</div>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="mb-1-en">Next-Gen Smart Living Tech<br>Discover revolutionary wireless
-                charging stations, precision workspace tech, and intelligent home gadgets designed for effortless daily
-                convenience.</div>
+              <div class="content-preview" id="mb-1-en">Next-Gen Smart Living Tech<br>Discover revolutionary wireless charging stations, precision workspace tech, and intelligent home gadgets designed for effortless daily convenience.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('mb-1-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="mb-1-ar">تقنيات الحياة الذكية والابتكار<br>اكتشف منصات الشحن
-                اللاسلكي السريعة، وأجهزة المكتب الذكية، ومستلزمات الحياة اليومية المصممة لراحتك بأعلى معايير الجودة.
-              </div>
+              <div class="content-preview arabic" id="mb-1-ar">تقنيات الحياة الذكية والابتكار<br>اكتشف منصات الشحن اللاسلكي السريعة، وأجهزة المكتب الذكية، ومستلزمات الحياة اليومية المصممة لراحتك بأعلى معايير الجودة.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('mb-1-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -1415,15 +1311,13 @@
               <div class="old-text">Beauty & Personal Care (Image Promo Card)</div>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="mb-2-en">Luxury Wellness & Rejuvenation<br>Salon-grade facial photon
-                devices, deep tissue fascia therapy, and personal care tech designed for your comfort.</div>
+              <div class="content-preview" id="mb-2-en">Luxury Wellness & Rejuvenation<br>Salon-grade facial photon devices, deep tissue fascia therapy, and personal care tech designed for your comfort.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('mb-2-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="mb-2-ar">أجهزة العناية والجمال الفاخرة<br>تقنيات متطورة للعناية
-                بالبشرة، وأجهزة التدليك العضلي العميق المصممة لراحتك واستعادة نشاطك.</div>
+              <div class="content-preview arabic" id="mb-2-ar">أجهزة العناية والجمال الفاخرة<br>تقنيات متطورة للعناية بالبشرة، وأجهزة التدليك العضلي العميق المصممة لراحتك واستعادة نشاطك.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('mb-2-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -1445,8 +1339,7 @@
           <span class="section-admin-path">FatherShops: Modules > Products (526)</span>
         </div>
         <div class="card-admin-tip">
-          💡 <strong>Where to update in FatherShops:</strong> Under <strong>Design > Modules > Products (526)</strong>.
-          Products 1 to 4 are visible on load, 5 & 6 rotate via autoplay.
+          💡 <strong>Where to update in FatherShops:</strong> Under <strong>Design > Modules > Products (526)</strong>. Products 1 to 4 are visible on load, 5 & 6 rotate via autoplay.
         </div>
         <div class="card-body">
 
@@ -1464,15 +1357,13 @@
               <div class="old-text">3-in-1 Fast Charging Dock for Phone & AirPods & Apple Watch</div>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="p526-1-en">3-in-1 Magnetic Fast Wireless Charging Stand • iPhone, Apple
-                Watch & AirPods</div>
+              <div class="content-preview" id="p526-1-en">3-in-1 Magnetic Fast Wireless Charging Stand • iPhone, Apple Watch & AirPods</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('p526-1-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="p526-1-ar">قاعدة شحن لاسلكي سريع 3 في 1 • مخصصة للآيفون وساعة آبل
-                وسماعات إيربودز بأعلى كفاءة</div>
+              <div class="content-preview arabic" id="p526-1-ar">قاعدة شحن لاسلكي سريع 3 في 1 • مخصصة للآيفون وساعة آبل وسماعات إيربودز بأعلى كفاءة</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('p526-1-en', this)">📋 Copy Arabic</button>
               </div>
@@ -1493,15 +1384,13 @@
               <div class="old-text">Portable Bladeless Neck Fan with Digital Display and 5 Speeds</div>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="p526-2-en">Portable Arctic Bladeless Neck Fan • 5-Speed Wind Control &
-                LED Status Display</div>
+              <div class="content-preview" id="p526-2-en">Portable Arctic Bladeless Neck Fan • 5-Speed Wind Control & LED Status Display</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('p526-2-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="p526-2-ar">مروحة الرقبة المعلقة بدون شفرات • 5 سرعات فائقة مع شاشة
-                رقمية وتبريد فوري صامت</div>
+              <div class="content-preview arabic" id="p526-2-ar">مروحة الرقبة المعلقة بدون شفرات • 5 سرعات فائقة مع شاشة رقمية وتبريد فوري صامت</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('p526-2-en', this)">📋 Copy Arabic</button>
               </div>
@@ -1522,15 +1411,13 @@
               <div class="old-text">Foldable Car Windshield Sun Shade Umbrella for UV and Heat Protection</div>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="p526-3-en">Foldable Titanium Car Windshield Sun Shade Umbrella • 99% UV &
-                Thermal Reflection</div>
+              <div class="content-preview" id="p526-3-en">Foldable Titanium Car Windshield Sun Shade Umbrella • 99% UV & Thermal Reflection</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('p526-3-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="p526-3-ar">مظلة واقية للزجاج الأمامي للسيارة بتصميم مطوي • عزل
-                حراري وحماية 99% من أشعة الشمس</div>
+              <div class="content-preview arabic" id="p526-3-ar">مظلة واقية للزجاج الأمامي للسيارة بتصميم مطوي • عزل حراري وحماية 99% من أشعة الشمس</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('p526-3-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -1551,15 +1438,13 @@
               <div class="old-text">Portable Bladeless Neck Fan with Digital Display & Rechargeable Battery</div>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="p526-4-en">Next-Gen Ice Porcelain Wearable Neck Cooler • Long-Endurance
-                24-Hour Battery</div>
+              <div class="content-preview" id="p526-4-en">Next-Gen Ice Porcelain Wearable Neck Cooler • Long-Endurance 24-Hour Battery</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('p526-4-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="p526-4-ar">طوق التبريد المتطور بتقنية البورسلين الثلجي • بطارية
-                تدوم طويلاً وشحن سريع عبر Type-C</div>
+              <div class="content-preview arabic" id="p526-4-ar">طوق التبريد المتطور بتقنية البورسلين الثلجي • بطارية تدوم طويلاً وشحن سريع عبر Type-C</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('p526-4-en', this)">📋 Copy Arabic</button>
               </div>
@@ -1580,15 +1465,13 @@
               <div class="old-text">3-in-1 Portable Air Cooler Fan with Humidifier & LED Night Light</div>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="p526-5-en">3-in-1 Hydro-Cooling Desk Air Conditioner Fan • Mist
-                Humidifier & Mood Ambient Lighting</div>
+              <div class="content-preview" id="p526-5-en">3-in-1 Hydro-Cooling Desk Air Conditioner Fan • Mist Humidifier & Mood Ambient Lighting</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('p526-5-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="p526-5-ar">مكيف ومبرد هواء شخصي 3 في 1 • مرطب رذاذي مائي وإضاءة
-                ليلية مهدئة للمكتب وغرفة النوم</div>
+              <div class="content-preview arabic" id="p526-5-ar">مكيف ومبرد هواء شخصي 3 في 1 • مرطب رذاذي مائي وإضاءة ليلية مهدئة للمكتب وغرفة النوم</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('p526-5-en', this)">📋 Copy Arabic</button>
               </div>
@@ -1609,15 +1492,13 @@
               <div class="old-text">Smart Fascia Massage Gun – 9-Speed Deep Muscle Massager for Back, Neck & Body</div>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="p526-6-en">Professional Deep-Tissue Fascia Gun • Ultra-Quiet Brushless
-                Motor & Multi-Head Attachments</div>
+              <div class="content-preview" id="p526-6-en">Professional Deep-Tissue Fascia Gun • Ultra-Quiet Brushless Motor & Multi-Head Attachments</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('p526-6-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="p526-6-ar">مسدس المساج الاحترافي متعدد الرؤوس • محرك هادئ فائق
-                القوة لتخفيف التشنجات العضلية والجهد</div>
+              <div class="content-preview arabic" id="p526-6-ar">مسدس المساج الاحترافي متعدد الرؤوس • محرك هادئ فائق القوة لتخفيف التشنجات العضلية والجهد</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('p526-6-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -1639,8 +1520,7 @@
           <span class="section-admin-path">FatherShops: Modules > Testimonials (349)</span>
         </div>
         <div class="card-admin-tip">
-          💡 <strong>Where to update in FatherShops:</strong> Under <strong>Design > Modules > Testimonials
-            (349)</strong>. Live carousel rotates through these 6 client reviews.
+          💡 <strong>Where to update in FatherShops:</strong> Under <strong>Design > Modules > Testimonials (349)</strong>. Live carousel rotates through these 6 client reviews.
         </div>
         <div class="card-body">
 
@@ -1657,23 +1537,17 @@
               <div class="old-tag">Live Site Existing Content:</div>
               <div class="old-text">
                 <strong>Customer:</strong> Zoya afroz, Saudi<br>
-                <strong>Review:</strong> Arrived well packaged, haven't used the material yet but it seems good. Very
-                nice and I will order a larger size, great quality.
+                <strong>Review:</strong> Arrived well packaged, haven't used the material yet but it seems good. Very nice and I will order a larger size, great quality.
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="test-1-en">"Impressed by the premium unboxing experience and
-                lightning-fast delivery to Riyadh! The wearable neck fan feels exceptionally high-end, and the cooling
-                relief under the hot sun is truly instant. Will definitely recommend Zelmiqo to friends and family."
-              </div>
+              <div class="content-preview" id="test-1-en">"Impressed by the premium unboxing experience and lightning-fast delivery to Riyadh! The wearable neck fan feels exceptionally high-end, and the cooling relief under the hot sun is truly instant. Will definitely recommend Zelmiqo to friends and family."</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('test-1-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="test-1-ar">"تجربة شراء ممتازة وتغليف فاخر جداً وتوصيل فوري للرياض
-                خلال يومين فقط! مروحة الرقبة مريحة وأداؤها في التبريد مبهر وفعال تحت الشمس. جودة تستحق كل ريال وسأعاود
-                الطلب بالتأكيد."</div>
+              <div class="content-preview arabic" id="test-1-ar">"تجربة شراء ممتازة وتغليف فاخر جداً وتوصيل فوري للرياض خلال يومين فقط! مروحة الرقبة مريحة وأداؤها في التبريد مبهر وفعال تحت الشمس. جودة تستحق كل ريال وسأعاود الطلب بالتأكيد."</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('test-1-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -1693,22 +1567,17 @@
               <div class="old-tag">Live Site Existing Content:</div>
               <div class="old-text">
                 <strong>Customer:</strong> Adelaide, UK<br>
-                <strong>Review:</strong> When I tried it, it held everything in place and kept my posture straight, Nice
-                one not lake original but still doing work not to bad thank you delivery service was so fast.
+                <strong>Review:</strong> When I tried it, it held everything in place and kept my posture straight, Nice one not lake original but still doing work not to bad thank you delivery service was so fast.
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="test-2-en">"The magnetic 3-in-1 charging dock transformed my nightstand.
-                Premium build quality, compact footprint, and rapid charging for my iPhone, Apple Watch, and AirPods at
-                once. Safe checkout and outstanding customer support."</div>
+              <div class="content-preview" id="test-2-en">"The magnetic 3-in-1 charging dock transformed my nightstand. Premium build quality, compact footprint, and rapid charging for my iPhone, Apple Watch, and AirPods at once. Safe checkout and outstanding customer support."</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('test-2-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="test-2-ar">"قاعدة الشحن 3 في 1 نظمت طاولة السرير بشكل خيالي! خامات
-                فاخرة، شحن سريع للآيفون والساعة وسماعات الإيربودز معاً وبدون أي أسلاك مزعجة. الدفع عبر مدى كان سهلاً
-                وسريعاً جداً."</div>
+              <div class="content-preview arabic" id="test-2-ar">"قاعدة الشحن 3 في 1 نظمت طاولة السرير بشكل خيالي! خامات فاخرة، شحن سريع للآيفون والساعة وسماعات الإيربودز معاً وبدون أي أسلاك مزعجة. الدفع عبر مدى كان سهلاً وسريعاً جداً."</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('test-2-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -1728,22 +1597,17 @@
               <div class="old-tag">Live Site Existing Content:</div>
               <div class="old-text">
                 <strong>Customer:</strong> Maryam, Saudi<br>
-                <strong>Review:</strong> Works very well! ! Although the waist belt is a bit small, if you have a belly
-                it won't close. You need to choose the size carefully. But it works great.
+                <strong>Review:</strong> Works very well! ! Although the waist belt is a bit small, if you have a belly it won't close. You need to choose the size carefully. But it works great.
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="test-3-en">"Works beautifully! The ergonomics and finishing reflect true
-                international luxury. The facial massager is now an indispensable part of my evening skincare routine.
-                Smooth checkout with Apple Pay and prompt updates via SMS."</div>
+              <div class="content-preview" id="test-3-en">"Works beautifully! The ergonomics and finishing reflect true international luxury. The facial massager is now an indispensable part of my evening skincare routine. Smooth checkout with Apple Pay and prompt updates via SMS."</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('test-3-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="test-3-ar">"الجهاز رائع ونتائجه فورية على البشرة! جهاز مساج وتجديد
-                الوجه أصبح جزءاً أساسياً من روتيني اليومي للعناية. الدفع عبر أبل باي كان سريعاً ومريحاً للغاية
-                والتحديثات وصلتني خطوة بخطوة."</div>
+              <div class="content-preview arabic" id="test-3-ar">"الجهاز رائع ونتائجه فورية على البشرة! جهاز مساج وتجديد الوجه أصبح جزءاً أساسياً من روتيني اليومي للعناية. الدفع عبر أبل باي كان سريعاً ومريحاً للغاية والتحديثات وصلتني خطوة بخطوة."</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('test-3-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -1763,22 +1627,17 @@
               <div class="old-tag">Live Site Existing Content:</div>
               <div class="old-text">
                 <strong>Customer:</strong> Charlotte, UK<br>
-                <strong>Review:</strong> The order was processed by the seller, shipped, and arrived quickly and in
-                accordance with the description and preliminary delivery times.
+                <strong>Review:</strong> The order was processed by the seller, shipped, and arrived quickly and in accordance with the description and preliminary delivery times.
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="test-4-en">"Remarkable precision and service. The foldable car windshield
-                shade umbrella has proven indispensable for the high temperatures here in Khobar. The interior of the
-                car stays cool, and folding it takes mere seconds. Five stars!"</div>
+              <div class="content-preview" id="test-4-en">"Remarkable precision and service. The foldable car windshield shade umbrella has proven indispensable for the high temperatures here in Khobar. The interior of the car stays cool, and folding it takes mere seconds. Five stars!"</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('test-4-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="test-4-ar">"مظلة الزجاج الأمامي أثبتت جدارتها مع حرارة الشرقية
-                الشديدة. السيارة تبقى باردة والمظلة تنفتح وتتسكر خلال ثوانٍ معدودة. دقة واحترافية عالية في التعامل
-                والتوصيل."</div>
+              <div class="content-preview arabic" id="test-4-ar">"مظلة الزجاج الأمامي أثبتت جدارتها مع حرارة الشرقية الشديدة. السيارة تبقى باردة والمظلة تنفتح وتتسكر خلال ثوانٍ معدودة. دقة واحترافية عالية في التعامل والتوصيل."</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('test-4-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -1798,22 +1657,17 @@
               <div class="old-tag">Live Site Existing Content:</div>
               <div class="old-text">
                 <strong>Customer:</strong> Malak, Riyadh<br>
-                <strong>Review:</strong> The back is straightened out, which is convenient. My back hurts and my
-                shoulders seem to be slightly bent, but it's good that they straighten out.
+                <strong>Review:</strong> The back is straightened out, which is convenient. My back hurts and my shoulders seem to be slightly bent, but it's good that they straighten out.
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="test-5-en">"The deep-kneading neck and shoulder massager has been a
-                life-saver after long desk hours. The thermal feature genuinely alleviates muscle tension and corrects
-                posture. Fast local delivery directly in Riyadh."</div>
+              <div class="content-preview" id="test-5-en">"The deep-kneading neck and shoulder massager has been a life-saver after long desk hours. The thermal feature genuinely alleviates muscle tension and corrects posture. Fast local delivery directly in Riyadh."</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('test-5-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="test-5-ar">"جهاز تدليك الرقبة والأكتاف بالحرارة ساعدني جداً بعد
-                ساعات العمل الطويلة أمام الكمبيوتر. راحة فورية لعضلات الظهر وجودة تصنيع راقية. سعيدة جداً بالشراء وسرعة
-                التوصيل في الرياض."</div>
+              <div class="content-preview arabic" id="test-5-ar">"جهاز تدليك الرقبة والأكتاف بالحرارة ساعدني جداً بعد ساعات العمل الطويلة أمام الكمبيوتر. راحة فورية لعضلات الظهر وجودة تصنيع راقية. سعيدة جداً بالشراء وسرعة التوصيل في الرياض."</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('test-5-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -1833,22 +1687,17 @@
               <div class="old-tag">Live Site Existing Content:</div>
               <div class="old-text">
                 <strong>Customer:</strong> Mohd. Hassan, Dubai<br>
-                <strong>Review:</strong> For us, affordable and good quality. It really helps. Matches the description
-                and image, I will use it soon, the size is very suitable.
+                <strong>Review:</strong> For us, affordable and good quality. It really helps. Matches the description and image, I will use it soon, the size is very suitable.
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="test-6-en">"Outstanding build quality, luxury packaging, and performance
-                that matches the product descriptions perfectly. The cordless personal blender handles ice and fresh
-                fruits effortlessly. Zelmiqo represents true value."</div>
+              <div class="content-preview" id="test-6-en">"Outstanding build quality, luxury packaging, and performance that matches the product descriptions perfectly. The cordless personal blender handles ice and fresh fruits effortlessly. Zelmiqo represents true value."</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('test-6-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="test-6-ar">"جودة استثنائية تفوقت على توقعاتي وتغليف أنيق جداً.
-                الخلاط المحمول قوي ويسحق الثلج والفواكه بكل سهولة. متجر Zelmiqo يثبت جدارته كوجهة أولى للمنتجات الذكية
-                المبتكرة."</div>
+              <div class="content-preview arabic" id="test-6-ar">"جودة استثنائية تفوقت على توقعاتي وتغليف أنيق جداً. الخلاط المحمول قوي ويسحق الثلج والفواكه بكل سهولة. متجر Zelmiqo يثبت جدارته كوجهة أولى للمنتجات الذكية المبتكرة."</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('test-6-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -1870,8 +1719,7 @@
           <span class="section-admin-path">FatherShops: System > Settings > Store Settings > SEO / Meta</span>
         </div>
         <div class="card-admin-tip">
-          💡 <strong>Where to update in FatherShops:</strong> Under <strong>Settings > Store Settings > General /
-            SEO</strong>. Governs your store appearance on Google search results and WhatsApp link previews.
+          💡 <strong>Where to update in FatherShops:</strong> Under <strong>Settings > Store Settings > General / SEO</strong>. Governs your store appearance on Google search results and WhatsApp link previews.
         </div>
         <div class="card-body">
 
@@ -1889,15 +1737,13 @@
               <div class="old-text">Zelmiqo (Default Store Name)</div>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="seo-title-en">Zelmiqo | Global Smart Living & Luxury Lifestyle Tech •
-                Saudi Arabia</div>
+              <div class="content-preview" id="seo-title-en">Zelmiqo | Global Smart Living & Luxury Lifestyle Tech • Saudi Arabia</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('seo-title-en', this)">📋 Copy English Title</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="seo-title-ar">Zelmiqo | ابتكارات ذكية عالمية لرفاهية استثنائية •
-                متوفرة في السعودية</div>
+              <div class="content-preview arabic" id="seo-title-ar">Zelmiqo | ابتكارات ذكية عالمية لرفاهية استثنائية • متوفرة في السعودية</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('seo-title-ar', this)">📋 Copy Arabic Title</button>
               </div>
@@ -1918,17 +1764,13 @@
               <div class="old-text">Empty / Default Platform Description</div>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="seo-desc-en">Shop world-class smart lifestyle tech, arctic wearable
-                cooling, and luxury wellness gadgets. Fast 7–8 days delivery across Saudi Arabia. Safe checkout via
-                Mada, Apple Pay, Visa & Mastercard.</div>
+              <div class="content-preview" id="seo-desc-en">Shop world-class smart lifestyle tech, arctic wearable cooling, and luxury wellness gadgets. Fast 7–8 days delivery across Saudi Arabia. Safe checkout via Mada, Apple Pay, Visa & Mastercard.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('seo-desc-en', this)">📋 Copy English Description</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="seo-desc-ar">تسوق أحدث التقنيات الذكية لأسلوب حياة راقٍ، حلول
-                التبريد الصيفي الشخصية، وأجهزة العناية الفاخرة. توصيل سريع خلال 7–8 أيام لكافة مدن المملكة ودفع آمن عبر
-                مدى، أبل باي، فيزا وماستركارد.</div>
+              <div class="content-preview arabic" id="seo-desc-ar">تسوق أحدث التقنيات الذكية لأسلوب حياة راقٍ، حلول التبريد الصيفي الشخصية، وأجهزة العناية الفاخرة. توصيل سريع خلال 7–8 أيام لكافة مدن المملكة ودفع آمن عبر مدى، أبل باي، فيزا وماستركارد.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('seo-desc-ar', this)">📋 Copy Arabic Description</button>
               </div>
@@ -1949,17 +1791,13 @@
               <div class="old-text">smart gadgets, shop online, zelmiqo</div>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="seo-keys-en">zelmiqo, smart lifestyle gadgets saudi arabia, wearable neck
-                fan riyadh, 3-in-1 wireless charging dock ksa, facial photon massager, luxury tech gifts jeddah, buy
-                gadgets online ksa, mada apple pay checkout</div>
+              <div class="content-preview" id="seo-keys-en">zelmiqo, smart lifestyle gadgets saudi arabia, wearable neck fan riyadh, 3-in-1 wireless charging dock ksa, facial photon massager, luxury tech gifts jeddah, buy gadgets online ksa, mada apple pay checkout</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('seo-keys-en', this)">📋 Copy English Keywords</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="seo-keys-ar">متجر Zelmiqo, تقنيات ذكية السعودية, مروحة رقبة محمولة
-                الرياض, شاحن لاسلكي 3 في 1, جهاز مساج الوجه بالفوتون, أجهزة صيفية مبردة, تسوق أجهزة ذكية السعودية, دفع
-                مدى أبل باي فيزا</div>
+              <div class="content-preview arabic" id="seo-keys-ar">متجر Zelmiqo, تقنيات ذكية السعودية, مروحة رقبة محمولة الرياض, شاحن لاسلكي 3 في 1, جهاز مساج الوجه بالفوتون, أجهزة صيفية مبردة, تسوق أجهزة ذكية السعودية, دفع مدى أبل باي فيزا</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('seo-keys-ar', this)">📋 Copy Arabic Keywords</button>
               </div>
@@ -2190,5 +2028,4 @@
     });
   </script>
 </body>
-
 </html>

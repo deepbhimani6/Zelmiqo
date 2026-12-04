@@ -1,6 +1,5 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -16,13 +15,7 @@
       --border: #e2e8f0;
       --green: #10b981;
     }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
+    * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
       background: var(--bg-light);
@@ -30,7 +23,6 @@
       line-height: 1.55;
       padding-bottom: 0;
     }
-
     header.top-header {
       background: var(--primary);
       color: #fff;
@@ -42,25 +34,22 @@
       top: 0;
       z-index: 100;
       border-bottom: 2px solid var(--gold);
-      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
       gap: 16px;
       flex-wrap: wrap;
     }
-
     .brand-title {
       display: flex;
       align-items: center;
       gap: 12px;
       flex-wrap: wrap;
     }
-
     .brand-title h1 {
       font-size: 20px;
       font-weight: 700;
       color: #fff;
       letter-spacing: 0.4px;
     }
-
     .brand-title .badge {
       background: var(--gold);
       color: var(--primary);
@@ -71,14 +60,12 @@
       text-transform: uppercase;
       letter-spacing: 0.5px;
     }
-
     .header-actions {
       display: flex;
       align-items: center;
       gap: 12px;
       flex-wrap: wrap;
     }
-
     .hub-link-btn {
       background: #1e293b;
       color: var(--gold);
@@ -94,28 +81,24 @@
       transition: all 0.2s;
       cursor: pointer;
     }
-
     .hub-link-btn:hover,
     .hub-link-btn.active-btn {
       background: var(--gold);
       color: var(--primary);
     }
-
     .container {
       max-width: 1120px;
       margin: 20px auto;
       padding: 0 20px;
     }
-
     .policy-card {
       background: #fff;
       border: 1px solid var(--border);
       border-radius: 14px;
       overflow: hidden;
       margin-bottom: 0;
-      box-shadow: 0 4px 16px rgba(13, 28, 42, 0.06);
+      box-shadow: 0 4px 16px rgba(13,28,42,0.06);
     }
-
     .policy-card-header {
       background: var(--primary);
       color: #fff;
@@ -127,25 +110,21 @@
       gap: 14px;
       flex-wrap: wrap;
     }
-
     .policy-title-group {
       display: flex;
       align-items: center;
       gap: 14px;
     }
-
     .policy-card-header h2 {
       font-size: 17px;
       font-weight: 800;
       color: #fff;
     }
-
     .title-ar {
       color: var(--live-gold);
       font-weight: 700;
       font-size: 15px;
     }
-
     .live-urls {
       display: flex;
       gap: 16px;
@@ -154,22 +133,18 @@
       color: #cbd5e1;
       margin-top: 2px;
     }
-
     .live-urls a {
       color: #eedfc0;
       text-decoration: none;
     }
-
     .live-urls a:hover {
       text-decoration: underline;
     }
-
     .card-copy-actions {
       display: flex;
       gap: 8px;
       flex-wrap: wrap;
     }
-
     .copy-btn {
       background: var(--live-gold);
       color: var(--primary);
@@ -181,26 +156,22 @@
       cursor: pointer;
       transition: transform .1s, opacity .2s;
     }
-
     .copy-btn.copy-ar {
       background: #1e293b;
       color: var(--live-gold);
       border: 1px solid var(--live-gold);
     }
-
     .copy-btn:hover {
       opacity: .92;
       transform: translateY(-1px);
     }
-
     .audit-strip {
-      background: rgba(201, 162, 75, 0.09);
-      border-bottom: 1px solid rgba(201, 162, 75, 0.28);
+      background: rgba(201,162,75,0.09);
+      border-bottom: 1px solid rgba(201,162,75,0.28);
       padding: 12px 20px;
       font-size: 13px;
       color: var(--primary);
     }
-
     .audit-strip-label {
       font-weight: 800;
       color: #8a691e;
@@ -209,13 +180,11 @@
       letter-spacing: .5px;
       margin-bottom: 6px;
     }
-
     .audit-strip ul {
       padding-left: 18px;
       display: grid;
       gap: 4px;
     }
-
     .view-tabs {
       display: flex;
       gap: 6px;
@@ -224,7 +193,6 @@
       border-bottom: 1px solid var(--border);
       flex-wrap: wrap;
     }
-
     .vtab {
       background: #fff;
       color: #475569;
@@ -235,28 +203,23 @@
       font-weight: 700;
       cursor: pointer;
     }
-
     .vtab.active {
       background: var(--primary);
       color: var(--live-gold);
       border-color: var(--primary);
     }
-
     .tab-panel {
       display: none;
     }
-
     .tab-panel.active {
       display: block;
     }
-
     .zelmiqo-live-stage {
       background: var(--cream);
       padding: 24px 26px;
       font-size: 15px;
       line-height: 1.65;
     }
-
     .code-view {
       background: #0f172a;
       color: #e2e8f0;
@@ -267,7 +230,6 @@
       line-height: 1.55;
       max-height: 520px;
     }
-
     .toast-msg {
       position: fixed;
       bottom: 24px;
@@ -279,21 +241,19 @@
       border-radius: 8px;
       font-size: 13px;
       font-weight: 700;
-      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.22);
+      box-shadow: 0 8px 24px rgba(0,0,0,0.22);
       opacity: 0;
       pointer-events: none;
       transform: translateY(10px);
       transition: all .2s;
       z-index: 999;
     }
-
     .toast-msg.show {
       opacity: 1;
       transform: translateY(0);
     }
   </style>
 </head>
-
 <body>
 
   <header class="top-header">
@@ -310,393 +270,176 @@
   <main class="container">
 
     <section class="policy-card" id="page-return-refund">
-      <div class="policy-card-header">
-        <div class="policy-title-group">
-          <div>
-            <h2>Return & Refund Policy <span class="title-ar">(سياسة الإرجاع والاسترداد)</span></h2>
-            <div class="live-urls">
-              <span>EN: <a href="https://zelmiqo.com/return-refund" target="_blank"
-                  rel="noopener noreferrer">https://zelmiqo.com/return-refund ↗</a></span>
-              <span>AR: <a href="https://zelmiqo.com/return-refund-ar" target="_blank"
-                  rel="noopener noreferrer">/return-refund-ar ↗</a></span>
+        <div class="policy-card-header">
+          <div class="policy-title-group">
+            <div>
+              <h2>Return & Refund Policy <span class="title-ar">(سياسة الإرجاع والاسترداد)</span></h2>
+              <div class="live-urls">
+                <span>EN: <a href="https://zelmiqo.com/return-refund" target="_blank" rel="noopener noreferrer">https://zelmiqo.com/return-refund ↗</a></span>
+                <span>AR: <a href="https://zelmiqo.com/return-refund-ar" target="_blank" rel="noopener noreferrer">/return-refund-ar ↗</a></span>
+              </div>
             </div>
+          </div>
+          <div class="card-copy-actions">
+            <button type="button" class="copy-btn copy-en" onclick="copySnippet('return-refund', 'en', this)">📋 Copy English HTML</button>
+            <button type="button" class="copy-btn copy-ar" onclick="copySnippet('return-refund', 'ar', this)">📋 Copy Arabic HTML</button>
           </div>
         </div>
-        <div class="card-copy-actions">
-          <button type="button" class="copy-btn copy-en" onclick="copySnippet('return-refund', 'en', this)">📋 Copy
-            English HTML</button>
-          <button type="button" class="copy-btn copy-ar" onclick="copySnippet('return-refund', 'ar', this)">📋 Copy
-            Arabic HTML</button>
+
+        <div class="audit-strip">
+          <div class="audit-strip-label">Senior E-Commerce Copywriter Audit Fixes Applied:</div>
+          <ul><li>REMOVED APPAREL LEAKS: Eliminated 'Need a different size or colour?' and 'with their tags' fashion boilerplate; tailored for smart gadgets, cables, and skincare hygiene.</li><li>RESTORED FULL UI PARITY: Added missing hero H3 tagline, branded 'Return & refund at a glance' box, 2-column shipping cards, and non-returnable cards.</li><li>FIXED CONTACT PHONE: Standardized 'Phone 6359268709' (without +91 or colon) to '+916359268709'. Also note: align English footer link (/return-refund-policy) with /return-refund.</li></ul>
         </div>
-      </div>
 
-      <div class="audit-strip">
-        <div class="audit-strip-label">Senior E-Commerce Copywriter Audit Fixes Applied:</div>
-        <ul>
-          <li>REMOVED APPAREL LEAKS: Eliminated 'Need a different size or colour?' and 'with their tags' fashion
-            boilerplate; tailored for smart gadgets, cables, and skincare hygiene.</li>
-          <li>RESTORED FULL UI PARITY: Added missing hero H3 tagline, branded 'Return & refund at a glance' box,
-            2-column shipping cards, and non-returnable cards.</li>
-          <li>FIXED CONTACT PHONE: Standardized 'Phone 6359268709' (without +91 or colon) to '+916359268709'. Also note:
-            align English footer link (/return-refund-policy) with /return-refund.</li>
-        </ul>
-      </div>
+        <div class="view-tabs">
+          <button type="button" class="vtab active" onclick="switchTab('return-refund', 'preview-en', this)">👁️ Preview English (LTR)</button>
+          <button type="button" class="vtab" onclick="switchTab('return-refund', 'preview-ar', this)">👁️ Preview Arabic (RTL)</button>
+          <button type="button" class="vtab" onclick="switchTab('return-refund', 'code-en', this)">&lt;/&gt; Raw English HTML</button>
+          <button type="button" class="vtab" onclick="switchTab('return-refund', 'code-ar', this)">&lt;/&gt; Raw Arabic HTML</button>
+        </div>
 
-      <div class="view-tabs">
-        <button type="button" class="vtab active" onclick="switchTab('return-refund', 'preview-en', this)">👁️ Preview
-          English (LTR)</button>
-        <button type="button" class="vtab" onclick="switchTab('return-refund', 'preview-ar', this)">👁️ Preview Arabic
-          (RTL)</button>
-        <button type="button" class="vtab" onclick="switchTab('return-refund', 'code-en', this)">&lt;/&gt; Raw English
-          HTML</button>
-        <button type="button" class="vtab" onclick="switchTab('return-refund', 'code-ar', this)">&lt;/&gt; Raw Arabic
-          HTML</button>
-      </div>
-
-      <div class="tab-panel active" id="return-refund-preview-en">
-        <div class="zelmiqo-live-stage">
-          <h3 style="font-size: 1.4em; line-height: 1.3; margin: 0 0 .5em; color: #c9a24b; font-weight: bold;">7-Day
-            Golden Returns. Fast, Fair Refunds.</h3>
-          <p style="margin: 0 0 1.1em; color: #0d1c2a; opacity: .92;">At <strong
-              style="color: #0d1c2a;">Zelmiqo</strong>, we want you to feel completely confident ordering every smart
-            lifestyle gadget. If your item arrives defective, damaged, or simply isn&rsquo;t right for you, this page
-            clearly explains how returns, exchanges, shipping costs, and refunds work.</p>
-          <div
-            style="border-inline-start: 4px solid #c9a24b; background: rgba(201, 162, 75, 0.08); border-radius: 8px; padding: 12px 16px; margin: 0 0 1.75em;">
-            <p style="margin: 0; color: #0d1c2a;"><strong>Our 7-Day Golden Guarantee:</strong> You have a full <strong>7
-                days from delivery</strong> to request a return or exchange. Verified faulty, damaged, or wrong items
-              include <strong>100% free return shipping</strong> and a refund within <strong>7 business days</strong>
-              after inspection.</p>
-          </div>
-          <div
-            style="background: rgba(201, 162, 75, 0.08); border: 1px solid rgba(201, 162, 75, 0.35); border-radius: 12px; padding: 16px 18px; margin: 0 0 1.75em;">
-            <p
-              style="margin: 0 0 10px; font-weight: bold; color: #c9a24b; letter-spacing: .08em; text-transform: uppercase;">
-              Return & refund at a glance</p>
-            <div style="display: grid; grid-template-columns: repeat(auto-fit,minmax(150px,1fr)); gap: 14px 22px;">
-              <div style="min-width: 0;"><span
-                  style="display: block; font-size: .85em; color: #0d1c2a; opacity: .72; margin: 0 0 2px;">Return
-                  Window</span><strong
-                  style="display: block; font-size: 1.05em; font-weight: 600; line-height: 1.35; color: #0d1c2a;">7 Days
-                  from Delivery</strong></div>
-              <div style="min-width: 0;"><span
-                  style="display: block; font-size: .85em; color: #0d1c2a; opacity: .72; margin: 0 0 2px;">Resolution</span><strong
-                  style="display: block; font-size: 1.05em; font-weight: 600; line-height: 1.35; color: #0d1c2a;">Full
-                  Refund or Exchange</strong></div>
-              <div style="min-width: 0;"><span
-                  style="display: block; font-size: .85em; color: #0d1c2a; opacity: .72; margin: 0 0 2px;">Return
-                  Shipping</span><strong
-                  style="display: block; font-size: 1.05em; font-weight: 600; line-height: 1.35; color: #0d1c2a;">Free
-                  if Faulty or Wrong</strong></div>
-              <div style="min-width: 0;"><span
-                  style="display: block; font-size: .85em; color: #0d1c2a; opacity: .72; margin: 0 0 2px;">Refund
-                  Speed</span><strong
-                  style="display: block; font-size: 1.05em; font-weight: 600; line-height: 1.35; color: #0d1c2a;">Within
-                  7 Business Days</strong></div>
-            </div>
-          </div>
-          <h2
-            style="font-size: 1.3em; line-height: 1.3; margin: 1.75em 0 .6em; padding-bottom: .35em; color: #0d1c2a; border-bottom: 1px solid rgba(201, 162, 75, 0.35);">
-            How to Return or Exchange an Item</h2>
-          <ol style="list-style: none; padding: 0; margin: 0 0 1.5em; color: #0d1c2a;">
-            <li style="display: flex; gap: 12px; align-items: flex-start; margin: 0 0 12px;"><span
-                style="flex: none; width: 1.75em; height: 1.75em; border-radius: 50%; background: #c9a24b; color: #ffffff; display: inline-flex; align-items: center; justify-content: center; font-weight: 600; font-size: .9em; line-height: 1;">1</span><span
-                style="padding-top: .15em;"><strong>Contact Us Within 7 Days of Delivery:</strong> Email
-                <strong>zelmiqo@gmail.com</strong> with your order number and whether you prefer a refund or an
-                exchange.</span></li>
-            <li style="display: flex; gap: 12px; align-items: flex-start; margin: 0 0 12px;"><span
-                style="flex: none; width: 1.75em; height: 1.75em; border-radius: 50%; background: #c9a24b; color: #ffffff; display: inline-flex; align-items: center; justify-content: center; font-weight: 600; font-size: .9em; line-height: 1;">2</span><span
-                style="padding-top: .15em;"><strong>Keep Packaging & Accessories Complete:</strong> Ensure the device is
-                unused (unless defective upon opening) with its original product box, charging cables, manuals, and
-                unpeeled protective seals intact.</span></li>
-            <li style="display: flex; gap: 12px; align-items: flex-start; margin: 0 0 12px;"><span
-                style="flex: none; width: 1.75em; height: 1.75em; border-radius: 50%; background: #c9a24b; color: #ffffff; display: inline-flex; align-items: center; justify-content: center; font-weight: 600; font-size: .9em; line-height: 1;">3</span><span
-                style="padding-top: .15em;"><strong>Receive Return Instructions or Waybill:</strong> Our team confirms
-                eligibility promptly and emails your return courier instructions or prepaid shipping waybill.</span>
-            </li>
-            <li style="display: flex; gap: 12px; align-items: flex-start; margin: 0 0 12px;"><span
-                style="flex: none; width: 1.75em; height: 1.75em; border-radius: 50%; background: #c9a24b; color: #ffffff; display: inline-flex; align-items: center; justify-content: center; font-weight: 600; font-size: .9em; line-height: 1;">4</span><span
-                style="padding-top: .15em;"><strong>Inspection & Refund in 7 Business Days:</strong> Once your returned
-                parcel reaches our facility and passes verification, your refund goes straight back to your original
-                payment method within <strong>7 business days</strong>.</span></li>
-          </ol>
-          <h2
-            style="font-size: 1.3em; line-height: 1.3; margin: 1.75em 0 .6em; padding-bottom: .35em; color: #0d1c2a; border-bottom: 1px solid rgba(201, 162, 75, 0.35);">
-            Return Shipping & Exchanges</h2>
-          <div
-            style="display: grid; grid-template-columns: repeat(auto-fit,minmax(260px,1fr)); gap: 14px; margin: 1.5em 0;">
-            <div
-              style="background: #ffffff; border: 1px solid rgba(201, 162, 75, 0.35); border-radius: 12px; padding: 16px 18px;">
-              <h2
-                style="font-size: 1.2em; line-height: 1.3; margin: 0 0 .5em; padding-bottom: .35em; color: #0d1c2a; border-bottom: 1px solid rgba(201, 162, 75, 0.35);">
-                Faulty, Damaged or Wrong Items</h2>
-              <p style="margin: 0 0 .75em; color: #0d1c2a;"><strong style="color: #c9a24b;">Zelmiqo covers 100% of
-                  return shipping.</strong></p>
-              <p style="margin: 0; color: #0d1c2a;">If an item arrives defective, transit-damaged, or different from
-                your order, we pay full return freight and arrange a free replacement or complete refund.</p>
-            </div>
-            <div
-              style="background: #ffffff; border: 1px solid rgba(201, 162, 75, 0.35); border-radius: 12px; padding: 16px 18px;">
-              <h2
-                style="font-size: 1.2em; line-height: 1.3; margin: 0 0 .5em; padding-bottom: .35em; color: #0d1c2a; border-bottom: 1px solid rgba(201, 162, 75, 0.35);">
-                Change of Mind & Model Exchanges</h2>
-              <p style="margin: 0 0 .75em; color: #0d1c2a;"><strong style="color: #c9a24b;">7-Day Unopened Returns &
-                  Swaps</strong></p>
-              <p style="margin: 0; color: #0d1c2a;">Changed your mind or prefer another gadget model or finish? Return
-                the unopened device within 7 days (customer covers return courier shipping), and we issue your refund or
-                ship your replacement once received.</p>
-            </div>
-          </div>
-          <h2
-            style="font-size: 1.3em; line-height: 1.3; margin: 1.75em 0 .6em; padding-bottom: .35em; color: #0d1c2a; border-bottom: 1px solid rgba(201, 162, 75, 0.35);">
-            Refund Payment Methods</h2>
-          <div
-            style="display: grid; grid-template-columns: repeat(auto-fit,minmax(250px,1fr)); gap: 14px; margin: 0 0 1.5em;">
-            <div
-              style="background: #ffffff; border: 1px solid rgba(201, 162, 75, 0.35); border-radius: 10px; padding: 14px 16px; display: flex; gap: 12px; align-items: flex-start;">
-              <span
-                style="flex: none; width: 1.65em; height: 1.65em; border-radius: 50%; background: #c9a24b; color: #ffffff; display: inline-flex; align-items: center; justify-content: center; font-weight: bold; font-size: .85em; line-height: 1;">✓</span>
-              <div style="min-width: 0;"><strong style="display: block; color: #0d1c2a; margin: 0 0 4px;">Mada, Apple
-                  Pay, Visa & Mastercard</strong><span
-                  style="display: block; color: #0d1c2a; opacity: .88; font-size: .95em;">Approved refunds return
-                  directly to the original Visa, Mastercard, Mada card, or Apple Pay account within <strong>7 business
-                    days</strong> of return receipt (bank posting times may vary slightly).</span></div>
-            </div>
-            <div
-              style="background: #ffffff; border: 1px solid rgba(201, 162, 75, 0.35); border-radius: 10px; padding: 14px 16px; display: flex; gap: 12px; align-items: flex-start;">
-              <span
-                style="flex: none; width: 1.65em; height: 1.65em; border-radius: 50%; background: #c9a24b; color: #ffffff; display: inline-flex; align-items: center; justify-content: center; font-weight: bold; font-size: .85em; line-height: 1;">✓</span>
-              <div style="min-width: 0;"><strong style="display: block; color: #0d1c2a; margin: 0 0 4px;">Replacement
-                  Dispatch Window</strong><span
-                  style="display: block; color: #0d1c2a; opacity: .88; font-size: .95em;">Approved replacement items
-                  ship swiftly via tracked courier with standard <strong>7&ndash;8 days delivery</strong>.</span></div>
-            </div>
-          </div>
-          <h2
-            style="font-size: 1.3em; line-height: 1.3; margin: 1.75em 0 .6em; padding-bottom: .35em; color: #0d1c2a; border-bottom: 1px solid rgba(201, 162, 75, 0.35);">
-            Non-Returnable Items & Damaged Arrivals</h2>
-          <div
-            style="background: rgba(201, 162, 75, 0.08); border: 1px solid rgba(201, 162, 75, 0.35); border-radius: 12px; padding: 16px 18px; margin: 0 0 1.5em;">
-            <p style="margin: 0 0 12px; font-weight: bold; color: #0d1c2a;">For hygiene, safety, and digital security
-              reasons, the following cannot be returned once opened:</p>
-            <div style="display: grid; grid-template-columns: repeat(auto-fit,minmax(250px,1fr)); gap: 12px;">
-              <div
-                style="background: #ffffff; border: 1px solid rgba(201, 162, 75, 0.35); border-radius: 10px; padding: 14px 16px; display: flex; gap: 12px; align-items: flex-start;">
-                <span
-                  style="flex: none; width: 1.55em; height: 1.55em; border-radius: 50%; background: #0d1c2a; color: #ffffff; display: inline-flex; align-items: center; justify-content: center; font-weight: bold; font-size: .8em; line-height: 1;">✕</span>
-                <div style="min-width: 0;"><strong style="display: block; color: #0d1c2a; margin: 0 0 4px;">Opened
-                    Skincare & Hygiene Devices</strong><span
-                    style="display: block; color: #0d1c2a; opacity: .88; font-size: .95em;">Facial cleansing brushes,
-                    pore vacuums, ultrasonic scrubbers, or scalp applicator combs once the sterile hygiene seal has been
-                    broken or used directly on skin/scalp.</span></div>
-              </div>
-              <div
-                style="background: #ffffff; border: 1px solid rgba(201, 162, 75, 0.35); border-radius: 10px; padding: 14px 16px; display: flex; gap: 12px; align-items: flex-start;">
-                <span
-                  style="flex: none; width: 1.55em; height: 1.55em; border-radius: 50%; background: #0d1c2a; color: #ffffff; display: inline-flex; align-items: center; justify-content: center; font-weight: bold; font-size: .8em; line-height: 1;">✕</span>
-                <div style="min-width: 0;"><strong style="display: block; color: #0d1c2a; margin: 0 0 4px;">Digital Gift
-                    Cards & Final Sale</strong><span
-                    style="display: block; color: #0d1c2a; opacity: .88; font-size: .95em;">Digital vouchers, gift
-                    cards, and clearance items explicitly marked as Final Sale at checkout.</span></div>
-              </div>
-            </div>
-          </div>
-          <div
-            style="border-inline-start: 4px solid #c9a24b; background: rgba(201, 162, 75, 0.08); border-radius: 8px; padding: 12px 16px; margin: 0 0 1.5em;">
-            <p style="margin: 0; color: #0d1c2a;"><strong>Received a Damaged or Incorrect Item?</strong> Inspect your
-              delivery upon arrival and email <strong>zelmiqo@gmail.com</strong> with your order number and clear photos
-              of the parcel box, shipping label, and product within your <strong>7-day window</strong> so we can resolve
-              it promptly.</p>
-          </div>
-          <div
-            style="background: #ffffff; border: 1px solid rgba(201, 162, 75, 0.35); border-radius: 12px; padding: 16px 18px; margin: 1.75em 0 0;">
-            <p style="margin: 0 0 8px; font-weight: 600; color: #0d1c2a;">Questions about a return, refund, or exchange?
-            </p>
-            <p style="margin: 0 0 4px;"><span style="color: #0d1c2a; opacity: .72;">Email:</span> <a dir="ltr"
-                style="color: #c9a24b; font-weight: 600; white-space: nowrap;"
-                href="mailto:zelmiqo@gmail.com">zelmiqo@gmail.com</a></p>
-            <p style="margin: 0;"><span style="color: #0d1c2a; opacity: .72;">Phone:</span> <a dir="ltr"
-                style="color: #c9a24b; font-weight: 600; white-space: nowrap;"
-                href="tel:+916359268709">+916359268709</a></p>
+        <div class="tab-panel active" id="return-refund-preview-en">
+          <div class="zelmiqo-live-stage">
+<h3 style="font-size: 1.4em; line-height: 1.3; margin: 0 0 .5em; color: #c9a24b; font-weight: bold;">7-Day Golden Returns. Fast, Fair Refunds.</h3>
+<p style="margin: 0 0 1.1em; color: #0d1c2a; opacity: .92;">At <strong style="color: #0d1c2a;">Zelmiqo</strong>, we want you to feel completely confident ordering every smart lifestyle gadget. If your item arrives defective, damaged, or simply isn&rsquo;t right for you, this page clearly explains how returns, exchanges, shipping costs, and refunds work.</p>
+<div style="border-inline-start: 4px solid #c9a24b; background: rgba(201, 162, 75, 0.08); border-radius: 8px; padding: 12px 16px; margin: 0 0 1.75em;">
+<p style="margin: 0; color: #0d1c2a;"><strong>Our 7-Day Golden Guarantee:</strong> You have a full <strong>7 days from delivery</strong> to request a return or exchange. Verified faulty, damaged, or wrong items include <strong>100% free return shipping</strong> and a refund within <strong>7 business days</strong> after inspection.</p>
+</div>
+<div style="background: rgba(201, 162, 75, 0.08); border: 1px solid rgba(201, 162, 75, 0.35); border-radius: 12px; padding: 16px 18px; margin: 0 0 1.75em;">
+<p style="margin: 0 0 10px; font-weight: bold; color: #c9a24b; letter-spacing: .08em; text-transform: uppercase;">Return &amp; refund at a glance</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit,minmax(150px,1fr)); gap: 14px 22px;">
+<div style="min-width: 0;"><span style="display: block; font-size: .85em; color: #0d1c2a; opacity: .72; margin: 0 0 2px;">Return Window</span><strong style="display: block; font-size: 1.05em; font-weight: 600; line-height: 1.35; color: #0d1c2a;">7 Days from Delivery</strong></div>
+<div style="min-width: 0;"><span style="display: block; font-size: .85em; color: #0d1c2a; opacity: .72; margin: 0 0 2px;">Resolution</span><strong style="display: block; font-size: 1.05em; font-weight: 600; line-height: 1.35; color: #0d1c2a;">Full Refund or Exchange</strong></div>
+<div style="min-width: 0;"><span style="display: block; font-size: .85em; color: #0d1c2a; opacity: .72; margin: 0 0 2px;">Return Shipping</span><strong style="display: block; font-size: 1.05em; font-weight: 600; line-height: 1.35; color: #0d1c2a;">Free if Faulty or Wrong</strong></div>
+<div style="min-width: 0;"><span style="display: block; font-size: .85em; color: #0d1c2a; opacity: .72; margin: 0 0 2px;">Refund Speed</span><strong style="display: block; font-size: 1.05em; font-weight: 600; line-height: 1.35; color: #0d1c2a;">Within 7 Business Days</strong></div>
+</div>
+</div>
+<h2 style="font-size: 1.3em; line-height: 1.3; margin: 1.75em 0 .6em; padding-bottom: .35em; color: #0d1c2a; border-bottom: 1px solid rgba(201, 162, 75, 0.35);">How to Return or Exchange an Item</h2>
+<ol style="list-style: none; padding: 0; margin: 0 0 1.5em; color: #0d1c2a;">
+<li style="display: flex; gap: 12px; align-items: flex-start; margin: 0 0 12px;"><span style="flex: none; width: 1.75em; height: 1.75em; border-radius: 50%; background: #c9a24b; color: #ffffff; display: inline-flex; align-items: center; justify-content: center; font-weight: 600; font-size: .9em; line-height: 1;">1</span><span style="padding-top: .15em;"><strong>Contact Us Within 7 Days of Delivery:</strong> Email <strong>zelmiqo@gmail.com</strong> with your order number and whether you prefer a refund or an exchange.</span></li>
+<li style="display: flex; gap: 12px; align-items: flex-start; margin: 0 0 12px;"><span style="flex: none; width: 1.75em; height: 1.75em; border-radius: 50%; background: #c9a24b; color: #ffffff; display: inline-flex; align-items: center; justify-content: center; font-weight: 600; font-size: .9em; line-height: 1;">2</span><span style="padding-top: .15em;"><strong>Keep Packaging &amp; Accessories Complete:</strong> Ensure the device is unused (unless defective upon opening) with its original product box, charging cables, manuals, and unpeeled protective seals intact.</span></li>
+<li style="display: flex; gap: 12px; align-items: flex-start; margin: 0 0 12px;"><span style="flex: none; width: 1.75em; height: 1.75em; border-radius: 50%; background: #c9a24b; color: #ffffff; display: inline-flex; align-items: center; justify-content: center; font-weight: 600; font-size: .9em; line-height: 1;">3</span><span style="padding-top: .15em;"><strong>Receive Return Instructions or Waybill:</strong> Our team confirms eligibility promptly and emails your return courier instructions or prepaid shipping waybill.</span></li>
+<li style="display: flex; gap: 12px; align-items: flex-start; margin: 0 0 12px;"><span style="flex: none; width: 1.75em; height: 1.75em; border-radius: 50%; background: #c9a24b; color: #ffffff; display: inline-flex; align-items: center; justify-content: center; font-weight: 600; font-size: .9em; line-height: 1;">4</span><span style="padding-top: .15em;"><strong>Inspection &amp; Refund in 7 Business Days:</strong> Once your returned parcel reaches our facility and passes verification, your refund goes straight back to your original payment method within <strong>7 business days</strong>.</span></li>
+</ol>
+<h2 style="font-size: 1.3em; line-height: 1.3; margin: 1.75em 0 .6em; padding-bottom: .35em; color: #0d1c2a; border-bottom: 1px solid rgba(201, 162, 75, 0.35);">Return Shipping &amp; Exchanges</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit,minmax(260px,1fr)); gap: 14px; margin: 1.5em 0;">
+<div style="background: #ffffff; border: 1px solid rgba(201, 162, 75, 0.35); border-radius: 12px; padding: 16px 18px;">
+<h2 style="font-size: 1.2em; line-height: 1.3; margin: 0 0 .5em; padding-bottom: .35em; color: #0d1c2a; border-bottom: 1px solid rgba(201, 162, 75, 0.35);">Faulty, Damaged or Wrong Items</h2>
+<p style="margin: 0 0 .75em; color: #0d1c2a;"><strong style="color: #c9a24b;">Zelmiqo covers 100% of return shipping.</strong></p><p style="margin: 0; color: #0d1c2a;">If an item arrives defective, transit-damaged, or different from your order, we pay full return freight and arrange a free replacement or complete refund.</p>
+</div>
+<div style="background: #ffffff; border: 1px solid rgba(201, 162, 75, 0.35); border-radius: 12px; padding: 16px 18px;">
+<h2 style="font-size: 1.2em; line-height: 1.3; margin: 0 0 .5em; padding-bottom: .35em; color: #0d1c2a; border-bottom: 1px solid rgba(201, 162, 75, 0.35);">Change of Mind &amp; Model Exchanges</h2>
+<p style="margin: 0 0 .75em; color: #0d1c2a;"><strong style="color: #c9a24b;">7-Day Unopened Returns &amp; Swaps</strong></p><p style="margin: 0; color: #0d1c2a;">Changed your mind or prefer another gadget model or finish? Return the unopened device within 7 days (customer covers return courier shipping), and we issue your refund or ship your replacement once received.</p>
+</div>
+</div>
+<h2 style="font-size: 1.3em; line-height: 1.3; margin: 1.75em 0 .6em; padding-bottom: .35em; color: #0d1c2a; border-bottom: 1px solid rgba(201, 162, 75, 0.35);">Refund Payment Methods</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit,minmax(250px,1fr)); gap: 14px; margin: 0 0 1.5em;">
+<div style="background: #ffffff; border: 1px solid rgba(201, 162, 75, 0.35); border-radius: 10px; padding: 14px 16px; display: flex; gap: 12px; align-items: flex-start;"><span style="flex: none; width: 1.65em; height: 1.65em; border-radius: 50%; background: #c9a24b; color: #ffffff; display: inline-flex; align-items: center; justify-content: center; font-weight: bold; font-size: .85em; line-height: 1;">✓</span>
+<div style="min-width: 0;"><strong style="display: block; color: #0d1c2a; margin: 0 0 4px;">Mada, Apple Pay, Visa &amp; Mastercard</strong><span style="display: block; color: #0d1c2a; opacity: .88; font-size: .95em;">Approved refunds return directly to the original Visa, Mastercard, Mada card, or Apple Pay account within <strong>7 business days</strong> of return receipt (bank posting times may vary slightly).</span></div>
+</div>
+<div style="background: #ffffff; border: 1px solid rgba(201, 162, 75, 0.35); border-radius: 10px; padding: 14px 16px; display: flex; gap: 12px; align-items: flex-start;"><span style="flex: none; width: 1.65em; height: 1.65em; border-radius: 50%; background: #c9a24b; color: #ffffff; display: inline-flex; align-items: center; justify-content: center; font-weight: bold; font-size: .85em; line-height: 1;">✓</span>
+<div style="min-width: 0;"><strong style="display: block; color: #0d1c2a; margin: 0 0 4px;">Replacement Dispatch Window</strong><span style="display: block; color: #0d1c2a; opacity: .88; font-size: .95em;">Approved replacement items ship swiftly via tracked courier with standard <strong>7&ndash;8 days delivery</strong>.</span></div>
+</div>
+</div>
+<h2 style="font-size: 1.3em; line-height: 1.3; margin: 1.75em 0 .6em; padding-bottom: .35em; color: #0d1c2a; border-bottom: 1px solid rgba(201, 162, 75, 0.35);">Non-Returnable Items &amp; Damaged Arrivals</h2>
+<div style="background: rgba(201, 162, 75, 0.08); border: 1px solid rgba(201, 162, 75, 0.35); border-radius: 12px; padding: 16px 18px; margin: 0 0 1.5em;">
+<p style="margin: 0 0 12px; font-weight: bold; color: #0d1c2a;">For hygiene, safety, and digital security reasons, the following cannot be returned once opened:</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit,minmax(250px,1fr)); gap: 12px;">
+<div style="background: #ffffff; border: 1px solid rgba(201, 162, 75, 0.35); border-radius: 10px; padding: 14px 16px; display: flex; gap: 12px; align-items: flex-start;"><span style="flex: none; width: 1.55em; height: 1.55em; border-radius: 50%; background: #0d1c2a; color: #ffffff; display: inline-flex; align-items: center; justify-content: center; font-weight: bold; font-size: .8em; line-height: 1;">✕</span>
+<div style="min-width: 0;"><strong style="display: block; color: #0d1c2a; margin: 0 0 4px;">Opened Skincare &amp; Hygiene Devices</strong><span style="display: block; color: #0d1c2a; opacity: .88; font-size: .95em;">Facial cleansing brushes, pore vacuums, ultrasonic scrubbers, or scalp applicator combs once the sterile hygiene seal has been broken or used directly on skin/scalp.</span></div>
+</div>
+<div style="background: #ffffff; border: 1px solid rgba(201, 162, 75, 0.35); border-radius: 10px; padding: 14px 16px; display: flex; gap: 12px; align-items: flex-start;"><span style="flex: none; width: 1.55em; height: 1.55em; border-radius: 50%; background: #0d1c2a; color: #ffffff; display: inline-flex; align-items: center; justify-content: center; font-weight: bold; font-size: .8em; line-height: 1;">✕</span>
+<div style="min-width: 0;"><strong style="display: block; color: #0d1c2a; margin: 0 0 4px;">Digital Gift Cards &amp; Final Sale</strong><span style="display: block; color: #0d1c2a; opacity: .88; font-size: .95em;">Digital vouchers, gift cards, and clearance items explicitly marked as Final Sale at checkout.</span></div>
+</div>
+</div>
+</div>
+<div style="border-inline-start: 4px solid #c9a24b; background: rgba(201, 162, 75, 0.08); border-radius: 8px; padding: 12px 16px; margin: 0 0 1.5em;">
+<p style="margin: 0; color: #0d1c2a;"><strong>Received a Damaged or Incorrect Item?</strong> Inspect your delivery upon arrival and email <strong>zelmiqo@gmail.com</strong> with your order number and clear photos of the parcel box, shipping label, and product within your <strong>7-day window</strong> so we can resolve it promptly.</p>
+</div>
+<div style="background: #ffffff; border: 1px solid rgba(201, 162, 75, 0.35); border-radius: 12px; padding: 16px 18px; margin: 1.75em 0 0;">
+<p style="margin: 0 0 8px; font-weight: 600; color: #0d1c2a;">Questions about a return, refund, or exchange?</p>
+<p style="margin: 0 0 4px;"><span style="color: #0d1c2a; opacity: .72;">Email:</span> <a dir="ltr" style="color: #c9a24b; font-weight: 600; white-space: nowrap;" href="mailto:zelmiqo@gmail.com">zelmiqo@gmail.com</a></p>
+<p style="margin: 0;"><span style="color: #0d1c2a; opacity: .72;">Phone:</span> <a dir="ltr" style="color: #c9a24b; font-weight: 600; white-space: nowrap;" href="tel:+916359268709">+916359268709</a></p>
+</div>
           </div>
         </div>
-      </div>
 
-      <div class="tab-panel" id="return-refund-preview-ar">
-        <div class="zelmiqo-live-stage">
-          <div dir="rtl">
-            <h3 style="font-size: 1.4em; line-height: 1.3; margin: 0 0 .5em; color: #c9a24b; font-weight: bold;">ضمان
-              استرجاع لمدة 7 أيام. استرداد سريع وعادل.</h3>
-            <p style="margin: 0 0 1.1em; color: #0d1c2a; opacity: .92;">في <strong
-                style="color: #0d1c2a;">Zelmiqo</strong>، نريدك أن تتسوق كل جهاز ذكي بثقة واطمئنان تام. إذا وصلك المنتج
-              تالفاً أو به عيب مصنعي أو لم يطابق اختيارك، توضح هذه الصفحة بكل شفافية خطوات الإرجاع والاستبدال واسترداد
-              المبلغ.</p>
-            <div
-              style="border-inline-start: 4px solid #c9a24b; background: rgba(201, 162, 75, 0.08); border-radius: 8px; padding: 12px 16px; margin: 0 0 1.75em;">
-              <p style="margin: 0; color: #0d1c2a;"><strong>الضمان الذهبي لمدة 7 أيام:</strong> لديك <strong>7 أيام
-                  كاملة من تاريخ الاستلام</strong> لطلب الإرجاع أو الاستبدال. وفي حال وجود عيب مصنعي أو تلف أو خطأ في
-                الطلب، نتحمل <strong>100% من تكلفة شحن الإرجاع</strong> ونرد المبلغ خلال <strong>7 أيام عمل</strong> بعد
-                المعاينة.</p>
-            </div>
-            <div
-              style="background: rgba(201, 162, 75, 0.08); border: 1px solid rgba(201, 162, 75, 0.35); border-radius: 12px; padding: 16px 18px; margin: 0 0 1.75em;">
-              <p style="margin: 0 0 10px; font-weight: bold; color: #c9a24b;">الإرجاع والاسترداد باختصار</p>
-              <div style="display: grid; grid-template-columns: repeat(auto-fit,minmax(150px,1fr)); gap: 14px 22px;">
-                <div style="min-width: 0;"><span
-                    style="display: block; font-size: .85em; color: #0d1c2a; opacity: .72; margin: 0 0 2px;">مهلة
-                    الإرجاع</span><strong
-                    style="display: block; font-size: 1.05em; font-weight: 600; line-height: 1.35; color: #0d1c2a;">7
-                    أيام من الاستلام</strong></div>
-                <div style="min-width: 0;"><span
-                    style="display: block; font-size: .85em; color: #0d1c2a; opacity: .72; margin: 0 0 2px;">خيارات
-                    الحل</span><strong
-                    style="display: block; font-size: 1.05em; font-weight: 600; line-height: 1.35; color: #0d1c2a;">استرداد
-                    مالي أو استبدال</strong></div>
-                <div style="min-width: 0;"><span
-                    style="display: block; font-size: .85em; color: #0d1c2a; opacity: .72; margin: 0 0 2px;">شحن
-                    الإرجاع</span><strong
-                    style="display: block; font-size: 1.05em; font-weight: 600; line-height: 1.35; color: #0d1c2a;">مجاني
-                    للمنتج المعيب أو الخاطئ</strong></div>
-                <div style="min-width: 0;"><span
-                    style="display: block; font-size: .85em; color: #0d1c2a; opacity: .72; margin: 0 0 2px;">مدة رد
-                    المبلغ</span><strong
-                    style="display: block; font-size: 1.05em; font-weight: 600; line-height: 1.35; color: #0d1c2a;">خلال
-                    7 أيام عمل</strong></div>
-              </div>
-            </div>
-            <h2
-              style="font-size: 1.3em; line-height: 1.3; margin: 1.75em 0 .6em; padding-bottom: .35em; color: #0d1c2a; border-bottom: 1px solid rgba(201, 162, 75, 0.35);">
-              خطوات إرجاع أو استبدال المنتج</h2>
-            <ol style="list-style: none; padding: 0; margin: 0 0 1.5em; color: #0d1c2a;">
-              <li style="display: flex; gap: 12px; align-items: flex-start; margin: 0 0 12px;"><span
-                  style="flex: none; width: 1.75em; height: 1.75em; border-radius: 50%; background: #c9a24b; color: #ffffff; display: inline-flex; align-items: center; justify-content: center; font-weight: 600; font-size: .9em; line-height: 1;">1</span><span
-                  style="padding-top: .15em;"><strong>تواصل معنا خلال 7 أيام من الاستلام:</strong> أرسل بريداً
-                  إلكترونياً إلى <strong>zelmiqo@gmail.com</strong> يتضمن رقم الطلب وما إذا كنت تفضل الاسترداد أو
-                  الاستبدال.</span></li>
-              <li style="display: flex; gap: 12px; align-items: flex-start; margin: 0 0 12px;"><span
-                  style="flex: none; width: 1.75em; height: 1.75em; border-radius: 50%; background: #c9a24b; color: #ffffff; display: inline-flex; align-items: center; justify-content: center; font-weight: 600; font-size: .9em; line-height: 1;">2</span><span
-                  style="padding-top: .15em;"><strong>الحفاظ على العبوة والملحقات كاملة:</strong> تأكد من عدم استخدام
-                  الجهاز (ما لم يكن معيباً عند الفتح) مع وجود العلبة الأصلية وكابلات الشحن والكتيبات وأختام
-                  الحماية.</span></li>
-              <li style="display: flex; gap: 12px; align-items: flex-start; margin: 0 0 12px;"><span
-                  style="flex: none; width: 1.75em; height: 1.75em; border-radius: 50%; background: #c9a24b; color: #ffffff; display: inline-flex; align-items: center; justify-content: center; font-weight: 600; font-size: .9em; line-height: 1;">3</span><span
-                  style="padding-top: .15em;"><strong>استلام تعليمات أو بوليصة الإرجاع:</strong> نؤكد طلبك سريعاً ونزودك
-                  ببوليصة الشحن المدفوعة أو عنوان تسليم المرتجع.</span></li>
-              <li style="display: flex; gap: 12px; align-items: flex-start; margin: 0 0 12px;"><span
-                  style="flex: none; width: 1.75em; height: 1.75em; border-radius: 50%; background: #c9a24b; color: #ffffff; display: inline-flex; align-items: center; justify-content: center; font-weight: 600; font-size: .9em; line-height: 1;">4</span><span
-                  style="padding-top: .15em;"><strong>المعاينة ورد المبلغ خلال 7 أيام عمل:</strong> بمجرد وصول الطرد
-                  وفحص حالته، يُعاد المبلغ إلى وسيلة الدفع الأصلية خلال <strong>7 أيام عمل</strong>.</span></li>
-            </ol>
-            <h2
-              style="font-size: 1.3em; line-height: 1.3; margin: 1.75em 0 .6em; padding-bottom: .35em; color: #0d1c2a; border-bottom: 1px solid rgba(201, 162, 75, 0.35);">
-              تكاليف شحن الإرجاع والاستبدال</h2>
-            <div
-              style="display: grid; grid-template-columns: repeat(auto-fit,minmax(260px,1fr)); gap: 14px; margin: 1.5em 0;">
-              <div
-                style="background: #ffffff; border: 1px solid rgba(201, 162, 75, 0.35); border-radius: 12px; padding: 16px 18px;">
-                <h2
-                  style="font-size: 1.2em; line-height: 1.3; margin: 0 0 .5em; padding-bottom: .35em; color: #0d1c2a; border-bottom: 1px solid rgba(201, 162, 75, 0.35);">
-                  المنتجات المعيبة أو التالفة أو الخاطئة</h2>
-                <p style="margin: 0 0 .75em; color: #0d1c2a;"><strong style="color: #c9a24b;">تتحمل Zelmiqo 100% من شحن
-                    الإرجاع.</strong></p>
-                <p style="margin: 0; color: #0d1c2a;">إذا وصل المنتج بعيب مصنعي أو تلف أثناء النقل أو مختلفاً عن طلبك،
-                  نغطي تكاليف الإرجاع بالكامل ونرسل لك البديل أو نرد المبلغ كاملاً.</p>
-              </div>
-              <div
-                style="background: #ffffff; border: 1px solid rgba(201, 162, 75, 0.35); border-radius: 12px; padding: 16px 18px;">
-                <h2
-                  style="font-size: 1.2em; line-height: 1.3; margin: 0 0 .5em; padding-bottom: .35em; color: #0d1c2a; border-bottom: 1px solid rgba(201, 162, 75, 0.35);">
-                  تغيير الرأي أو استبدال الموديل</h2>
-                <p style="margin: 0 0 .75em; color: #0d1c2a;"><strong style="color: #c9a24b;">إرجاع واستبدال خلال 7
-                    أيام</strong></p>
-                <p style="margin: 0; color: #0d1c2a;">هل ترغب باستبدال الجهاز بموديل أو لون آخر أو تغيير قرار الشراء؟
-                  أرجِع المنتج بحالته الأصلية المغلقة خلال 7 أيام (يتحمل العميل تكلفة الشحن)، ونرد القيمة أو نشحن البديل
-                  فور الاستلام.</p>
-              </div>
-            </div>
-            <h2
-              style="font-size: 1.3em; line-height: 1.3; margin: 1.75em 0 .6em; padding-bottom: .35em; color: #0d1c2a; border-bottom: 1px solid rgba(201, 162, 75, 0.35);">
-              وسائل استرداد الأموال</h2>
-            <div
-              style="display: grid; grid-template-columns: repeat(auto-fit,minmax(250px,1fr)); gap: 14px; margin: 0 0 1.5em;">
-              <div
-                style="background: #ffffff; border: 1px solid rgba(201, 162, 75, 0.35); border-radius: 10px; padding: 14px 16px; display: flex; gap: 12px; align-items: flex-start;">
-                <span
-                  style="flex: none; width: 1.65em; height: 1.65em; border-radius: 50%; background: #c9a24b; color: #ffffff; display: inline-flex; align-items: center; justify-content: center; font-weight: bold; font-size: .85em; line-height: 1;">✓</span>
-                <div style="min-width: 0;"><strong style="display: block; color: #0d1c2a; margin: 0 0 4px;">مدى، أبل
-                    باي، فيزا وماستركارد</strong><span
-                    style="display: block; color: #0d1c2a; opacity: .88; font-size: .95em;">يُعاد المبلغ مباشرة إلى
-                    البطاقة الأصلية (فيزا أو ماستركارد أو مدى) أو حساب أبل باي خلال <strong>7 أيام عمل</strong> من
-                    استلام المرتجع (قد يختلف توقيت الظهور حسب البنك).</span></div>
-              </div>
-              <div
-                style="background: #ffffff; border: 1px solid rgba(201, 162, 75, 0.35); border-radius: 10px; padding: 14px 16px; display: flex; gap: 12px; align-items: flex-start;">
-                <span
-                  style="flex: none; width: 1.65em; height: 1.65em; border-radius: 50%; background: #c9a24b; color: #ffffff; display: inline-flex; align-items: center; justify-content: center; font-weight: bold; font-size: .85em; line-height: 1;">✓</span>
-                <div style="min-width: 0;"><strong style="display: block; color: #0d1c2a; margin: 0 0 4px;">موعد توصيل
-                    الجهاز البديل</strong><span
-                    style="display: block; color: #0d1c2a; opacity: .88; font-size: .95em;">يُشحن البديل المعتمد بسرعة
-                    مع تتبع إلكتروني ويصل ضمن معيار التوصيل المعتاد خلال <strong>7&ndash;8 أيام</strong>.</span></div>
-              </div>
-            </div>
-            <h2
-              style="font-size: 1.3em; line-height: 1.3; margin: 1.75em 0 .6em; padding-bottom: .35em; color: #0d1c2a; border-bottom: 1px solid rgba(201, 162, 75, 0.35);">
-              الاستثناءات الصحية والشحنات المتضررة</h2>
-            <div
-              style="background: rgba(201, 162, 75, 0.08); border: 1px solid rgba(201, 162, 75, 0.35); border-radius: 12px; padding: 16px 18px; margin: 0 0 1.5em;">
-              <p style="margin: 0 0 12px; font-weight: bold; color: #0d1c2a;">حفاظاً على السلامة الصحية والأمان الرقمي،
-                لا يُقبل إرجاع الأصناف التالية بعد فتحها:</p>
-              <div style="display: grid; grid-template-columns: repeat(auto-fit,minmax(250px,1fr)); gap: 12px;">
-                <div
-                  style="background: #ffffff; border: 1px solid rgba(201, 162, 75, 0.35); border-radius: 10px; padding: 14px 16px; display: flex; gap: 12px; align-items: flex-start;">
-                  <span
-                    style="flex: none; width: 1.55em; height: 1.55em; border-radius: 50%; background: #0d1c2a; color: #ffffff; display: inline-flex; align-items: center; justify-content: center; font-weight: bold; font-size: .8em; line-height: 1;">✕</span>
-                  <div style="min-width: 0;"><strong style="display: block; color: #0d1c2a; margin: 0 0 4px;">أجهزة
-                      العناية الشخصية المفتوحة</strong><span
-                      style="display: block; color: #0d1c2a; opacity: .88; font-size: .95em;">فرش تنظيف الوجه، أجهزة سحب
-                      الرؤوس السوداء، مقشرات المسام، وأمشاط فروة الرأس بمجرد فض غلافها الصحي المعقم أو ملامسة
-                      البشرة.</span></div>
-                </div>
-                <div
-                  style="background: #ffffff; border: 1px solid rgba(201, 162, 75, 0.35); border-radius: 10px; padding: 14px 16px; display: flex; gap: 12px; align-items: flex-start;">
-                  <span
-                    style="flex: none; width: 1.55em; height: 1.55em; border-radius: 50%; background: #0d1c2a; color: #ffffff; display: inline-flex; align-items: center; justify-content: center; font-weight: bold; font-size: .8em; line-height: 1;">✕</span>
-                  <div style="min-width: 0;"><strong style="display: block; color: #0d1c2a; margin: 0 0 4px;">بطاقات
-                      الهدايا والتصفيات النهائية</strong><span
-                      style="display: block; color: #0d1c2a; opacity: .88; font-size: .95em;">القسائم والبطاقات الرقمية
-                      أو المنتجات المصنفة صراحةً ضمن التصفية النهائية غير القابلة للاسترجاع.</span></div>
-                </div>
-              </div>
-            </div>
-            <div
-              style="border-inline-start: 4px solid #c9a24b; background: rgba(201, 162, 75, 0.08); border-radius: 8px; padding: 12px 16px; margin: 0 0 1.5em;">
-              <p style="margin: 0; color: #0d1c2a;"><strong>هل وصلك منتج متضرر أو غير مطابق؟</strong> افحص الشحنة عند
-                الاستلام وأرسل رقم الطلب وصوراً واضحة للكرتون وبوليصة الشحن والمنتج إلى
-                <strong>zelmiqo@gmail.com</strong> خلال <strong>مهلة الـ 7 أيام</strong> لمعالجة طلبك فوراً.</p>
-            </div>
-            <div
-              style="background: #ffffff; border: 1px solid rgba(201, 162, 75, 0.35); border-radius: 12px; padding: 16px 18px; margin: 1.75em 0 0;">
-              <p style="margin: 0 0 8px; font-weight: 600; color: #0d1c2a;">هل لديك استفسار حول الإرجاع أو الاستبدال أو
-                رد المبلغ؟</p>
-              <p style="margin: 0 0 4px;"><span style="color: #0d1c2a; opacity: .72;">البريد الإلكتروني:</span> <a
-                  dir="ltr" style="color: #c9a24b; font-weight: 600; white-space: nowrap;"
-                  href="mailto:zelmiqo@gmail.com">zelmiqo@gmail.com</a></p>
-              <p style="margin: 0;"><span style="color: #0d1c2a; opacity: .72;">الهاتف:</span> <a dir="ltr"
-                  style="color: #c9a24b; font-weight: 600; white-space: nowrap;"
-                  href="tel:+916359268709">+916359268709</a></p>
-            </div>
+        <div class="tab-panel" id="return-refund-preview-ar">
+          <div class="zelmiqo-live-stage">
+<div dir="rtl">
+<h3 style="font-size: 1.4em; line-height: 1.3; margin: 0 0 .5em; color: #c9a24b; font-weight: bold;">ضمان استرجاع لمدة 7 أيام. استرداد سريع وعادل.</h3>
+<p style="margin: 0 0 1.1em; color: #0d1c2a; opacity: .92;">في <strong style="color: #0d1c2a;">Zelmiqo</strong>، نريدك أن تتسوق كل جهاز ذكي بثقة واطمئنان تام. إذا وصلك المنتج تالفاً أو به عيب مصنعي أو لم يطابق اختيارك، توضح هذه الصفحة بكل شفافية خطوات الإرجاع والاستبدال واسترداد المبلغ.</p>
+<div style="border-inline-start: 4px solid #c9a24b; background: rgba(201, 162, 75, 0.08); border-radius: 8px; padding: 12px 16px; margin: 0 0 1.75em;">
+<p style="margin: 0; color: #0d1c2a;"><strong>الضمان الذهبي لمدة 7 أيام:</strong> لديك <strong>7 أيام كاملة من تاريخ الاستلام</strong> لطلب الإرجاع أو الاستبدال. وفي حال وجود عيب مصنعي أو تلف أو خطأ في الطلب، نتحمل <strong>100% من تكلفة شحن الإرجاع</strong> ونرد المبلغ خلال <strong>7 أيام عمل</strong> بعد المعاينة.</p>
+</div>
+<div style="background: rgba(201, 162, 75, 0.08); border: 1px solid rgba(201, 162, 75, 0.35); border-radius: 12px; padding: 16px 18px; margin: 0 0 1.75em;">
+<p style="margin: 0 0 10px; font-weight: bold; color: #c9a24b;">الإرجاع والاسترداد باختصار</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit,minmax(150px,1fr)); gap: 14px 22px;">
+<div style="min-width: 0;"><span style="display: block; font-size: .85em; color: #0d1c2a; opacity: .72; margin: 0 0 2px;">مهلة الإرجاع</span><strong style="display: block; font-size: 1.05em; font-weight: 600; line-height: 1.35; color: #0d1c2a;">7 أيام من الاستلام</strong></div>
+<div style="min-width: 0;"><span style="display: block; font-size: .85em; color: #0d1c2a; opacity: .72; margin: 0 0 2px;">خيارات الحل</span><strong style="display: block; font-size: 1.05em; font-weight: 600; line-height: 1.35; color: #0d1c2a;">استرداد مالي أو استبدال</strong></div>
+<div style="min-width: 0;"><span style="display: block; font-size: .85em; color: #0d1c2a; opacity: .72; margin: 0 0 2px;">شحن الإرجاع</span><strong style="display: block; font-size: 1.05em; font-weight: 600; line-height: 1.35; color: #0d1c2a;">مجاني للمنتج المعيب أو الخاطئ</strong></div>
+<div style="min-width: 0;"><span style="display: block; font-size: .85em; color: #0d1c2a; opacity: .72; margin: 0 0 2px;">مدة رد المبلغ</span><strong style="display: block; font-size: 1.05em; font-weight: 600; line-height: 1.35; color: #0d1c2a;">خلال 7 أيام عمل</strong></div>
+</div>
+</div>
+<h2 style="font-size: 1.3em; line-height: 1.3; margin: 1.75em 0 .6em; padding-bottom: .35em; color: #0d1c2a; border-bottom: 1px solid rgba(201, 162, 75, 0.35);">خطوات إرجاع أو استبدال المنتج</h2>
+<ol style="list-style: none; padding: 0; margin: 0 0 1.5em; color: #0d1c2a;">
+<li style="display: flex; gap: 12px; align-items: flex-start; margin: 0 0 12px;"><span style="flex: none; width: 1.75em; height: 1.75em; border-radius: 50%; background: #c9a24b; color: #ffffff; display: inline-flex; align-items: center; justify-content: center; font-weight: 600; font-size: .9em; line-height: 1;">1</span><span style="padding-top: .15em;"><strong>تواصل معنا خلال 7 أيام من الاستلام:</strong> أرسل بريداً إلكترونياً إلى <strong>zelmiqo@gmail.com</strong> يتضمن رقم الطلب وما إذا كنت تفضل الاسترداد أو الاستبدال.</span></li>
+<li style="display: flex; gap: 12px; align-items: flex-start; margin: 0 0 12px;"><span style="flex: none; width: 1.75em; height: 1.75em; border-radius: 50%; background: #c9a24b; color: #ffffff; display: inline-flex; align-items: center; justify-content: center; font-weight: 600; font-size: .9em; line-height: 1;">2</span><span style="padding-top: .15em;"><strong>الحفاظ على العبوة والملحقات كاملة:</strong> تأكد من عدم استخدام الجهاز (ما لم يكن معيباً عند الفتح) مع وجود العلبة الأصلية وكابلات الشحن والكتيبات وأختام الحماية.</span></li>
+<li style="display: flex; gap: 12px; align-items: flex-start; margin: 0 0 12px;"><span style="flex: none; width: 1.75em; height: 1.75em; border-radius: 50%; background: #c9a24b; color: #ffffff; display: inline-flex; align-items: center; justify-content: center; font-weight: 600; font-size: .9em; line-height: 1;">3</span><span style="padding-top: .15em;"><strong>استلام تعليمات أو بوليصة الإرجاع:</strong> نؤكد طلبك سريعاً ونزودك ببوليصة الشحن المدفوعة أو عنوان تسليم المرتجع.</span></li>
+<li style="display: flex; gap: 12px; align-items: flex-start; margin: 0 0 12px;"><span style="flex: none; width: 1.75em; height: 1.75em; border-radius: 50%; background: #c9a24b; color: #ffffff; display: inline-flex; align-items: center; justify-content: center; font-weight: 600; font-size: .9em; line-height: 1;">4</span><span style="padding-top: .15em;"><strong>المعاينة ورد المبلغ خلال 7 أيام عمل:</strong> بمجرد وصول الطرد وفحص حالته، يُعاد المبلغ إلى وسيلة الدفع الأصلية خلال <strong>7 أيام عمل</strong>.</span></li>
+</ol>
+<h2 style="font-size: 1.3em; line-height: 1.3; margin: 1.75em 0 .6em; padding-bottom: .35em; color: #0d1c2a; border-bottom: 1px solid rgba(201, 162, 75, 0.35);">تكاليف شحن الإرجاع والاستبدال</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit,minmax(260px,1fr)); gap: 14px; margin: 1.5em 0;">
+<div style="background: #ffffff; border: 1px solid rgba(201, 162, 75, 0.35); border-radius: 12px; padding: 16px 18px;">
+<h2 style="font-size: 1.2em; line-height: 1.3; margin: 0 0 .5em; padding-bottom: .35em; color: #0d1c2a; border-bottom: 1px solid rgba(201, 162, 75, 0.35);">المنتجات المعيبة أو التالفة أو الخاطئة</h2>
+<p style="margin: 0 0 .75em; color: #0d1c2a;"><strong style="color: #c9a24b;">تتحمل Zelmiqo 100% من شحن الإرجاع.</strong></p><p style="margin: 0; color: #0d1c2a;">إذا وصل المنتج بعيب مصنعي أو تلف أثناء النقل أو مختلفاً عن طلبك، نغطي تكاليف الإرجاع بالكامل ونرسل لك البديل أو نرد المبلغ كاملاً.</p>
+</div>
+<div style="background: #ffffff; border: 1px solid rgba(201, 162, 75, 0.35); border-radius: 12px; padding: 16px 18px;">
+<h2 style="font-size: 1.2em; line-height: 1.3; margin: 0 0 .5em; padding-bottom: .35em; color: #0d1c2a; border-bottom: 1px solid rgba(201, 162, 75, 0.35);">تغيير الرأي أو استبدال الموديل</h2>
+<p style="margin: 0 0 .75em; color: #0d1c2a;"><strong style="color: #c9a24b;">إرجاع واستبدال خلال 7 أيام</strong></p><p style="margin: 0; color: #0d1c2a;">هل ترغب باستبدال الجهاز بموديل أو لون آخر أو تغيير قرار الشراء؟ أرجِع المنتج بحالته الأصلية المغلقة خلال 7 أيام (يتحمل العميل تكلفة الشحن)، ونرد القيمة أو نشحن البديل فور الاستلام.</p>
+</div>
+</div>
+<h2 style="font-size: 1.3em; line-height: 1.3; margin: 1.75em 0 .6em; padding-bottom: .35em; color: #0d1c2a; border-bottom: 1px solid rgba(201, 162, 75, 0.35);">وسائل استرداد الأموال</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit,minmax(250px,1fr)); gap: 14px; margin: 0 0 1.5em;">
+<div style="background: #ffffff; border: 1px solid rgba(201, 162, 75, 0.35); border-radius: 10px; padding: 14px 16px; display: flex; gap: 12px; align-items: flex-start;"><span style="flex: none; width: 1.65em; height: 1.65em; border-radius: 50%; background: #c9a24b; color: #ffffff; display: inline-flex; align-items: center; justify-content: center; font-weight: bold; font-size: .85em; line-height: 1;">✓</span>
+<div style="min-width: 0;"><strong style="display: block; color: #0d1c2a; margin: 0 0 4px;">مدى، أبل باي، فيزا وماستركارد</strong><span style="display: block; color: #0d1c2a; opacity: .88; font-size: .95em;">يُعاد المبلغ مباشرة إلى البطاقة الأصلية (فيزا أو ماستركارد أو مدى) أو حساب أبل باي خلال <strong>7 أيام عمل</strong> من استلام المرتجع (قد يختلف توقيت الظهور حسب البنك).</span></div>
+</div>
+<div style="background: #ffffff; border: 1px solid rgba(201, 162, 75, 0.35); border-radius: 10px; padding: 14px 16px; display: flex; gap: 12px; align-items: flex-start;"><span style="flex: none; width: 1.65em; height: 1.65em; border-radius: 50%; background: #c9a24b; color: #ffffff; display: inline-flex; align-items: center; justify-content: center; font-weight: bold; font-size: .85em; line-height: 1;">✓</span>
+<div style="min-width: 0;"><strong style="display: block; color: #0d1c2a; margin: 0 0 4px;">موعد توصيل الجهاز البديل</strong><span style="display: block; color: #0d1c2a; opacity: .88; font-size: .95em;">يُشحن البديل المعتمد بسرعة مع تتبع إلكتروني ويصل ضمن معيار التوصيل المعتاد خلال <strong>7&ndash;8 أيام</strong>.</span></div>
+</div>
+</div>
+<h2 style="font-size: 1.3em; line-height: 1.3; margin: 1.75em 0 .6em; padding-bottom: .35em; color: #0d1c2a; border-bottom: 1px solid rgba(201, 162, 75, 0.35);">الاستثناءات الصحية والشحنات المتضررة</h2>
+<div style="background: rgba(201, 162, 75, 0.08); border: 1px solid rgba(201, 162, 75, 0.35); border-radius: 12px; padding: 16px 18px; margin: 0 0 1.5em;">
+<p style="margin: 0 0 12px; font-weight: bold; color: #0d1c2a;">حفاظاً على السلامة الصحية والأمان الرقمي، لا يُقبل إرجاع الأصناف التالية بعد فتحها:</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit,minmax(250px,1fr)); gap: 12px;">
+<div style="background: #ffffff; border: 1px solid rgba(201, 162, 75, 0.35); border-radius: 10px; padding: 14px 16px; display: flex; gap: 12px; align-items: flex-start;"><span style="flex: none; width: 1.55em; height: 1.55em; border-radius: 50%; background: #0d1c2a; color: #ffffff; display: inline-flex; align-items: center; justify-content: center; font-weight: bold; font-size: .8em; line-height: 1;">✕</span>
+<div style="min-width: 0;"><strong style="display: block; color: #0d1c2a; margin: 0 0 4px;">أجهزة العناية الشخصية المفتوحة</strong><span style="display: block; color: #0d1c2a; opacity: .88; font-size: .95em;">فرش تنظيف الوجه، أجهزة سحب الرؤوس السوداء، مقشرات المسام، وأمشاط فروة الرأس بمجرد فض غلافها الصحي المعقم أو ملامسة البشرة.</span></div>
+</div>
+<div style="background: #ffffff; border: 1px solid rgba(201, 162, 75, 0.35); border-radius: 10px; padding: 14px 16px; display: flex; gap: 12px; align-items: flex-start;"><span style="flex: none; width: 1.55em; height: 1.55em; border-radius: 50%; background: #0d1c2a; color: #ffffff; display: inline-flex; align-items: center; justify-content: center; font-weight: bold; font-size: .8em; line-height: 1;">✕</span>
+<div style="min-width: 0;"><strong style="display: block; color: #0d1c2a; margin: 0 0 4px;">بطاقات الهدايا والتصفيات النهائية</strong><span style="display: block; color: #0d1c2a; opacity: .88; font-size: .95em;">القسائم والبطاقات الرقمية أو المنتجات المصنفة صراحةً ضمن التصفية النهائية غير القابلة للاسترجاع.</span></div>
+</div>
+</div>
+</div>
+<div style="border-inline-start: 4px solid #c9a24b; background: rgba(201, 162, 75, 0.08); border-radius: 8px; padding: 12px 16px; margin: 0 0 1.5em;">
+<p style="margin: 0; color: #0d1c2a;"><strong>هل وصلك منتج متضرر أو غير مطابق؟</strong> افحص الشحنة عند الاستلام وأرسل رقم الطلب وصوراً واضحة للكرتون وبوليصة الشحن والمنتج إلى <strong>zelmiqo@gmail.com</strong> خلال <strong>مهلة الـ 7 أيام</strong> لمعالجة طلبك فوراً.</p>
+</div>
+<div style="background: #ffffff; border: 1px solid rgba(201, 162, 75, 0.35); border-radius: 12px; padding: 16px 18px; margin: 1.75em 0 0;">
+<p style="margin: 0 0 8px; font-weight: 600; color: #0d1c2a;">هل لديك استفسار حول الإرجاع أو الاستبدال أو رد المبلغ؟</p>
+<p style="margin: 0 0 4px;"><span style="color: #0d1c2a; opacity: .72;">البريد الإلكتروني:</span> <a dir="ltr" style="color: #c9a24b; font-weight: 600; white-space: nowrap;" href="mailto:zelmiqo@gmail.com">zelmiqo@gmail.com</a></p>
+<p style="margin: 0;"><span style="color: #0d1c2a; opacity: .72;">الهاتف:</span> <a dir="ltr" style="color: #c9a24b; font-weight: 600; white-space: nowrap;" href="tel:+916359268709">+916359268709</a></p>
+</div>
+</div>
           </div>
         </div>
-      </div>
 
-      <div class="tab-panel" id="return-refund-code-en">
-        <pre class="code-view"><code>&lt;h3 style=&quot;font-size: 1.4em; line-height: 1.3; margin: 0 0 .5em; color: #c9a24b; font-weight: bold;&quot;&gt;7-Day Golden Returns. Fast, Fair Refunds.&lt;/h3&gt;
-&lt;p style=&quot;margin: 0 0 1.1em; color: #0d1c2a; opacity: .92;&quot;&gt;At &lt;strong style=&quot;color: #0d1c2a;&quot;&gt;Zelmiqo&lt;/strong&gt;, we want you to feel completely confident ordering every smart lifestyle gadget. If your item arrives defective, damaged, or simply isn&rsquo;t right for you, this page clearly explains how returns, exchanges, shipping costs, and refunds work.&lt;/p&gt;
+        <div class="tab-panel" id="return-refund-code-en">
+          <pre class="code-view"><code>&lt;h3 style=&quot;font-size: 1.4em; line-height: 1.3; margin: 0 0 .5em; color: #c9a24b; font-weight: bold;&quot;&gt;7-Day Golden Returns. Fast, Fair Refunds.&lt;/h3&gt;
+&lt;p style=&quot;margin: 0 0 1.1em; color: #0d1c2a; opacity: .92;&quot;&gt;At &lt;strong style=&quot;color: #0d1c2a;&quot;&gt;Zelmiqo&lt;/strong&gt;, we want you to feel completely confident ordering every smart lifestyle gadget. If your item arrives defective, damaged, or simply isn&amp;rsquo;t right for you, this page clearly explains how returns, exchanges, shipping costs, and refunds work.&lt;/p&gt;
 &lt;div style=&quot;border-inline-start: 4px solid #c9a24b; background: rgba(201, 162, 75, 0.08); border-radius: 8px; padding: 12px 16px; margin: 0 0 1.75em;&quot;&gt;
 &lt;p style=&quot;margin: 0; color: #0d1c2a;&quot;&gt;&lt;strong&gt;Our 7-Day Golden Guarantee:&lt;/strong&gt; You have a full &lt;strong&gt;7 days from delivery&lt;/strong&gt; to request a return or exchange. Verified faulty, damaged, or wrong items include &lt;strong&gt;100% free return shipping&lt;/strong&gt; and a refund within &lt;strong&gt;7 business days&lt;/strong&gt; after inspection.&lt;/p&gt;
 &lt;/div&gt;
 &lt;div style=&quot;background: rgba(201, 162, 75, 0.08); border: 1px solid rgba(201, 162, 75, 0.35); border-radius: 12px; padding: 16px 18px; margin: 0 0 1.75em;&quot;&gt;
-&lt;p style=&quot;margin: 0 0 10px; font-weight: bold; color: #c9a24b; letter-spacing: .08em; text-transform: uppercase;&quot;&gt;Return &amp; refund at a glance&lt;/p&gt;
+&lt;p style=&quot;margin: 0 0 10px; font-weight: bold; color: #c9a24b; letter-spacing: .08em; text-transform: uppercase;&quot;&gt;Return &amp;amp; refund at a glance&lt;/p&gt;
 &lt;div style=&quot;display: grid; grid-template-columns: repeat(auto-fit,minmax(150px,1fr)); gap: 14px 22px;&quot;&gt;
 &lt;div style=&quot;min-width: 0;&quot;&gt;&lt;span style=&quot;display: block; font-size: .85em; color: #0d1c2a; opacity: .72; margin: 0 0 2px;&quot;&gt;Return Window&lt;/span&gt;&lt;strong style=&quot;display: block; font-size: 1.05em; font-weight: 600; line-height: 1.35; color: #0d1c2a;&quot;&gt;7 Days from Delivery&lt;/strong&gt;&lt;/div&gt;
 &lt;div style=&quot;min-width: 0;&quot;&gt;&lt;span style=&quot;display: block; font-size: .85em; color: #0d1c2a; opacity: .72; margin: 0 0 2px;&quot;&gt;Resolution&lt;/span&gt;&lt;strong style=&quot;display: block; font-size: 1.05em; font-weight: 600; line-height: 1.35; color: #0d1c2a;&quot;&gt;Full Refund or Exchange&lt;/strong&gt;&lt;/div&gt;
@@ -707,39 +450,39 @@
 &lt;h2 style=&quot;font-size: 1.3em; line-height: 1.3; margin: 1.75em 0 .6em; padding-bottom: .35em; color: #0d1c2a; border-bottom: 1px solid rgba(201, 162, 75, 0.35);&quot;&gt;How to Return or Exchange an Item&lt;/h2&gt;
 &lt;ol style=&quot;list-style: none; padding: 0; margin: 0 0 1.5em; color: #0d1c2a;&quot;&gt;
 &lt;li style=&quot;display: flex; gap: 12px; align-items: flex-start; margin: 0 0 12px;&quot;&gt;&lt;span style=&quot;flex: none; width: 1.75em; height: 1.75em; border-radius: 50%; background: #c9a24b; color: #ffffff; display: inline-flex; align-items: center; justify-content: center; font-weight: 600; font-size: .9em; line-height: 1;&quot;&gt;1&lt;/span&gt;&lt;span style=&quot;padding-top: .15em;&quot;&gt;&lt;strong&gt;Contact Us Within 7 Days of Delivery:&lt;/strong&gt; Email &lt;strong&gt;zelmiqo@gmail.com&lt;/strong&gt; with your order number and whether you prefer a refund or an exchange.&lt;/span&gt;&lt;/li&gt;
-&lt;li style=&quot;display: flex; gap: 12px; align-items: flex-start; margin: 0 0 12px;&quot;&gt;&lt;span style=&quot;flex: none; width: 1.75em; height: 1.75em; border-radius: 50%; background: #c9a24b; color: #ffffff; display: inline-flex; align-items: center; justify-content: center; font-weight: 600; font-size: .9em; line-height: 1;&quot;&gt;2&lt;/span&gt;&lt;span style=&quot;padding-top: .15em;&quot;&gt;&lt;strong&gt;Keep Packaging &amp; Accessories Complete:&lt;/strong&gt; Ensure the device is unused (unless defective upon opening) with its original product box, charging cables, manuals, and unpeeled protective seals intact.&lt;/span&gt;&lt;/li&gt;
+&lt;li style=&quot;display: flex; gap: 12px; align-items: flex-start; margin: 0 0 12px;&quot;&gt;&lt;span style=&quot;flex: none; width: 1.75em; height: 1.75em; border-radius: 50%; background: #c9a24b; color: #ffffff; display: inline-flex; align-items: center; justify-content: center; font-weight: 600; font-size: .9em; line-height: 1;&quot;&gt;2&lt;/span&gt;&lt;span style=&quot;padding-top: .15em;&quot;&gt;&lt;strong&gt;Keep Packaging &amp;amp; Accessories Complete:&lt;/strong&gt; Ensure the device is unused (unless defective upon opening) with its original product box, charging cables, manuals, and unpeeled protective seals intact.&lt;/span&gt;&lt;/li&gt;
 &lt;li style=&quot;display: flex; gap: 12px; align-items: flex-start; margin: 0 0 12px;&quot;&gt;&lt;span style=&quot;flex: none; width: 1.75em; height: 1.75em; border-radius: 50%; background: #c9a24b; color: #ffffff; display: inline-flex; align-items: center; justify-content: center; font-weight: 600; font-size: .9em; line-height: 1;&quot;&gt;3&lt;/span&gt;&lt;span style=&quot;padding-top: .15em;&quot;&gt;&lt;strong&gt;Receive Return Instructions or Waybill:&lt;/strong&gt; Our team confirms eligibility promptly and emails your return courier instructions or prepaid shipping waybill.&lt;/span&gt;&lt;/li&gt;
-&lt;li style=&quot;display: flex; gap: 12px; align-items: flex-start; margin: 0 0 12px;&quot;&gt;&lt;span style=&quot;flex: none; width: 1.75em; height: 1.75em; border-radius: 50%; background: #c9a24b; color: #ffffff; display: inline-flex; align-items: center; justify-content: center; font-weight: 600; font-size: .9em; line-height: 1;&quot;&gt;4&lt;/span&gt;&lt;span style=&quot;padding-top: .15em;&quot;&gt;&lt;strong&gt;Inspection &amp; Refund in 7 Business Days:&lt;/strong&gt; Once your returned parcel reaches our facility and passes verification, your refund goes straight back to your original payment method within &lt;strong&gt;7 business days&lt;/strong&gt;.&lt;/span&gt;&lt;/li&gt;
+&lt;li style=&quot;display: flex; gap: 12px; align-items: flex-start; margin: 0 0 12px;&quot;&gt;&lt;span style=&quot;flex: none; width: 1.75em; height: 1.75em; border-radius: 50%; background: #c9a24b; color: #ffffff; display: inline-flex; align-items: center; justify-content: center; font-weight: 600; font-size: .9em; line-height: 1;&quot;&gt;4&lt;/span&gt;&lt;span style=&quot;padding-top: .15em;&quot;&gt;&lt;strong&gt;Inspection &amp;amp; Refund in 7 Business Days:&lt;/strong&gt; Once your returned parcel reaches our facility and passes verification, your refund goes straight back to your original payment method within &lt;strong&gt;7 business days&lt;/strong&gt;.&lt;/span&gt;&lt;/li&gt;
 &lt;/ol&gt;
-&lt;h2 style=&quot;font-size: 1.3em; line-height: 1.3; margin: 1.75em 0 .6em; padding-bottom: .35em; color: #0d1c2a; border-bottom: 1px solid rgba(201, 162, 75, 0.35);&quot;&gt;Return Shipping &amp; Exchanges&lt;/h2&gt;
+&lt;h2 style=&quot;font-size: 1.3em; line-height: 1.3; margin: 1.75em 0 .6em; padding-bottom: .35em; color: #0d1c2a; border-bottom: 1px solid rgba(201, 162, 75, 0.35);&quot;&gt;Return Shipping &amp;amp; Exchanges&lt;/h2&gt;
 &lt;div style=&quot;display: grid; grid-template-columns: repeat(auto-fit,minmax(260px,1fr)); gap: 14px; margin: 1.5em 0;&quot;&gt;
 &lt;div style=&quot;background: #ffffff; border: 1px solid rgba(201, 162, 75, 0.35); border-radius: 12px; padding: 16px 18px;&quot;&gt;
 &lt;h2 style=&quot;font-size: 1.2em; line-height: 1.3; margin: 0 0 .5em; padding-bottom: .35em; color: #0d1c2a; border-bottom: 1px solid rgba(201, 162, 75, 0.35);&quot;&gt;Faulty, Damaged or Wrong Items&lt;/h2&gt;
 &lt;p style=&quot;margin: 0 0 .75em; color: #0d1c2a;&quot;&gt;&lt;strong style=&quot;color: #c9a24b;&quot;&gt;Zelmiqo covers 100% of return shipping.&lt;/strong&gt;&lt;/p&gt;&lt;p style=&quot;margin: 0; color: #0d1c2a;&quot;&gt;If an item arrives defective, transit-damaged, or different from your order, we pay full return freight and arrange a free replacement or complete refund.&lt;/p&gt;
 &lt;/div&gt;
 &lt;div style=&quot;background: #ffffff; border: 1px solid rgba(201, 162, 75, 0.35); border-radius: 12px; padding: 16px 18px;&quot;&gt;
-&lt;h2 style=&quot;font-size: 1.2em; line-height: 1.3; margin: 0 0 .5em; padding-bottom: .35em; color: #0d1c2a; border-bottom: 1px solid rgba(201, 162, 75, 0.35);&quot;&gt;Change of Mind &amp; Model Exchanges&lt;/h2&gt;
-&lt;p style=&quot;margin: 0 0 .75em; color: #0d1c2a;&quot;&gt;&lt;strong style=&quot;color: #c9a24b;&quot;&gt;7-Day Unopened Returns &amp; Swaps&lt;/strong&gt;&lt;/p&gt;&lt;p style=&quot;margin: 0; color: #0d1c2a;&quot;&gt;Changed your mind or prefer another gadget model or finish? Return the unopened device within 7 days (customer covers return courier shipping), and we issue your refund or ship your replacement once received.&lt;/p&gt;
+&lt;h2 style=&quot;font-size: 1.2em; line-height: 1.3; margin: 0 0 .5em; padding-bottom: .35em; color: #0d1c2a; border-bottom: 1px solid rgba(201, 162, 75, 0.35);&quot;&gt;Change of Mind &amp;amp; Model Exchanges&lt;/h2&gt;
+&lt;p style=&quot;margin: 0 0 .75em; color: #0d1c2a;&quot;&gt;&lt;strong style=&quot;color: #c9a24b;&quot;&gt;7-Day Unopened Returns &amp;amp; Swaps&lt;/strong&gt;&lt;/p&gt;&lt;p style=&quot;margin: 0; color: #0d1c2a;&quot;&gt;Changed your mind or prefer another gadget model or finish? Return the unopened device within 7 days (customer covers return courier shipping), and we issue your refund or ship your replacement once received.&lt;/p&gt;
 &lt;/div&gt;
 &lt;/div&gt;
 &lt;h2 style=&quot;font-size: 1.3em; line-height: 1.3; margin: 1.75em 0 .6em; padding-bottom: .35em; color: #0d1c2a; border-bottom: 1px solid rgba(201, 162, 75, 0.35);&quot;&gt;Refund Payment Methods&lt;/h2&gt;
 &lt;div style=&quot;display: grid; grid-template-columns: repeat(auto-fit,minmax(250px,1fr)); gap: 14px; margin: 0 0 1.5em;&quot;&gt;
 &lt;div style=&quot;background: #ffffff; border: 1px solid rgba(201, 162, 75, 0.35); border-radius: 10px; padding: 14px 16px; display: flex; gap: 12px; align-items: flex-start;&quot;&gt;&lt;span style=&quot;flex: none; width: 1.65em; height: 1.65em; border-radius: 50%; background: #c9a24b; color: #ffffff; display: inline-flex; align-items: center; justify-content: center; font-weight: bold; font-size: .85em; line-height: 1;&quot;&gt;✓&lt;/span&gt;
-&lt;div style=&quot;min-width: 0;&quot;&gt;&lt;strong style=&quot;display: block; color: #0d1c2a; margin: 0 0 4px;&quot;&gt;Mada, Apple Pay, Visa &amp; Mastercard&lt;/strong&gt;&lt;span style=&quot;display: block; color: #0d1c2a; opacity: .88; font-size: .95em;&quot;&gt;Approved refunds return directly to the original Visa, Mastercard, Mada card, or Apple Pay account within &lt;strong&gt;7 business days&lt;/strong&gt; of return receipt (bank posting times may vary slightly).&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;min-width: 0;&quot;&gt;&lt;strong style=&quot;display: block; color: #0d1c2a; margin: 0 0 4px;&quot;&gt;Mada, Apple Pay, Visa &amp;amp; Mastercard&lt;/strong&gt;&lt;span style=&quot;display: block; color: #0d1c2a; opacity: .88; font-size: .95em;&quot;&gt;Approved refunds return directly to the original Visa, Mastercard, Mada card, or Apple Pay account within &lt;strong&gt;7 business days&lt;/strong&gt; of return receipt (bank posting times may vary slightly).&lt;/span&gt;&lt;/div&gt;
 &lt;/div&gt;
 &lt;div style=&quot;background: #ffffff; border: 1px solid rgba(201, 162, 75, 0.35); border-radius: 10px; padding: 14px 16px; display: flex; gap: 12px; align-items: flex-start;&quot;&gt;&lt;span style=&quot;flex: none; width: 1.65em; height: 1.65em; border-radius: 50%; background: #c9a24b; color: #ffffff; display: inline-flex; align-items: center; justify-content: center; font-weight: bold; font-size: .85em; line-height: 1;&quot;&gt;✓&lt;/span&gt;
-&lt;div style=&quot;min-width: 0;&quot;&gt;&lt;strong style=&quot;display: block; color: #0d1c2a; margin: 0 0 4px;&quot;&gt;Replacement Dispatch Window&lt;/strong&gt;&lt;span style=&quot;display: block; color: #0d1c2a; opacity: .88; font-size: .95em;&quot;&gt;Approved replacement items ship swiftly via tracked courier with standard &lt;strong&gt;7&ndash;8 days delivery&lt;/strong&gt;.&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;min-width: 0;&quot;&gt;&lt;strong style=&quot;display: block; color: #0d1c2a; margin: 0 0 4px;&quot;&gt;Replacement Dispatch Window&lt;/strong&gt;&lt;span style=&quot;display: block; color: #0d1c2a; opacity: .88; font-size: .95em;&quot;&gt;Approved replacement items ship swiftly via tracked courier with standard &lt;strong&gt;7&amp;ndash;8 days delivery&lt;/strong&gt;.&lt;/span&gt;&lt;/div&gt;
 &lt;/div&gt;
 &lt;/div&gt;
-&lt;h2 style=&quot;font-size: 1.3em; line-height: 1.3; margin: 1.75em 0 .6em; padding-bottom: .35em; color: #0d1c2a; border-bottom: 1px solid rgba(201, 162, 75, 0.35);&quot;&gt;Non-Returnable Items &amp; Damaged Arrivals&lt;/h2&gt;
+&lt;h2 style=&quot;font-size: 1.3em; line-height: 1.3; margin: 1.75em 0 .6em; padding-bottom: .35em; color: #0d1c2a; border-bottom: 1px solid rgba(201, 162, 75, 0.35);&quot;&gt;Non-Returnable Items &amp;amp; Damaged Arrivals&lt;/h2&gt;
 &lt;div style=&quot;background: rgba(201, 162, 75, 0.08); border: 1px solid rgba(201, 162, 75, 0.35); border-radius: 12px; padding: 16px 18px; margin: 0 0 1.5em;&quot;&gt;
 &lt;p style=&quot;margin: 0 0 12px; font-weight: bold; color: #0d1c2a;&quot;&gt;For hygiene, safety, and digital security reasons, the following cannot be returned once opened:&lt;/p&gt;
 &lt;div style=&quot;display: grid; grid-template-columns: repeat(auto-fit,minmax(250px,1fr)); gap: 12px;&quot;&gt;
 &lt;div style=&quot;background: #ffffff; border: 1px solid rgba(201, 162, 75, 0.35); border-radius: 10px; padding: 14px 16px; display: flex; gap: 12px; align-items: flex-start;&quot;&gt;&lt;span style=&quot;flex: none; width: 1.55em; height: 1.55em; border-radius: 50%; background: #0d1c2a; color: #ffffff; display: inline-flex; align-items: center; justify-content: center; font-weight: bold; font-size: .8em; line-height: 1;&quot;&gt;✕&lt;/span&gt;
-&lt;div style=&quot;min-width: 0;&quot;&gt;&lt;strong style=&quot;display: block; color: #0d1c2a; margin: 0 0 4px;&quot;&gt;Opened Skincare &amp; Hygiene Devices&lt;/strong&gt;&lt;span style=&quot;display: block; color: #0d1c2a; opacity: .88; font-size: .95em;&quot;&gt;Facial cleansing brushes, pore vacuums, ultrasonic scrubbers, or scalp applicator combs once the sterile hygiene seal has been broken or used directly on skin/scalp.&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;min-width: 0;&quot;&gt;&lt;strong style=&quot;display: block; color: #0d1c2a; margin: 0 0 4px;&quot;&gt;Opened Skincare &amp;amp; Hygiene Devices&lt;/strong&gt;&lt;span style=&quot;display: block; color: #0d1c2a; opacity: .88; font-size: .95em;&quot;&gt;Facial cleansing brushes, pore vacuums, ultrasonic scrubbers, or scalp applicator combs once the sterile hygiene seal has been broken or used directly on skin/scalp.&lt;/span&gt;&lt;/div&gt;
 &lt;/div&gt;
 &lt;div style=&quot;background: #ffffff; border: 1px solid rgba(201, 162, 75, 0.35); border-radius: 10px; padding: 14px 16px; display: flex; gap: 12px; align-items: flex-start;&quot;&gt;&lt;span style=&quot;flex: none; width: 1.55em; height: 1.55em; border-radius: 50%; background: #0d1c2a; color: #ffffff; display: inline-flex; align-items: center; justify-content: center; font-weight: bold; font-size: .8em; line-height: 1;&quot;&gt;✕&lt;/span&gt;
-&lt;div style=&quot;min-width: 0;&quot;&gt;&lt;strong style=&quot;display: block; color: #0d1c2a; margin: 0 0 4px;&quot;&gt;Digital Gift Cards &amp; Final Sale&lt;/strong&gt;&lt;span style=&quot;display: block; color: #0d1c2a; opacity: .88; font-size: .95em;&quot;&gt;Digital vouchers, gift cards, and clearance items explicitly marked as Final Sale at checkout.&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;min-width: 0;&quot;&gt;&lt;strong style=&quot;display: block; color: #0d1c2a; margin: 0 0 4px;&quot;&gt;Digital Gift Cards &amp;amp; Final Sale&lt;/strong&gt;&lt;span style=&quot;display: block; color: #0d1c2a; opacity: .88; font-size: .95em;&quot;&gt;Digital vouchers, gift cards, and clearance items explicitly marked as Final Sale at checkout.&lt;/span&gt;&lt;/div&gt;
 &lt;/div&gt;
 &lt;/div&gt;
 &lt;/div&gt;
@@ -751,10 +494,10 @@
 &lt;p style=&quot;margin: 0 0 4px;&quot;&gt;&lt;span style=&quot;color: #0d1c2a; opacity: .72;&quot;&gt;Email:&lt;/span&gt; &lt;a dir=&quot;ltr&quot; style=&quot;color: #c9a24b; font-weight: 600; white-space: nowrap;&quot; href=&quot;mailto:zelmiqo@gmail.com&quot;&gt;zelmiqo@gmail.com&lt;/a&gt;&lt;/p&gt;
 &lt;p style=&quot;margin: 0;&quot;&gt;&lt;span style=&quot;color: #0d1c2a; opacity: .72;&quot;&gt;Phone:&lt;/span&gt; &lt;a dir=&quot;ltr&quot; style=&quot;color: #c9a24b; font-weight: 600; white-space: nowrap;&quot; href=&quot;tel:+916359268709&quot;&gt;+916359268709&lt;/a&gt;&lt;/p&gt;
 &lt;/div&gt;</code></pre>
-      </div>
+        </div>
 
-      <div class="tab-panel" id="return-refund-code-ar">
-        <pre class="code-view"><code>&lt;div dir=&quot;rtl&quot;&gt;
+        <div class="tab-panel" id="return-refund-code-ar">
+          <pre class="code-view"><code>&lt;div dir=&quot;rtl&quot;&gt;
 &lt;h3 style=&quot;font-size: 1.4em; line-height: 1.3; margin: 0 0 .5em; color: #c9a24b; font-weight: bold;&quot;&gt;ضمان استرجاع لمدة 7 أيام. استرداد سريع وعادل.&lt;/h3&gt;
 &lt;p style=&quot;margin: 0 0 1.1em; color: #0d1c2a; opacity: .92;&quot;&gt;في &lt;strong style=&quot;color: #0d1c2a;&quot;&gt;Zelmiqo&lt;/strong&gt;، نريدك أن تتسوق كل جهاز ذكي بثقة واطمئنان تام. إذا وصلك المنتج تالفاً أو به عيب مصنعي أو لم يطابق اختيارك، توضح هذه الصفحة بكل شفافية خطوات الإرجاع والاستبدال واسترداد المبلغ.&lt;/p&gt;
 &lt;div style=&quot;border-inline-start: 4px solid #c9a24b; background: rgba(201, 162, 75, 0.08); border-radius: 8px; padding: 12px 16px; margin: 0 0 1.75em;&quot;&gt;
@@ -793,7 +536,7 @@
 &lt;div style=&quot;min-width: 0;&quot;&gt;&lt;strong style=&quot;display: block; color: #0d1c2a; margin: 0 0 4px;&quot;&gt;مدى، أبل باي، فيزا وماستركارد&lt;/strong&gt;&lt;span style=&quot;display: block; color: #0d1c2a; opacity: .88; font-size: .95em;&quot;&gt;يُعاد المبلغ مباشرة إلى البطاقة الأصلية (فيزا أو ماستركارد أو مدى) أو حساب أبل باي خلال &lt;strong&gt;7 أيام عمل&lt;/strong&gt; من استلام المرتجع (قد يختلف توقيت الظهور حسب البنك).&lt;/span&gt;&lt;/div&gt;
 &lt;/div&gt;
 &lt;div style=&quot;background: #ffffff; border: 1px solid rgba(201, 162, 75, 0.35); border-radius: 10px; padding: 14px 16px; display: flex; gap: 12px; align-items: flex-start;&quot;&gt;&lt;span style=&quot;flex: none; width: 1.65em; height: 1.65em; border-radius: 50%; background: #c9a24b; color: #ffffff; display: inline-flex; align-items: center; justify-content: center; font-weight: bold; font-size: .85em; line-height: 1;&quot;&gt;✓&lt;/span&gt;
-&lt;div style=&quot;min-width: 0;&quot;&gt;&lt;strong style=&quot;display: block; color: #0d1c2a; margin: 0 0 4px;&quot;&gt;موعد توصيل الجهاز البديل&lt;/strong&gt;&lt;span style=&quot;display: block; color: #0d1c2a; opacity: .88; font-size: .95em;&quot;&gt;يُشحن البديل المعتمد بسرعة مع تتبع إلكتروني ويصل ضمن معيار التوصيل المعتاد خلال &lt;strong&gt;7&ndash;8 أيام&lt;/strong&gt;.&lt;/span&gt;&lt;/div&gt;
+&lt;div style=&quot;min-width: 0;&quot;&gt;&lt;strong style=&quot;display: block; color: #0d1c2a; margin: 0 0 4px;&quot;&gt;موعد توصيل الجهاز البديل&lt;/strong&gt;&lt;span style=&quot;display: block; color: #0d1c2a; opacity: .88; font-size: .95em;&quot;&gt;يُشحن البديل المعتمد بسرعة مع تتبع إلكتروني ويصل ضمن معيار التوصيل المعتاد خلال &lt;strong&gt;7&amp;ndash;8 أيام&lt;/strong&gt;.&lt;/span&gt;&lt;/div&gt;
 &lt;/div&gt;
 &lt;/div&gt;
 &lt;h2 style=&quot;font-size: 1.3em; line-height: 1.3; margin: 1.75em 0 .6em; padding-bottom: .35em; color: #0d1c2a; border-bottom: 1px solid rgba(201, 162, 75, 0.35);&quot;&gt;الاستثناءات الصحية والشحنات المتضررة&lt;/h2&gt;
@@ -817,14 +560,14 @@
 &lt;p style=&quot;margin: 0;&quot;&gt;&lt;span style=&quot;color: #0d1c2a; opacity: .72;&quot;&gt;الهاتف:&lt;/span&gt; &lt;a dir=&quot;ltr&quot; style=&quot;color: #c9a24b; font-weight: 600; white-space: nowrap;&quot; href=&quot;tel:+916359268709&quot;&gt;+916359268709&lt;/a&gt;&lt;/p&gt;
 &lt;/div&gt;
 &lt;/div&gt;</code></pre>
-      </div>
-    </section>
+        </div>
+      </section>
   </main>
 
   <div id="toastMsg" class="toast-msg">Copied HTML to clipboard!</div>
 
   <script>
-    const SNIPPETS = { "return-refund": { "en": "<h3 style=\"font-size: 1.4em; line-height: 1.3; margin: 0 0 .5em; color: #c9a24b; font-weight: bold;\">7-Day Golden Returns. Fast, Fair Refunds.<\/h3>\n<p style=\"margin: 0 0 1.1em; color: #0d1c2a; opacity: .92;\">At <strong style=\"color: #0d1c2a;\">Zelmiqo<\/strong>, we want you to feel completely confident ordering every smart lifestyle gadget. If your item arrives defective, damaged, or simply isn&rsquo;t right for you, this page clearly explains how returns, exchanges, shipping costs, and refunds work.<\/p>\n<div style=\"border-inline-start: 4px solid #c9a24b; background: rgba(201, 162, 75, 0.08); border-radius: 8px; padding: 12px 16px; margin: 0 0 1.75em;\">\n<p style=\"margin: 0; color: #0d1c2a;\"><strong>Our 7-Day Golden Guarantee:<\/strong> You have a full <strong>7 days from delivery<\/strong> to request a return or exchange. Verified faulty, damaged, or wrong items include <strong>100% free return shipping<\/strong> and a refund within <strong>7 business days<\/strong> after inspection.<\/p>\n<\/div>\n<div style=\"background: rgba(201, 162, 75, 0.08); border: 1px solid rgba(201, 162, 75, 0.35); border-radius: 12px; padding: 16px 18px; margin: 0 0 1.75em;\">\n<p style=\"margin: 0 0 10px; font-weight: bold; color: #c9a24b; letter-spacing: .08em; text-transform: uppercase;\">Return & refund at a glance<\/p>\n<div style=\"display: grid; grid-template-columns: repeat(auto-fit,minmax(150px,1fr)); gap: 14px 22px;\">\n<div style=\"min-width: 0;\"><span style=\"display: block; font-size: .85em; color: #0d1c2a; opacity: .72; margin: 0 0 2px;\">Return Window<\/span><strong style=\"display: block; font-size: 1.05em; font-weight: 600; line-height: 1.35; color: #0d1c2a;\">7 Days from Delivery<\/strong><\/div>\n<div style=\"min-width: 0;\"><span style=\"display: block; font-size: .85em; color: #0d1c2a; opacity: .72; margin: 0 0 2px;\">Resolution<\/span><strong style=\"display: block; font-size: 1.05em; font-weight: 600; line-height: 1.35; color: #0d1c2a;\">Full Refund or Exchange<\/strong><\/div>\n<div style=\"min-width: 0;\"><span style=\"display: block; font-size: .85em; color: #0d1c2a; opacity: .72; margin: 0 0 2px;\">Return Shipping<\/span><strong style=\"display: block; font-size: 1.05em; font-weight: 600; line-height: 1.35; color: #0d1c2a;\">Free if Faulty or Wrong<\/strong><\/div>\n<div style=\"min-width: 0;\"><span style=\"display: block; font-size: .85em; color: #0d1c2a; opacity: .72; margin: 0 0 2px;\">Refund Speed<\/span><strong style=\"display: block; font-size: 1.05em; font-weight: 600; line-height: 1.35; color: #0d1c2a;\">Within 7 Business Days<\/strong><\/div>\n<\/div>\n<\/div>\n<h2 style=\"font-size: 1.3em; line-height: 1.3; margin: 1.75em 0 .6em; padding-bottom: .35em; color: #0d1c2a; border-bottom: 1px solid rgba(201, 162, 75, 0.35);\">How to Return or Exchange an Item<\/h2>\n<ol style=\"list-style: none; padding: 0; margin: 0 0 1.5em; color: #0d1c2a;\">\n<li style=\"display: flex; gap: 12px; align-items: flex-start; margin: 0 0 12px;\"><span style=\"flex: none; width: 1.75em; height: 1.75em; border-radius: 50%; background: #c9a24b; color: #ffffff; display: inline-flex; align-items: center; justify-content: center; font-weight: 600; font-size: .9em; line-height: 1;\">1<\/span><span style=\"padding-top: .15em;\"><strong>Contact Us Within 7 Days of Delivery:<\/strong> Email <strong>zelmiqo@gmail.com<\/strong> with your order number and whether you prefer a refund or an exchange.<\/span><\/li>\n<li style=\"display: flex; gap: 12px; align-items: flex-start; margin: 0 0 12px;\"><span style=\"flex: none; width: 1.75em; height: 1.75em; border-radius: 50%; background: #c9a24b; color: #ffffff; display: inline-flex; align-items: center; justify-content: center; font-weight: 600; font-size: .9em; line-height: 1;\">2<\/span><span style=\"padding-top: .15em;\"><strong>Keep Packaging & Accessories Complete:<\/strong> Ensure the device is unused (unless defective upon opening) with its original product box, charging cables, manuals, and unpeeled protective seals intact.<\/span><\/li>\n<li style=\"display: flex; gap: 12px; align-items: flex-start; margin: 0 0 12px;\"><span style=\"flex: none; width: 1.75em; height: 1.75em; border-radius: 50%; background: #c9a24b; color: #ffffff; display: inline-flex; align-items: center; justify-content: center; font-weight: 600; font-size: .9em; line-height: 1;\">3<\/span><span style=\"padding-top: .15em;\"><strong>Receive Return Instructions or Waybill:<\/strong> Our team confirms eligibility promptly and emails your return courier instructions or prepaid shipping waybill.<\/span><\/li>\n<li style=\"display: flex; gap: 12px; align-items: flex-start; margin: 0 0 12px;\"><span style=\"flex: none; width: 1.75em; height: 1.75em; border-radius: 50%; background: #c9a24b; color: #ffffff; display: inline-flex; align-items: center; justify-content: center; font-weight: 600; font-size: .9em; line-height: 1;\">4<\/span><span style=\"padding-top: .15em;\"><strong>Inspection & Refund in 7 Business Days:<\/strong> Once your returned parcel reaches our facility and passes verification, your refund goes straight back to your original payment method within <strong>7 business days<\/strong>.<\/span><\/li>\n<\/ol>\n<h2 style=\"font-size: 1.3em; line-height: 1.3; margin: 1.75em 0 .6em; padding-bottom: .35em; color: #0d1c2a; border-bottom: 1px solid rgba(201, 162, 75, 0.35);\">Return Shipping & Exchanges<\/h2>\n<div style=\"display: grid; grid-template-columns: repeat(auto-fit,minmax(260px,1fr)); gap: 14px; margin: 1.5em 0;\">\n<div style=\"background: #ffffff; border: 1px solid rgba(201, 162, 75, 0.35); border-radius: 12px; padding: 16px 18px;\">\n<h2 style=\"font-size: 1.2em; line-height: 1.3; margin: 0 0 .5em; padding-bottom: .35em; color: #0d1c2a; border-bottom: 1px solid rgba(201, 162, 75, 0.35);\">Faulty, Damaged or Wrong Items<\/h2>\n<p style=\"margin: 0 0 .75em; color: #0d1c2a;\"><strong style=\"color: #c9a24b;\">Zelmiqo covers 100% of return shipping.<\/strong><\/p><p style=\"margin: 0; color: #0d1c2a;\">If an item arrives defective, transit-damaged, or different from your order, we pay full return freight and arrange a free replacement or complete refund.<\/p>\n<\/div>\n<div style=\"background: #ffffff; border: 1px solid rgba(201, 162, 75, 0.35); border-radius: 12px; padding: 16px 18px;\">\n<h2 style=\"font-size: 1.2em; line-height: 1.3; margin: 0 0 .5em; padding-bottom: .35em; color: #0d1c2a; border-bottom: 1px solid rgba(201, 162, 75, 0.35);\">Change of Mind & Model Exchanges<\/h2>\n<p style=\"margin: 0 0 .75em; color: #0d1c2a;\"><strong style=\"color: #c9a24b;\">7-Day Unopened Returns & Swaps<\/strong><\/p><p style=\"margin: 0; color: #0d1c2a;\">Changed your mind or prefer another gadget model or finish? Return the unopened device within 7 days (customer covers return courier shipping), and we issue your refund or ship your replacement once received.<\/p>\n<\/div>\n<\/div>\n<h2 style=\"font-size: 1.3em; line-height: 1.3; margin: 1.75em 0 .6em; padding-bottom: .35em; color: #0d1c2a; border-bottom: 1px solid rgba(201, 162, 75, 0.35);\">Refund Payment Methods<\/h2>\n<div style=\"display: grid; grid-template-columns: repeat(auto-fit,minmax(250px,1fr)); gap: 14px; margin: 0 0 1.5em;\">\n<div style=\"background: #ffffff; border: 1px solid rgba(201, 162, 75, 0.35); border-radius: 10px; padding: 14px 16px; display: flex; gap: 12px; align-items: flex-start;\"><span style=\"flex: none; width: 1.65em; height: 1.65em; border-radius: 50%; background: #c9a24b; color: #ffffff; display: inline-flex; align-items: center; justify-content: center; font-weight: bold; font-size: .85em; line-height: 1;\">✓<\/span>\n<div style=\"min-width: 0;\"><strong style=\"display: block; color: #0d1c2a; margin: 0 0 4px;\">Mada, Apple Pay, Visa & Mastercard<\/strong><span style=\"display: block; color: #0d1c2a; opacity: .88; font-size: .95em;\">Approved refunds return directly to the original Visa, Mastercard, Mada card, or Apple Pay account within <strong>7 business days<\/strong> of return receipt (bank posting times may vary slightly).<\/span><\/div>\n<\/div>\n<div style=\"background: #ffffff; border: 1px solid rgba(201, 162, 75, 0.35); border-radius: 10px; padding: 14px 16px; display: flex; gap: 12px; align-items: flex-start;\"><span style=\"flex: none; width: 1.65em; height: 1.65em; border-radius: 50%; background: #c9a24b; color: #ffffff; display: inline-flex; align-items: center; justify-content: center; font-weight: bold; font-size: .85em; line-height: 1;\">✓<\/span>\n<div style=\"min-width: 0;\"><strong style=\"display: block; color: #0d1c2a; margin: 0 0 4px;\">Replacement Dispatch Window<\/strong><span style=\"display: block; color: #0d1c2a; opacity: .88; font-size: .95em;\">Approved replacement items ship swiftly via tracked courier with standard <strong>7&ndash;8 days delivery<\/strong>.<\/span><\/div>\n<\/div>\n<\/div>\n<h2 style=\"font-size: 1.3em; line-height: 1.3; margin: 1.75em 0 .6em; padding-bottom: .35em; color: #0d1c2a; border-bottom: 1px solid rgba(201, 162, 75, 0.35);\">Non-Returnable Items & Damaged Arrivals<\/h2>\n<div style=\"background: rgba(201, 162, 75, 0.08); border: 1px solid rgba(201, 162, 75, 0.35); border-radius: 12px; padding: 16px 18px; margin: 0 0 1.5em;\">\n<p style=\"margin: 0 0 12px; font-weight: bold; color: #0d1c2a;\">For hygiene, safety, and digital security reasons, the following cannot be returned once opened:<\/p>\n<div style=\"display: grid; grid-template-columns: repeat(auto-fit,minmax(250px,1fr)); gap: 12px;\">\n<div style=\"background: #ffffff; border: 1px solid rgba(201, 162, 75, 0.35); border-radius: 10px; padding: 14px 16px; display: flex; gap: 12px; align-items: flex-start;\"><span style=\"flex: none; width: 1.55em; height: 1.55em; border-radius: 50%; background: #0d1c2a; color: #ffffff; display: inline-flex; align-items: center; justify-content: center; font-weight: bold; font-size: .8em; line-height: 1;\">✕<\/span>\n<div style=\"min-width: 0;\"><strong style=\"display: block; color: #0d1c2a; margin: 0 0 4px;\">Opened Skincare & Hygiene Devices<\/strong><span style=\"display: block; color: #0d1c2a; opacity: .88; font-size: .95em;\">Facial cleansing brushes, pore vacuums, ultrasonic scrubbers, or scalp applicator combs once the sterile hygiene seal has been broken or used directly on skin/scalp.<\/span><\/div>\n<\/div>\n<div style=\"background: #ffffff; border: 1px solid rgba(201, 162, 75, 0.35); border-radius: 10px; padding: 14px 16px; display: flex; gap: 12px; align-items: flex-start;\"><span style=\"flex: none; width: 1.55em; height: 1.55em; border-radius: 50%; background: #0d1c2a; color: #ffffff; display: inline-flex; align-items: center; justify-content: center; font-weight: bold; font-size: .8em; line-height: 1;\">✕<\/span>\n<div style=\"min-width: 0;\"><strong style=\"display: block; color: #0d1c2a; margin: 0 0 4px;\">Digital Gift Cards & Final Sale<\/strong><span style=\"display: block; color: #0d1c2a; opacity: .88; font-size: .95em;\">Digital vouchers, gift cards, and clearance items explicitly marked as Final Sale at checkout.<\/span><\/div>\n<\/div>\n<\/div>\n<\/div>\n<div style=\"border-inline-start: 4px solid #c9a24b; background: rgba(201, 162, 75, 0.08); border-radius: 8px; padding: 12px 16px; margin: 0 0 1.5em;\">\n<p style=\"margin: 0; color: #0d1c2a;\"><strong>Received a Damaged or Incorrect Item?<\/strong> Inspect your delivery upon arrival and email <strong>zelmiqo@gmail.com<\/strong> with your order number and clear photos of the parcel box, shipping label, and product within your <strong>7-day window<\/strong> so we can resolve it promptly.<\/p>\n<\/div>\n<div style=\"background: #ffffff; border: 1px solid rgba(201, 162, 75, 0.35); border-radius: 12px; padding: 16px 18px; margin: 1.75em 0 0;\">\n<p style=\"margin: 0 0 8px; font-weight: 600; color: #0d1c2a;\">Questions about a return, refund, or exchange?<\/p>\n<p style=\"margin: 0 0 4px;\"><span style=\"color: #0d1c2a; opacity: .72;\">Email:<\/span> <a dir=\"ltr\" style=\"color: #c9a24b; font-weight: 600; white-space: nowrap;\" href=\"mailto:zelmiqo@gmail.com\">zelmiqo@gmail.com<\/a><\/p>\n<p style=\"margin: 0;\"><span style=\"color: #0d1c2a; opacity: .72;\">Phone:<\/span> <a dir=\"ltr\" style=\"color: #c9a24b; font-weight: 600; white-space: nowrap;\" href=\"tel:+916359268709\">+916359268709<\/a><\/p>\n<\/div>", "ar": "<div dir=\"rtl\">\n<h3 style=\"font-size: 1.4em; line-height: 1.3; margin: 0 0 .5em; color: #c9a24b; font-weight: bold;\">ضمان استرجاع لمدة 7 أيام. استرداد سريع وعادل.<\/h3>\n<p style=\"margin: 0 0 1.1em; color: #0d1c2a; opacity: .92;\">في <strong style=\"color: #0d1c2a;\">Zelmiqo<\/strong>، نريدك أن تتسوق كل جهاز ذكي بثقة واطمئنان تام. إذا وصلك المنتج تالفاً أو به عيب مصنعي أو لم يطابق اختيارك، توضح هذه الصفحة بكل شفافية خطوات الإرجاع والاستبدال واسترداد المبلغ.<\/p>\n<div style=\"border-inline-start: 4px solid #c9a24b; background: rgba(201, 162, 75, 0.08); border-radius: 8px; padding: 12px 16px; margin: 0 0 1.75em;\">\n<p style=\"margin: 0; color: #0d1c2a;\"><strong>الضمان الذهبي لمدة 7 أيام:<\/strong> لديك <strong>7 أيام كاملة من تاريخ الاستلام<\/strong> لطلب الإرجاع أو الاستبدال. وفي حال وجود عيب مصنعي أو تلف أو خطأ في الطلب، نتحمل <strong>100% من تكلفة شحن الإرجاع<\/strong> ونرد المبلغ خلال <strong>7 أيام عمل<\/strong> بعد المعاينة.<\/p>\n<\/div>\n<div style=\"background: rgba(201, 162, 75, 0.08); border: 1px solid rgba(201, 162, 75, 0.35); border-radius: 12px; padding: 16px 18px; margin: 0 0 1.75em;\">\n<p style=\"margin: 0 0 10px; font-weight: bold; color: #c9a24b;\">الإرجاع والاسترداد باختصار<\/p>\n<div style=\"display: grid; grid-template-columns: repeat(auto-fit,minmax(150px,1fr)); gap: 14px 22px;\">\n<div style=\"min-width: 0;\"><span style=\"display: block; font-size: .85em; color: #0d1c2a; opacity: .72; margin: 0 0 2px;\">مهلة الإرجاع<\/span><strong style=\"display: block; font-size: 1.05em; font-weight: 600; line-height: 1.35; color: #0d1c2a;\">7 أيام من الاستلام<\/strong><\/div>\n<div style=\"min-width: 0;\"><span style=\"display: block; font-size: .85em; color: #0d1c2a; opacity: .72; margin: 0 0 2px;\">خيارات الحل<\/span><strong style=\"display: block; font-size: 1.05em; font-weight: 600; line-height: 1.35; color: #0d1c2a;\">استرداد مالي أو استبدال<\/strong><\/div>\n<div style=\"min-width: 0;\"><span style=\"display: block; font-size: .85em; color: #0d1c2a; opacity: .72; margin: 0 0 2px;\">شحن الإرجاع<\/span><strong style=\"display: block; font-size: 1.05em; font-weight: 600; line-height: 1.35; color: #0d1c2a;\">مجاني للمنتج المعيب أو الخاطئ<\/strong><\/div>\n<div style=\"min-width: 0;\"><span style=\"display: block; font-size: .85em; color: #0d1c2a; opacity: .72; margin: 0 0 2px;\">مدة رد المبلغ<\/span><strong style=\"display: block; font-size: 1.05em; font-weight: 600; line-height: 1.35; color: #0d1c2a;\">خلال 7 أيام عمل<\/strong><\/div>\n<\/div>\n<\/div>\n<h2 style=\"font-size: 1.3em; line-height: 1.3; margin: 1.75em 0 .6em; padding-bottom: .35em; color: #0d1c2a; border-bottom: 1px solid rgba(201, 162, 75, 0.35);\">خطوات إرجاع أو استبدال المنتج<\/h2>\n<ol style=\"list-style: none; padding: 0; margin: 0 0 1.5em; color: #0d1c2a;\">\n<li style=\"display: flex; gap: 12px; align-items: flex-start; margin: 0 0 12px;\"><span style=\"flex: none; width: 1.75em; height: 1.75em; border-radius: 50%; background: #c9a24b; color: #ffffff; display: inline-flex; align-items: center; justify-content: center; font-weight: 600; font-size: .9em; line-height: 1;\">1<\/span><span style=\"padding-top: .15em;\"><strong>تواصل معنا خلال 7 أيام من الاستلام:<\/strong> أرسل بريداً إلكترونياً إلى <strong>zelmiqo@gmail.com<\/strong> يتضمن رقم الطلب وما إذا كنت تفضل الاسترداد أو الاستبدال.<\/span><\/li>\n<li style=\"display: flex; gap: 12px; align-items: flex-start; margin: 0 0 12px;\"><span style=\"flex: none; width: 1.75em; height: 1.75em; border-radius: 50%; background: #c9a24b; color: #ffffff; display: inline-flex; align-items: center; justify-content: center; font-weight: 600; font-size: .9em; line-height: 1;\">2<\/span><span style=\"padding-top: .15em;\"><strong>الحفاظ على العبوة والملحقات كاملة:<\/strong> تأكد من عدم استخدام الجهاز (ما لم يكن معيباً عند الفتح) مع وجود العلبة الأصلية وكابلات الشحن والكتيبات وأختام الحماية.<\/span><\/li>\n<li style=\"display: flex; gap: 12px; align-items: flex-start; margin: 0 0 12px;\"><span style=\"flex: none; width: 1.75em; height: 1.75em; border-radius: 50%; background: #c9a24b; color: #ffffff; display: inline-flex; align-items: center; justify-content: center; font-weight: 600; font-size: .9em; line-height: 1;\">3<\/span><span style=\"padding-top: .15em;\"><strong>استلام تعليمات أو بوليصة الإرجاع:<\/strong> نؤكد طلبك سريعاً ونزودك ببوليصة الشحن المدفوعة أو عنوان تسليم المرتجع.<\/span><\/li>\n<li style=\"display: flex; gap: 12px; align-items: flex-start; margin: 0 0 12px;\"><span style=\"flex: none; width: 1.75em; height: 1.75em; border-radius: 50%; background: #c9a24b; color: #ffffff; display: inline-flex; align-items: center; justify-content: center; font-weight: 600; font-size: .9em; line-height: 1;\">4<\/span><span style=\"padding-top: .15em;\"><strong>المعاينة ورد المبلغ خلال 7 أيام عمل:<\/strong> بمجرد وصول الطرد وفحص حالته، يُعاد المبلغ إلى وسيلة الدفع الأصلية خلال <strong>7 أيام عمل<\/strong>.<\/span><\/li>\n<\/ol>\n<h2 style=\"font-size: 1.3em; line-height: 1.3; margin: 1.75em 0 .6em; padding-bottom: .35em; color: #0d1c2a; border-bottom: 1px solid rgba(201, 162, 75, 0.35);\">تكاليف شحن الإرجاع والاستبدال<\/h2>\n<div style=\"display: grid; grid-template-columns: repeat(auto-fit,minmax(260px,1fr)); gap: 14px; margin: 1.5em 0;\">\n<div style=\"background: #ffffff; border: 1px solid rgba(201, 162, 75, 0.35); border-radius: 12px; padding: 16px 18px;\">\n<h2 style=\"font-size: 1.2em; line-height: 1.3; margin: 0 0 .5em; padding-bottom: .35em; color: #0d1c2a; border-bottom: 1px solid rgba(201, 162, 75, 0.35);\">المنتجات المعيبة أو التالفة أو الخاطئة<\/h2>\n<p style=\"margin: 0 0 .75em; color: #0d1c2a;\"><strong style=\"color: #c9a24b;\">تتحمل Zelmiqo 100% من شحن الإرجاع.<\/strong><\/p><p style=\"margin: 0; color: #0d1c2a;\">إذا وصل المنتج بعيب مصنعي أو تلف أثناء النقل أو مختلفاً عن طلبك، نغطي تكاليف الإرجاع بالكامل ونرسل لك البديل أو نرد المبلغ كاملاً.<\/p>\n<\/div>\n<div style=\"background: #ffffff; border: 1px solid rgba(201, 162, 75, 0.35); border-radius: 12px; padding: 16px 18px;\">\n<h2 style=\"font-size: 1.2em; line-height: 1.3; margin: 0 0 .5em; padding-bottom: .35em; color: #0d1c2a; border-bottom: 1px solid rgba(201, 162, 75, 0.35);\">تغيير الرأي أو استبدال الموديل<\/h2>\n<p style=\"margin: 0 0 .75em; color: #0d1c2a;\"><strong style=\"color: #c9a24b;\">إرجاع واستبدال خلال 7 أيام<\/strong><\/p><p style=\"margin: 0; color: #0d1c2a;\">هل ترغب باستبدال الجهاز بموديل أو لون آخر أو تغيير قرار الشراء؟ أرجِع المنتج بحالته الأصلية المغلقة خلال 7 أيام (يتحمل العميل تكلفة الشحن)، ونرد القيمة أو نشحن البديل فور الاستلام.<\/p>\n<\/div>\n<\/div>\n<h2 style=\"font-size: 1.3em; line-height: 1.3; margin: 1.75em 0 .6em; padding-bottom: .35em; color: #0d1c2a; border-bottom: 1px solid rgba(201, 162, 75, 0.35);\">وسائل استرداد الأموال<\/h2>\n<div style=\"display: grid; grid-template-columns: repeat(auto-fit,minmax(250px,1fr)); gap: 14px; margin: 0 0 1.5em;\">\n<div style=\"background: #ffffff; border: 1px solid rgba(201, 162, 75, 0.35); border-radius: 10px; padding: 14px 16px; display: flex; gap: 12px; align-items: flex-start;\"><span style=\"flex: none; width: 1.65em; height: 1.65em; border-radius: 50%; background: #c9a24b; color: #ffffff; display: inline-flex; align-items: center; justify-content: center; font-weight: bold; font-size: .85em; line-height: 1;\">✓<\/span>\n<div style=\"min-width: 0;\"><strong style=\"display: block; color: #0d1c2a; margin: 0 0 4px;\">مدى، أبل باي، فيزا وماستركارد<\/strong><span style=\"display: block; color: #0d1c2a; opacity: .88; font-size: .95em;\">يُعاد المبلغ مباشرة إلى البطاقة الأصلية (فيزا أو ماستركارد أو مدى) أو حساب أبل باي خلال <strong>7 أيام عمل<\/strong> من استلام المرتجع (قد يختلف توقيت الظهور حسب البنك).<\/span><\/div>\n<\/div>\n<div style=\"background: #ffffff; border: 1px solid rgba(201, 162, 75, 0.35); border-radius: 10px; padding: 14px 16px; display: flex; gap: 12px; align-items: flex-start;\"><span style=\"flex: none; width: 1.65em; height: 1.65em; border-radius: 50%; background: #c9a24b; color: #ffffff; display: inline-flex; align-items: center; justify-content: center; font-weight: bold; font-size: .85em; line-height: 1;\">✓<\/span>\n<div style=\"min-width: 0;\"><strong style=\"display: block; color: #0d1c2a; margin: 0 0 4px;\">موعد توصيل الجهاز البديل<\/strong><span style=\"display: block; color: #0d1c2a; opacity: .88; font-size: .95em;\">يُشحن البديل المعتمد بسرعة مع تتبع إلكتروني ويصل ضمن معيار التوصيل المعتاد خلال <strong>7&ndash;8 أيام<\/strong>.<\/span><\/div>\n<\/div>\n<\/div>\n<h2 style=\"font-size: 1.3em; line-height: 1.3; margin: 1.75em 0 .6em; padding-bottom: .35em; color: #0d1c2a; border-bottom: 1px solid rgba(201, 162, 75, 0.35);\">الاستثناءات الصحية والشحنات المتضررة<\/h2>\n<div style=\"background: rgba(201, 162, 75, 0.08); border: 1px solid rgba(201, 162, 75, 0.35); border-radius: 12px; padding: 16px 18px; margin: 0 0 1.5em;\">\n<p style=\"margin: 0 0 12px; font-weight: bold; color: #0d1c2a;\">حفاظاً على السلامة الصحية والأمان الرقمي، لا يُقبل إرجاع الأصناف التالية بعد فتحها:<\/p>\n<div style=\"display: grid; grid-template-columns: repeat(auto-fit,minmax(250px,1fr)); gap: 12px;\">\n<div style=\"background: #ffffff; border: 1px solid rgba(201, 162, 75, 0.35); border-radius: 10px; padding: 14px 16px; display: flex; gap: 12px; align-items: flex-start;\"><span style=\"flex: none; width: 1.55em; height: 1.55em; border-radius: 50%; background: #0d1c2a; color: #ffffff; display: inline-flex; align-items: center; justify-content: center; font-weight: bold; font-size: .8em; line-height: 1;\">✕<\/span>\n<div style=\"min-width: 0;\"><strong style=\"display: block; color: #0d1c2a; margin: 0 0 4px;\">أجهزة العناية الشخصية المفتوحة<\/strong><span style=\"display: block; color: #0d1c2a; opacity: .88; font-size: .95em;\">فرش تنظيف الوجه، أجهزة سحب الرؤوس السوداء، مقشرات المسام، وأمشاط فروة الرأس بمجرد فض غلافها الصحي المعقم أو ملامسة البشرة.<\/span><\/div>\n<\/div>\n<div style=\"background: #ffffff; border: 1px solid rgba(201, 162, 75, 0.35); border-radius: 10px; padding: 14px 16px; display: flex; gap: 12px; align-items: flex-start;\"><span style=\"flex: none; width: 1.55em; height: 1.55em; border-radius: 50%; background: #0d1c2a; color: #ffffff; display: inline-flex; align-items: center; justify-content: center; font-weight: bold; font-size: .8em; line-height: 1;\">✕<\/span>\n<div style=\"min-width: 0;\"><strong style=\"display: block; color: #0d1c2a; margin: 0 0 4px;\">بطاقات الهدايا والتصفيات النهائية<\/strong><span style=\"display: block; color: #0d1c2a; opacity: .88; font-size: .95em;\">القسائم والبطاقات الرقمية أو المنتجات المصنفة صراحةً ضمن التصفية النهائية غير القابلة للاسترجاع.<\/span><\/div>\n<\/div>\n<\/div>\n<\/div>\n<div style=\"border-inline-start: 4px solid #c9a24b; background: rgba(201, 162, 75, 0.08); border-radius: 8px; padding: 12px 16px; margin: 0 0 1.5em;\">\n<p style=\"margin: 0; color: #0d1c2a;\"><strong>هل وصلك منتج متضرر أو غير مطابق؟<\/strong> افحص الشحنة عند الاستلام وأرسل رقم الطلب وصوراً واضحة للكرتون وبوليصة الشحن والمنتج إلى <strong>zelmiqo@gmail.com<\/strong> خلال <strong>مهلة الـ 7 أيام<\/strong> لمعالجة طلبك فوراً.<\/p>\n<\/div>\n<div style=\"background: #ffffff; border: 1px solid rgba(201, 162, 75, 0.35); border-radius: 12px; padding: 16px 18px; margin: 1.75em 0 0;\">\n<p style=\"margin: 0 0 8px; font-weight: 600; color: #0d1c2a;\">هل لديك استفسار حول الإرجاع أو الاستبدال أو رد المبلغ؟<\/p>\n<p style=\"margin: 0 0 4px;\"><span style=\"color: #0d1c2a; opacity: .72;\">البريد الإلكتروني:<\/span> <a dir=\"ltr\" style=\"color: #c9a24b; font-weight: 600; white-space: nowrap;\" href=\"mailto:zelmiqo@gmail.com\">zelmiqo@gmail.com<\/a><\/p>\n<p style=\"margin: 0;\"><span style=\"color: #0d1c2a; opacity: .72;\">الهاتف:<\/span> <a dir=\"ltr\" style=\"color: #c9a24b; font-weight: 600; white-space: nowrap;\" href=\"tel:+916359268709\">+916359268709<\/a><\/p>\n<\/div>\n<\/div>" } };
+    const SNIPPETS = {"return-refund": {"en": "<h3 style=\"font-size: 1.4em; line-height: 1.3; margin: 0 0 .5em; color: #c9a24b; font-weight: bold;\">7-Day Golden Returns. Fast, Fair Refunds.<\/h3>\n<p style=\"margin: 0 0 1.1em; color: #0d1c2a; opacity: .92;\">At <strong style=\"color: #0d1c2a;\">Zelmiqo<\/strong>, we want you to feel completely confident ordering every smart lifestyle gadget. If your item arrives defective, damaged, or simply isn&rsquo;t right for you, this page clearly explains how returns, exchanges, shipping costs, and refunds work.<\/p>\n<div style=\"border-inline-start: 4px solid #c9a24b; background: rgba(201, 162, 75, 0.08); border-radius: 8px; padding: 12px 16px; margin: 0 0 1.75em;\">\n<p style=\"margin: 0; color: #0d1c2a;\"><strong>Our 7-Day Golden Guarantee:<\/strong> You have a full <strong>7 days from delivery<\/strong> to request a return or exchange. Verified faulty, damaged, or wrong items include <strong>100% free return shipping<\/strong> and a refund within <strong>7 business days<\/strong> after inspection.<\/p>\n<\/div>\n<div style=\"background: rgba(201, 162, 75, 0.08); border: 1px solid rgba(201, 162, 75, 0.35); border-radius: 12px; padding: 16px 18px; margin: 0 0 1.75em;\">\n<p style=\"margin: 0 0 10px; font-weight: bold; color: #c9a24b; letter-spacing: .08em; text-transform: uppercase;\">Return &amp; refund at a glance<\/p>\n<div style=\"display: grid; grid-template-columns: repeat(auto-fit,minmax(150px,1fr)); gap: 14px 22px;\">\n<div style=\"min-width: 0;\"><span style=\"display: block; font-size: .85em; color: #0d1c2a; opacity: .72; margin: 0 0 2px;\">Return Window<\/span><strong style=\"display: block; font-size: 1.05em; font-weight: 600; line-height: 1.35; color: #0d1c2a;\">7 Days from Delivery<\/strong><\/div>\n<div style=\"min-width: 0;\"><span style=\"display: block; font-size: .85em; color: #0d1c2a; opacity: .72; margin: 0 0 2px;\">Resolution<\/span><strong style=\"display: block; font-size: 1.05em; font-weight: 600; line-height: 1.35; color: #0d1c2a;\">Full Refund or Exchange<\/strong><\/div>\n<div style=\"min-width: 0;\"><span style=\"display: block; font-size: .85em; color: #0d1c2a; opacity: .72; margin: 0 0 2px;\">Return Shipping<\/span><strong style=\"display: block; font-size: 1.05em; font-weight: 600; line-height: 1.35; color: #0d1c2a;\">Free if Faulty or Wrong<\/strong><\/div>\n<div style=\"min-width: 0;\"><span style=\"display: block; font-size: .85em; color: #0d1c2a; opacity: .72; margin: 0 0 2px;\">Refund Speed<\/span><strong style=\"display: block; font-size: 1.05em; font-weight: 600; line-height: 1.35; color: #0d1c2a;\">Within 7 Business Days<\/strong><\/div>\n<\/div>\n<\/div>\n<h2 style=\"font-size: 1.3em; line-height: 1.3; margin: 1.75em 0 .6em; padding-bottom: .35em; color: #0d1c2a; border-bottom: 1px solid rgba(201, 162, 75, 0.35);\">How to Return or Exchange an Item<\/h2>\n<ol style=\"list-style: none; padding: 0; margin: 0 0 1.5em; color: #0d1c2a;\">\n<li style=\"display: flex; gap: 12px; align-items: flex-start; margin: 0 0 12px;\"><span style=\"flex: none; width: 1.75em; height: 1.75em; border-radius: 50%; background: #c9a24b; color: #ffffff; display: inline-flex; align-items: center; justify-content: center; font-weight: 600; font-size: .9em; line-height: 1;\">1<\/span><span style=\"padding-top: .15em;\"><strong>Contact Us Within 7 Days of Delivery:<\/strong> Email <strong>zelmiqo@gmail.com<\/strong> with your order number and whether you prefer a refund or an exchange.<\/span><\/li>\n<li style=\"display: flex; gap: 12px; align-items: flex-start; margin: 0 0 12px;\"><span style=\"flex: none; width: 1.75em; height: 1.75em; border-radius: 50%; background: #c9a24b; color: #ffffff; display: inline-flex; align-items: center; justify-content: center; font-weight: 600; font-size: .9em; line-height: 1;\">2<\/span><span style=\"padding-top: .15em;\"><strong>Keep Packaging &amp; Accessories Complete:<\/strong> Ensure the device is unused (unless defective upon opening) with its original product box, charging cables, manuals, and unpeeled protective seals intact.<\/span><\/li>\n<li style=\"display: flex; gap: 12px; align-items: flex-start; margin: 0 0 12px;\"><span style=\"flex: none; width: 1.75em; height: 1.75em; border-radius: 50%; background: #c9a24b; color: #ffffff; display: inline-flex; align-items: center; justify-content: center; font-weight: 600; font-size: .9em; line-height: 1;\">3<\/span><span style=\"padding-top: .15em;\"><strong>Receive Return Instructions or Waybill:<\/strong> Our team confirms eligibility promptly and emails your return courier instructions or prepaid shipping waybill.<\/span><\/li>\n<li style=\"display: flex; gap: 12px; align-items: flex-start; margin: 0 0 12px;\"><span style=\"flex: none; width: 1.75em; height: 1.75em; border-radius: 50%; background: #c9a24b; color: #ffffff; display: inline-flex; align-items: center; justify-content: center; font-weight: 600; font-size: .9em; line-height: 1;\">4<\/span><span style=\"padding-top: .15em;\"><strong>Inspection &amp; Refund in 7 Business Days:<\/strong> Once your returned parcel reaches our facility and passes verification, your refund goes straight back to your original payment method within <strong>7 business days<\/strong>.<\/span><\/li>\n<\/ol>\n<h2 style=\"font-size: 1.3em; line-height: 1.3; margin: 1.75em 0 .6em; padding-bottom: .35em; color: #0d1c2a; border-bottom: 1px solid rgba(201, 162, 75, 0.35);\">Return Shipping &amp; Exchanges<\/h2>\n<div style=\"display: grid; grid-template-columns: repeat(auto-fit,minmax(260px,1fr)); gap: 14px; margin: 1.5em 0;\">\n<div style=\"background: #ffffff; border: 1px solid rgba(201, 162, 75, 0.35); border-radius: 12px; padding: 16px 18px;\">\n<h2 style=\"font-size: 1.2em; line-height: 1.3; margin: 0 0 .5em; padding-bottom: .35em; color: #0d1c2a; border-bottom: 1px solid rgba(201, 162, 75, 0.35);\">Faulty, Damaged or Wrong Items<\/h2>\n<p style=\"margin: 0 0 .75em; color: #0d1c2a;\"><strong style=\"color: #c9a24b;\">Zelmiqo covers 100% of return shipping.<\/strong><\/p><p style=\"margin: 0; color: #0d1c2a;\">If an item arrives defective, transit-damaged, or different from your order, we pay full return freight and arrange a free replacement or complete refund.<\/p>\n<\/div>\n<div style=\"background: #ffffff; border: 1px solid rgba(201, 162, 75, 0.35); border-radius: 12px; padding: 16px 18px;\">\n<h2 style=\"font-size: 1.2em; line-height: 1.3; margin: 0 0 .5em; padding-bottom: .35em; color: #0d1c2a; border-bottom: 1px solid rgba(201, 162, 75, 0.35);\">Change of Mind &amp; Model Exchanges<\/h2>\n<p style=\"margin: 0 0 .75em; color: #0d1c2a;\"><strong style=\"color: #c9a24b;\">7-Day Unopened Returns &amp; Swaps<\/strong><\/p><p style=\"margin: 0; color: #0d1c2a;\">Changed your mind or prefer another gadget model or finish? Return the unopened device within 7 days (customer covers return courier shipping), and we issue your refund or ship your replacement once received.<\/p>\n<\/div>\n<\/div>\n<h2 style=\"font-size: 1.3em; line-height: 1.3; margin: 1.75em 0 .6em; padding-bottom: .35em; color: #0d1c2a; border-bottom: 1px solid rgba(201, 162, 75, 0.35);\">Refund Payment Methods<\/h2>\n<div style=\"display: grid; grid-template-columns: repeat(auto-fit,minmax(250px,1fr)); gap: 14px; margin: 0 0 1.5em;\">\n<div style=\"background: #ffffff; border: 1px solid rgba(201, 162, 75, 0.35); border-radius: 10px; padding: 14px 16px; display: flex; gap: 12px; align-items: flex-start;\"><span style=\"flex: none; width: 1.65em; height: 1.65em; border-radius: 50%; background: #c9a24b; color: #ffffff; display: inline-flex; align-items: center; justify-content: center; font-weight: bold; font-size: .85em; line-height: 1;\">✓<\/span>\n<div style=\"min-width: 0;\"><strong style=\"display: block; color: #0d1c2a; margin: 0 0 4px;\">Mada, Apple Pay, Visa &amp; Mastercard<\/strong><span style=\"display: block; color: #0d1c2a; opacity: .88; font-size: .95em;\">Approved refunds return directly to the original Visa, Mastercard, Mada card, or Apple Pay account within <strong>7 business days<\/strong> of return receipt (bank posting times may vary slightly).<\/span><\/div>\n<\/div>\n<div style=\"background: #ffffff; border: 1px solid rgba(201, 162, 75, 0.35); border-radius: 10px; padding: 14px 16px; display: flex; gap: 12px; align-items: flex-start;\"><span style=\"flex: none; width: 1.65em; height: 1.65em; border-radius: 50%; background: #c9a24b; color: #ffffff; display: inline-flex; align-items: center; justify-content: center; font-weight: bold; font-size: .85em; line-height: 1;\">✓<\/span>\n<div style=\"min-width: 0;\"><strong style=\"display: block; color: #0d1c2a; margin: 0 0 4px;\">Replacement Dispatch Window<\/strong><span style=\"display: block; color: #0d1c2a; opacity: .88; font-size: .95em;\">Approved replacement items ship swiftly via tracked courier with standard <strong>7&ndash;8 days delivery<\/strong>.<\/span><\/div>\n<\/div>\n<\/div>\n<h2 style=\"font-size: 1.3em; line-height: 1.3; margin: 1.75em 0 .6em; padding-bottom: .35em; color: #0d1c2a; border-bottom: 1px solid rgba(201, 162, 75, 0.35);\">Non-Returnable Items &amp; Damaged Arrivals<\/h2>\n<div style=\"background: rgba(201, 162, 75, 0.08); border: 1px solid rgba(201, 162, 75, 0.35); border-radius: 12px; padding: 16px 18px; margin: 0 0 1.5em;\">\n<p style=\"margin: 0 0 12px; font-weight: bold; color: #0d1c2a;\">For hygiene, safety, and digital security reasons, the following cannot be returned once opened:<\/p>\n<div style=\"display: grid; grid-template-columns: repeat(auto-fit,minmax(250px,1fr)); gap: 12px;\">\n<div style=\"background: #ffffff; border: 1px solid rgba(201, 162, 75, 0.35); border-radius: 10px; padding: 14px 16px; display: flex; gap: 12px; align-items: flex-start;\"><span style=\"flex: none; width: 1.55em; height: 1.55em; border-radius: 50%; background: #0d1c2a; color: #ffffff; display: inline-flex; align-items: center; justify-content: center; font-weight: bold; font-size: .8em; line-height: 1;\">✕<\/span>\n<div style=\"min-width: 0;\"><strong style=\"display: block; color: #0d1c2a; margin: 0 0 4px;\">Opened Skincare &amp; Hygiene Devices<\/strong><span style=\"display: block; color: #0d1c2a; opacity: .88; font-size: .95em;\">Facial cleansing brushes, pore vacuums, ultrasonic scrubbers, or scalp applicator combs once the sterile hygiene seal has been broken or used directly on skin/scalp.<\/span><\/div>\n<\/div>\n<div style=\"background: #ffffff; border: 1px solid rgba(201, 162, 75, 0.35); border-radius: 10px; padding: 14px 16px; display: flex; gap: 12px; align-items: flex-start;\"><span style=\"flex: none; width: 1.55em; height: 1.55em; border-radius: 50%; background: #0d1c2a; color: #ffffff; display: inline-flex; align-items: center; justify-content: center; font-weight: bold; font-size: .8em; line-height: 1;\">✕<\/span>\n<div style=\"min-width: 0;\"><strong style=\"display: block; color: #0d1c2a; margin: 0 0 4px;\">Digital Gift Cards &amp; Final Sale<\/strong><span style=\"display: block; color: #0d1c2a; opacity: .88; font-size: .95em;\">Digital vouchers, gift cards, and clearance items explicitly marked as Final Sale at checkout.<\/span><\/div>\n<\/div>\n<\/div>\n<\/div>\n<div style=\"border-inline-start: 4px solid #c9a24b; background: rgba(201, 162, 75, 0.08); border-radius: 8px; padding: 12px 16px; margin: 0 0 1.5em;\">\n<p style=\"margin: 0; color: #0d1c2a;\"><strong>Received a Damaged or Incorrect Item?<\/strong> Inspect your delivery upon arrival and email <strong>zelmiqo@gmail.com<\/strong> with your order number and clear photos of the parcel box, shipping label, and product within your <strong>7-day window<\/strong> so we can resolve it promptly.<\/p>\n<\/div>\n<div style=\"background: #ffffff; border: 1px solid rgba(201, 162, 75, 0.35); border-radius: 12px; padding: 16px 18px; margin: 1.75em 0 0;\">\n<p style=\"margin: 0 0 8px; font-weight: 600; color: #0d1c2a;\">Questions about a return, refund, or exchange?<\/p>\n<p style=\"margin: 0 0 4px;\"><span style=\"color: #0d1c2a; opacity: .72;\">Email:<\/span> <a dir=\"ltr\" style=\"color: #c9a24b; font-weight: 600; white-space: nowrap;\" href=\"mailto:zelmiqo@gmail.com\">zelmiqo@gmail.com<\/a><\/p>\n<p style=\"margin: 0;\"><span style=\"color: #0d1c2a; opacity: .72;\">Phone:<\/span> <a dir=\"ltr\" style=\"color: #c9a24b; font-weight: 600; white-space: nowrap;\" href=\"tel:+916359268709\">+916359268709<\/a><\/p>\n<\/div>", "ar": "<div dir=\"rtl\">\n<h3 style=\"font-size: 1.4em; line-height: 1.3; margin: 0 0 .5em; color: #c9a24b; font-weight: bold;\">ضمان استرجاع لمدة 7 أيام. استرداد سريع وعادل.<\/h3>\n<p style=\"margin: 0 0 1.1em; color: #0d1c2a; opacity: .92;\">في <strong style=\"color: #0d1c2a;\">Zelmiqo<\/strong>، نريدك أن تتسوق كل جهاز ذكي بثقة واطمئنان تام. إذا وصلك المنتج تالفاً أو به عيب مصنعي أو لم يطابق اختيارك، توضح هذه الصفحة بكل شفافية خطوات الإرجاع والاستبدال واسترداد المبلغ.<\/p>\n<div style=\"border-inline-start: 4px solid #c9a24b; background: rgba(201, 162, 75, 0.08); border-radius: 8px; padding: 12px 16px; margin: 0 0 1.75em;\">\n<p style=\"margin: 0; color: #0d1c2a;\"><strong>الضمان الذهبي لمدة 7 أيام:<\/strong> لديك <strong>7 أيام كاملة من تاريخ الاستلام<\/strong> لطلب الإرجاع أو الاستبدال. وفي حال وجود عيب مصنعي أو تلف أو خطأ في الطلب، نتحمل <strong>100% من تكلفة شحن الإرجاع<\/strong> ونرد المبلغ خلال <strong>7 أيام عمل<\/strong> بعد المعاينة.<\/p>\n<\/div>\n<div style=\"background: rgba(201, 162, 75, 0.08); border: 1px solid rgba(201, 162, 75, 0.35); border-radius: 12px; padding: 16px 18px; margin: 0 0 1.75em;\">\n<p style=\"margin: 0 0 10px; font-weight: bold; color: #c9a24b;\">الإرجاع والاسترداد باختصار<\/p>\n<div style=\"display: grid; grid-template-columns: repeat(auto-fit,minmax(150px,1fr)); gap: 14px 22px;\">\n<div style=\"min-width: 0;\"><span style=\"display: block; font-size: .85em; color: #0d1c2a; opacity: .72; margin: 0 0 2px;\">مهلة الإرجاع<\/span><strong style=\"display: block; font-size: 1.05em; font-weight: 600; line-height: 1.35; color: #0d1c2a;\">7 أيام من الاستلام<\/strong><\/div>\n<div style=\"min-width: 0;\"><span style=\"display: block; font-size: .85em; color: #0d1c2a; opacity: .72; margin: 0 0 2px;\">خيارات الحل<\/span><strong style=\"display: block; font-size: 1.05em; font-weight: 600; line-height: 1.35; color: #0d1c2a;\">استرداد مالي أو استبدال<\/strong><\/div>\n<div style=\"min-width: 0;\"><span style=\"display: block; font-size: .85em; color: #0d1c2a; opacity: .72; margin: 0 0 2px;\">شحن الإرجاع<\/span><strong style=\"display: block; font-size: 1.05em; font-weight: 600; line-height: 1.35; color: #0d1c2a;\">مجاني للمنتج المعيب أو الخاطئ<\/strong><\/div>\n<div style=\"min-width: 0;\"><span style=\"display: block; font-size: .85em; color: #0d1c2a; opacity: .72; margin: 0 0 2px;\">مدة رد المبلغ<\/span><strong style=\"display: block; font-size: 1.05em; font-weight: 600; line-height: 1.35; color: #0d1c2a;\">خلال 7 أيام عمل<\/strong><\/div>\n<\/div>\n<\/div>\n<h2 style=\"font-size: 1.3em; line-height: 1.3; margin: 1.75em 0 .6em; padding-bottom: .35em; color: #0d1c2a; border-bottom: 1px solid rgba(201, 162, 75, 0.35);\">خطوات إرجاع أو استبدال المنتج<\/h2>\n<ol style=\"list-style: none; padding: 0; margin: 0 0 1.5em; color: #0d1c2a;\">\n<li style=\"display: flex; gap: 12px; align-items: flex-start; margin: 0 0 12px;\"><span style=\"flex: none; width: 1.75em; height: 1.75em; border-radius: 50%; background: #c9a24b; color: #ffffff; display: inline-flex; align-items: center; justify-content: center; font-weight: 600; font-size: .9em; line-height: 1;\">1<\/span><span style=\"padding-top: .15em;\"><strong>تواصل معنا خلال 7 أيام من الاستلام:<\/strong> أرسل بريداً إلكترونياً إلى <strong>zelmiqo@gmail.com<\/strong> يتضمن رقم الطلب وما إذا كنت تفضل الاسترداد أو الاستبدال.<\/span><\/li>\n<li style=\"display: flex; gap: 12px; align-items: flex-start; margin: 0 0 12px;\"><span style=\"flex: none; width: 1.75em; height: 1.75em; border-radius: 50%; background: #c9a24b; color: #ffffff; display: inline-flex; align-items: center; justify-content: center; font-weight: 600; font-size: .9em; line-height: 1;\">2<\/span><span style=\"padding-top: .15em;\"><strong>الحفاظ على العبوة والملحقات كاملة:<\/strong> تأكد من عدم استخدام الجهاز (ما لم يكن معيباً عند الفتح) مع وجود العلبة الأصلية وكابلات الشحن والكتيبات وأختام الحماية.<\/span><\/li>\n<li style=\"display: flex; gap: 12px; align-items: flex-start; margin: 0 0 12px;\"><span style=\"flex: none; width: 1.75em; height: 1.75em; border-radius: 50%; background: #c9a24b; color: #ffffff; display: inline-flex; align-items: center; justify-content: center; font-weight: 600; font-size: .9em; line-height: 1;\">3<\/span><span style=\"padding-top: .15em;\"><strong>استلام تعليمات أو بوليصة الإرجاع:<\/strong> نؤكد طلبك سريعاً ونزودك ببوليصة الشحن المدفوعة أو عنوان تسليم المرتجع.<\/span><\/li>\n<li style=\"display: flex; gap: 12px; align-items: flex-start; margin: 0 0 12px;\"><span style=\"flex: none; width: 1.75em; height: 1.75em; border-radius: 50%; background: #c9a24b; color: #ffffff; display: inline-flex; align-items: center; justify-content: center; font-weight: 600; font-size: .9em; line-height: 1;\">4<\/span><span style=\"padding-top: .15em;\"><strong>المعاينة ورد المبلغ خلال 7 أيام عمل:<\/strong> بمجرد وصول الطرد وفحص حالته، يُعاد المبلغ إلى وسيلة الدفع الأصلية خلال <strong>7 أيام عمل<\/strong>.<\/span><\/li>\n<\/ol>\n<h2 style=\"font-size: 1.3em; line-height: 1.3; margin: 1.75em 0 .6em; padding-bottom: .35em; color: #0d1c2a; border-bottom: 1px solid rgba(201, 162, 75, 0.35);\">تكاليف شحن الإرجاع والاستبدال<\/h2>\n<div style=\"display: grid; grid-template-columns: repeat(auto-fit,minmax(260px,1fr)); gap: 14px; margin: 1.5em 0;\">\n<div style=\"background: #ffffff; border: 1px solid rgba(201, 162, 75, 0.35); border-radius: 12px; padding: 16px 18px;\">\n<h2 style=\"font-size: 1.2em; line-height: 1.3; margin: 0 0 .5em; padding-bottom: .35em; color: #0d1c2a; border-bottom: 1px solid rgba(201, 162, 75, 0.35);\">المنتجات المعيبة أو التالفة أو الخاطئة<\/h2>\n<p style=\"margin: 0 0 .75em; color: #0d1c2a;\"><strong style=\"color: #c9a24b;\">تتحمل Zelmiqo 100% من شحن الإرجاع.<\/strong><\/p><p style=\"margin: 0; color: #0d1c2a;\">إذا وصل المنتج بعيب مصنعي أو تلف أثناء النقل أو مختلفاً عن طلبك، نغطي تكاليف الإرجاع بالكامل ونرسل لك البديل أو نرد المبلغ كاملاً.<\/p>\n<\/div>\n<div style=\"background: #ffffff; border: 1px solid rgba(201, 162, 75, 0.35); border-radius: 12px; padding: 16px 18px;\">\n<h2 style=\"font-size: 1.2em; line-height: 1.3; margin: 0 0 .5em; padding-bottom: .35em; color: #0d1c2a; border-bottom: 1px solid rgba(201, 162, 75, 0.35);\">تغيير الرأي أو استبدال الموديل<\/h2>\n<p style=\"margin: 0 0 .75em; color: #0d1c2a;\"><strong style=\"color: #c9a24b;\">إرجاع واستبدال خلال 7 أيام<\/strong><\/p><p style=\"margin: 0; color: #0d1c2a;\">هل ترغب باستبدال الجهاز بموديل أو لون آخر أو تغيير قرار الشراء؟ أرجِع المنتج بحالته الأصلية المغلقة خلال 7 أيام (يتحمل العميل تكلفة الشحن)، ونرد القيمة أو نشحن البديل فور الاستلام.<\/p>\n<\/div>\n<\/div>\n<h2 style=\"font-size: 1.3em; line-height: 1.3; margin: 1.75em 0 .6em; padding-bottom: .35em; color: #0d1c2a; border-bottom: 1px solid rgba(201, 162, 75, 0.35);\">وسائل استرداد الأموال<\/h2>\n<div style=\"display: grid; grid-template-columns: repeat(auto-fit,minmax(250px,1fr)); gap: 14px; margin: 0 0 1.5em;\">\n<div style=\"background: #ffffff; border: 1px solid rgba(201, 162, 75, 0.35); border-radius: 10px; padding: 14px 16px; display: flex; gap: 12px; align-items: flex-start;\"><span style=\"flex: none; width: 1.65em; height: 1.65em; border-radius: 50%; background: #c9a24b; color: #ffffff; display: inline-flex; align-items: center; justify-content: center; font-weight: bold; font-size: .85em; line-height: 1;\">✓<\/span>\n<div style=\"min-width: 0;\"><strong style=\"display: block; color: #0d1c2a; margin: 0 0 4px;\">مدى، أبل باي، فيزا وماستركارد<\/strong><span style=\"display: block; color: #0d1c2a; opacity: .88; font-size: .95em;\">يُعاد المبلغ مباشرة إلى البطاقة الأصلية (فيزا أو ماستركارد أو مدى) أو حساب أبل باي خلال <strong>7 أيام عمل<\/strong> من استلام المرتجع (قد يختلف توقيت الظهور حسب البنك).<\/span><\/div>\n<\/div>\n<div style=\"background: #ffffff; border: 1px solid rgba(201, 162, 75, 0.35); border-radius: 10px; padding: 14px 16px; display: flex; gap: 12px; align-items: flex-start;\"><span style=\"flex: none; width: 1.65em; height: 1.65em; border-radius: 50%; background: #c9a24b; color: #ffffff; display: inline-flex; align-items: center; justify-content: center; font-weight: bold; font-size: .85em; line-height: 1;\">✓<\/span>\n<div style=\"min-width: 0;\"><strong style=\"display: block; color: #0d1c2a; margin: 0 0 4px;\">موعد توصيل الجهاز البديل<\/strong><span style=\"display: block; color: #0d1c2a; opacity: .88; font-size: .95em;\">يُشحن البديل المعتمد بسرعة مع تتبع إلكتروني ويصل ضمن معيار التوصيل المعتاد خلال <strong>7&ndash;8 أيام<\/strong>.<\/span><\/div>\n<\/div>\n<\/div>\n<h2 style=\"font-size: 1.3em; line-height: 1.3; margin: 1.75em 0 .6em; padding-bottom: .35em; color: #0d1c2a; border-bottom: 1px solid rgba(201, 162, 75, 0.35);\">الاستثناءات الصحية والشحنات المتضررة<\/h2>\n<div style=\"background: rgba(201, 162, 75, 0.08); border: 1px solid rgba(201, 162, 75, 0.35); border-radius: 12px; padding: 16px 18px; margin: 0 0 1.5em;\">\n<p style=\"margin: 0 0 12px; font-weight: bold; color: #0d1c2a;\">حفاظاً على السلامة الصحية والأمان الرقمي، لا يُقبل إرجاع الأصناف التالية بعد فتحها:<\/p>\n<div style=\"display: grid; grid-template-columns: repeat(auto-fit,minmax(250px,1fr)); gap: 12px;\">\n<div style=\"background: #ffffff; border: 1px solid rgba(201, 162, 75, 0.35); border-radius: 10px; padding: 14px 16px; display: flex; gap: 12px; align-items: flex-start;\"><span style=\"flex: none; width: 1.55em; height: 1.55em; border-radius: 50%; background: #0d1c2a; color: #ffffff; display: inline-flex; align-items: center; justify-content: center; font-weight: bold; font-size: .8em; line-height: 1;\">✕<\/span>\n<div style=\"min-width: 0;\"><strong style=\"display: block; color: #0d1c2a; margin: 0 0 4px;\">أجهزة العناية الشخصية المفتوحة<\/strong><span style=\"display: block; color: #0d1c2a; opacity: .88; font-size: .95em;\">فرش تنظيف الوجه، أجهزة سحب الرؤوس السوداء، مقشرات المسام، وأمشاط فروة الرأس بمجرد فض غلافها الصحي المعقم أو ملامسة البشرة.<\/span><\/div>\n<\/div>\n<div style=\"background: #ffffff; border: 1px solid rgba(201, 162, 75, 0.35); border-radius: 10px; padding: 14px 16px; display: flex; gap: 12px; align-items: flex-start;\"><span style=\"flex: none; width: 1.55em; height: 1.55em; border-radius: 50%; background: #0d1c2a; color: #ffffff; display: inline-flex; align-items: center; justify-content: center; font-weight: bold; font-size: .8em; line-height: 1;\">✕<\/span>\n<div style=\"min-width: 0;\"><strong style=\"display: block; color: #0d1c2a; margin: 0 0 4px;\">بطاقات الهدايا والتصفيات النهائية<\/strong><span style=\"display: block; color: #0d1c2a; opacity: .88; font-size: .95em;\">القسائم والبطاقات الرقمية أو المنتجات المصنفة صراحةً ضمن التصفية النهائية غير القابلة للاسترجاع.<\/span><\/div>\n<\/div>\n<\/div>\n<\/div>\n<div style=\"border-inline-start: 4px solid #c9a24b; background: rgba(201, 162, 75, 0.08); border-radius: 8px; padding: 12px 16px; margin: 0 0 1.5em;\">\n<p style=\"margin: 0; color: #0d1c2a;\"><strong>هل وصلك منتج متضرر أو غير مطابق؟<\/strong> افحص الشحنة عند الاستلام وأرسل رقم الطلب وصوراً واضحة للكرتون وبوليصة الشحن والمنتج إلى <strong>zelmiqo@gmail.com<\/strong> خلال <strong>مهلة الـ 7 أيام<\/strong> لمعالجة طلبك فوراً.<\/p>\n<\/div>\n<div style=\"background: #ffffff; border: 1px solid rgba(201, 162, 75, 0.35); border-radius: 12px; padding: 16px 18px; margin: 1.75em 0 0;\">\n<p style=\"margin: 0 0 8px; font-weight: 600; color: #0d1c2a;\">هل لديك استفسار حول الإرجاع أو الاستبدال أو رد المبلغ؟<\/p>\n<p style=\"margin: 0 0 4px;\"><span style=\"color: #0d1c2a; opacity: .72;\">البريد الإلكتروني:<\/span> <a dir=\"ltr\" style=\"color: #c9a24b; font-weight: 600; white-space: nowrap;\" href=\"mailto:zelmiqo@gmail.com\">zelmiqo@gmail.com<\/a><\/p>\n<p style=\"margin: 0;\"><span style=\"color: #0d1c2a; opacity: .72;\">الهاتف:<\/span> <a dir=\"ltr\" style=\"color: #c9a24b; font-weight: 600; white-space: nowrap;\" href=\"tel:+916359268709\">+916359268709<\/a><\/p>\n<\/div>\n<\/div>"}};
 
     function switchTab(pageId, target, btn) {
       const card = document.getElementById("page-" + pageId);
@@ -853,5 +596,4 @@
     }
   </script>
 </body>
-
 </html>

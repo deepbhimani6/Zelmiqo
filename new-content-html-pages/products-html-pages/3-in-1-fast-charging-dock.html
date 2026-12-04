@@ -1,6 +1,5 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -20,20 +19,14 @@
       --red-accent: #e61919;
       --green: #10b981;
     }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
+    * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
       background: #f1f5f9;
       color: var(--text-main);
       line-height: 1.5;
     }
-
+    
     /* Top Header Bar */
     header.top-header {
       background: var(--primary);
@@ -46,22 +39,19 @@
       top: 0;
       z-index: 100;
       border-bottom: 2px solid var(--gold);
-      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
     }
-
     .brand-title {
       display: flex;
       align-items: center;
       gap: 12px;
     }
-
     .brand-title h1 {
       font-size: 20px;
       font-weight: 700;
       color: #fff;
       letter-spacing: 0.5px;
     }
-
     .brand-title .badge {
       background: var(--gold);
       color: var(--primary);
@@ -72,13 +62,11 @@
       text-transform: uppercase;
       letter-spacing: 0.5px;
     }
-
     .header-actions {
       display: flex;
       align-items: center;
       gap: 12px;
     }
-
     .hub-link-btn {
       background: #1e293b;
       color: var(--gold);
@@ -93,12 +81,10 @@
       gap: 6px;
       transition: all 0.2s;
     }
-
     .hub-link-btn:hover {
       background: var(--gold);
       color: var(--primary);
     }
-
     .header-tip {
       color: #94a3b8;
       font-size: 13px;
@@ -120,7 +106,6 @@
       flex-direction: column;
       overflow: hidden;
     }
-
     .visual-toolbar {
       background: #111e2e;
       padding: 10px 14px;
@@ -130,7 +115,6 @@
       border-bottom: 1px solid var(--border-dark);
       z-index: 10;
     }
-
     .visual-toolbar button {
       background: #0f172a;
       color: #94a3b8;
@@ -144,15 +128,13 @@
       outline: none;
       transition: all 0.2s;
     }
-
     .visual-toolbar button.active {
       background: var(--gold);
       color: var(--primary);
       border-color: var(--gold);
       font-weight: 800;
-      box-shadow: 0 0 10px rgba(212, 175, 55, 0.4);
+      box-shadow: 0 0 10px rgba(212,175,55,0.4);
     }
-
     .visual-content {
       flex: 1;
       overflow-y: auto;
@@ -161,25 +143,22 @@
       flex-direction: column;
       align-items: center;
     }
-
     .image-wrapper {
       position: relative;
       width: 100%;
       max-width: 900px;
-      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.5);
       border-radius: 8px;
       overflow: hidden;
       background: #000;
       margin-bottom: 16px;
     }
-
     .image-wrapper img {
       width: 100%;
       height: auto;
       display: block;
       border-radius: 8px;
     }
-
     .slider-hint-box {
       width: 100%;
       max-width: 900px;
@@ -190,7 +169,7 @@
       color: #cbd5e1;
       font-size: 13px;
       margin-top: 4px;
-      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
     }
 
     /* RIGHT PANE: Workstation Copy Cards */
@@ -215,7 +194,6 @@
       z-index: 50;
       border-bottom: 1px solid var(--border);
     }
-
     .section-nav-pills a {
       background: #fff;
       border: 1px solid #cbd5e1;
@@ -231,7 +209,6 @@
       outline: none;
       transition: all 0.2s;
     }
-
     .section-nav-pills a.active {
       background: var(--gold);
       color: var(--primary);
@@ -247,19 +224,16 @@
       border: 1px solid var(--border);
       border-radius: 10px;
       margin-bottom: 24px;
-      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+      box-shadow: 0 2px 8px rgba(0,0,0,0.04);
       transition: all 0.3s ease;
     }
-
     .content-card.highlight {
       border: 2px solid var(--gold);
       box-shadow: 0 0 22px rgba(212, 175, 55, 0.35);
     }
-
     .content-card:hover {
-      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+      box-shadow: 0 4px 16px rgba(0,0,0,0.08);
     }
-
     .card-header {
       background: #f1f5f9;
       padding: 12px 20px;
@@ -269,13 +243,11 @@
       justify-content: space-between;
       align-items: center;
     }
-
     .card-header-title {
       display: flex;
       align-items: center;
       gap: 10px;
     }
-
     .card-main-badge {
       background: var(--red-accent);
       color: #fff;
@@ -284,13 +256,11 @@
       padding: 3px 8px;
       border-radius: 4px;
     }
-
     .card-header h3 {
       font-size: 15px;
       font-weight: 700;
       color: var(--primary);
     }
-
     .section-admin-path {
       font-size: 11px;
       color: #64748b;
@@ -299,7 +269,6 @@
       border-radius: 4px;
       font-family: monospace;
     }
-
     .card-admin-tip {
       background: #f8fafc;
       border-left: 3px solid #3b82f6;
@@ -307,36 +276,30 @@
       font-size: 12px;
       color: #334155;
     }
-
     .card-body {
       padding: 16px 20px;
     }
-
     .field-row {
       margin-bottom: 18px;
       padding-bottom: 18px;
       border-bottom: 1px solid #f1f5f9;
     }
-
     .field-row:last-child {
       margin-bottom: 0;
       padding-bottom: 0;
       border-bottom: none;
     }
-
     .field-header {
       display: flex;
       justify-content: space-between;
       align-items: center;
       margin-bottom: 6px;
     }
-
     .field-title-wrap {
       display: flex;
       align-items: center;
       gap: 8px;
     }
-
     .field-callout-pill {
       background: var(--red-accent);
       color: #fff;
@@ -345,18 +308,15 @@
       padding: 2px 6px;
       border-radius: 4px;
     }
-
     .field-title-text {
       font-size: 13px;
       font-weight: 700;
       color: #0f172a;
     }
-
     .field-target-loc {
       font-size: 11px;
       color: #94a3b8;
     }
-
     .old-content-box {
       background: #fff5f5;
       border-left: 3px solid #f87171;
@@ -366,7 +326,6 @@
       margin-bottom: 8px;
       border-radius: 0 4px 4px 0;
     }
-
     .old-tag {
       font-size: 10px;
       font-weight: 800;
@@ -375,7 +334,6 @@
       margin-bottom: 2px;
       color: #b91c1c;
     }
-
     .old-text {
       font-size: 12px;
       color: #7f1d1d;
@@ -383,7 +341,6 @@
       word-break: break-word;
       line-height: 1.5;
     }
-
     .copy-box {
       background: #f8fafc;
       border: 1px solid var(--border);
@@ -392,11 +349,7 @@
       margin-bottom: 8px;
       position: relative;
     }
-
-    .copy-box:last-child {
-      margin-bottom: 0;
-    }
-
+    .copy-box:last-child { margin-bottom: 0; }
     .content-preview {
       font-size: 13px;
       color: #1e293b;
@@ -404,7 +357,6 @@
       word-break: break-word;
       line-height: 1.5;
     }
-
     .content-preview.arabic {
       direction: rtl;
       text-align: right;
@@ -417,13 +369,11 @@
       margin-top: 4px;
       border-radius: 4px;
     }
-
     .copy-btn-bar {
       display: flex;
       justify-content: flex-end;
       margin-top: 6px;
     }
-
     .copy-btn {
       background: #fff;
       color: var(--primary);
@@ -438,19 +388,16 @@
       gap: 4px;
       transition: all 0.2s;
     }
-
     .copy-btn:hover {
       background: var(--gold);
       color: var(--primary);
       border-color: var(--gold);
     }
-
     .copy-btn.copied {
       background: var(--green);
       color: #fff;
       border-color: var(--green);
     }
-
     .toast {
       position: fixed;
       bottom: 24px;
@@ -462,11 +409,10 @@
       border-radius: 6px;
       font-size: 13px;
       font-weight: 600;
-      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.3);
       z-index: 99999;
       display: none;
     }
-
     .default-icons-bar {
       display: flex;
       flex-wrap: wrap;
@@ -478,7 +424,6 @@
       padding: 8px 12px;
       margin-bottom: 10px;
     }
-
     .default-icons-bar .icons-bar-label {
       font-size: 10px;
       font-weight: 800;
@@ -488,7 +433,6 @@
       margin-right: 4px;
       flex-shrink: 0;
     }
-
     .icon-chip {
       display: inline-flex;
       align-items: center;
@@ -501,26 +445,22 @@
       color: #0d1c2a;
       box-shadow: 0 1px 2px rgba(13, 28, 42, 0.04);
     }
-
     .icon-chip img {
       width: 18px;
       height: 18px;
       object-fit: contain;
       flex-shrink: 0;
     }
-
     .icon-chip .icon-meta {
       display: flex;
       flex-direction: column;
       line-height: 1.2;
     }
-
     .icon-chip .icon-item-title {
       font-weight: 700;
       color: #0d1c2a;
       font-size: 11px;
     }
-
     .icon-chip .icon-search-key {
       font-size: 10px;
       color: #64748b;
@@ -528,7 +468,6 @@
     }
   </style>
 </head>
-
 <body>
 
   <!-- Top Header Bar -->
@@ -550,22 +489,16 @@
     <!-- LEFT PANE: Visual Website with Pixel-Perfect Embedded Callouts -->
     <div class="visual-pane">
       <div class="visual-toolbar">
-        <button class="active" data-key="hero" onclick="selectSection('hero', 'card-product-hero')">1. Purchase
-          Area</button>
+        <button class="active" data-key="hero" onclick="selectSection('hero', 'card-product-hero')">1. Purchase Area</button>
         <button data-key="faqs" onclick="selectSection('faqs', 'card-product-faqs')">2. FAQs Accordion</button>
         <button data-key="two_col" onclick="selectSection('two_col', 'card-product-two-col')">3. Two Col Hero</button>
-        <button data-key="center_4blocks" onclick="selectSection('center_4blocks', 'card-product-center-blocks')">4.
-          Center Img & 4 Blocks</button>
-        <button data-key="benefits_grid" onclick="selectSection('benefits_grid', 'card-product-benefits-grid')">5. 2 Col
-          Img 4 Block</button>
+        <button data-key="center_4blocks" onclick="selectSection('center_4blocks', 'card-product-center-blocks')">4. Center Img & 4 Blocks</button>
+        <button data-key="benefits_grid" onclick="selectSection('benefits_grid', 'card-product-benefits-grid')">5. 2 Col Img 4 Block</button>
         <button data-key="table" onclick="selectSection('table', 'card-product-table')">6. Comparison Table</button>
         <button data-key="marquee" onclick="selectSection('marquee', 'card-product-marquee')">7. Marquee Ribbon</button>
-        <button data-key="customers" onclick="selectSection('customers', 'card-product-customers')">8. Customers
-          Gallery</button>
-        <button data-key="reviews" onclick="selectSection('reviews', 'card-product-reviews')">9. Customer
-          Reviews</button>
-        <button data-key="related" onclick="selectSection('related', 'card-product-related')">10. Related
-          Products</button>
+        <button data-key="customers" onclick="selectSection('customers', 'card-product-customers')">8. Customers Gallery</button>
+        <button data-key="reviews" onclick="selectSection('reviews', 'card-product-reviews')">9. Customer Reviews</button>
+        <button data-key="related" onclick="selectSection('related', 'card-product-related')">10. Related Products</button>
         <button data-key="full" onclick="selectSection('full', 'card-product-seo')">11. Full Page & SEO</button>
       </div>
 
@@ -575,8 +508,7 @@
         </div>
 
         <div class="slider-hint-box" id="sliderHint">
-          <strong>⚡️ Product Purchase Area & Sidebar:</strong> Main gallery, high-converting product title, SAR pricing,
-          trusted payment badges, and purchase CTAs.
+          <strong>⚡️ Product Purchase Area & Sidebar:</strong> Main gallery, high-converting product title, SAR pricing, trusted payment badges, and purchase CTAs.
         </div>
       </div>
     </div>
@@ -586,14 +518,11 @@
 
       <!-- Sticky Navigation Bar for Cards (ScrollSpy Active) -->
       <div class="section-nav-pills" id="sectionNavPills">
-        <a href="javascript:void(0)" class="active" onclick="selectSection('hero', 'card-product-hero')">1. Purchase
-          Area</a>
+        <a href="javascript:void(0)" class="active" onclick="selectSection('hero', 'card-product-hero')">1. Purchase Area</a>
         <a href="javascript:void(0)" onclick="selectSection('faqs', 'card-product-faqs')">2. FAQs</a>
         <a href="javascript:void(0)" onclick="selectSection('two_col', 'card-product-two-col')">3. Two Col Hero</a>
-        <a href="javascript:void(0)" onclick="selectSection('center_4blocks', 'card-product-center-blocks')">4. Center &
-          4 Blocks</a>
-        <a href="javascript:void(0)" onclick="selectSection('benefits_grid', 'card-product-benefits-grid')">5. Benefits
-          Grid</a>
+        <a href="javascript:void(0)" onclick="selectSection('center_4blocks', 'card-product-center-blocks')">4. Center & 4 Blocks</a>
+        <a href="javascript:void(0)" onclick="selectSection('benefits_grid', 'card-product-benefits-grid')">5. Benefits Grid</a>
         <a href="javascript:void(0)" onclick="selectSection('table', 'card-product-table')">6. Comparison Table</a>
         <a href="javascript:void(0)" onclick="selectSection('marquee', 'card-product-marquee')">7. Marquee</a>
         <a href="javascript:void(0)" onclick="selectSection('customers', 'card-product-customers')">8. Customers</a>
@@ -605,7 +534,7 @@
       <!-- ============================================================== -->
       <!-- SECTION 1: FIRST IMAGE & SIDEBAR CONTENT (PURCHASE AREA)       -->
       <!-- ============================================================== -->
-      <!-- ============================================================== -->
+            <!-- ============================================================== -->
       <!-- SECTION 1: FIRST IMAGE & SIDEBAR CONTENT (PURCHASE AREA)       -->
       <!-- ============================================================== -->
       <div class="content-card" id="card-product-hero">
@@ -617,9 +546,7 @@
           <span class="section-admin-path">FatherShops: Catalog > Products > Edit Product (PRD-01)</span>
         </div>
         <div class="card-admin-tip">
-          💡 <strong>Where to update in FatherShops:</strong> Under <strong>Catalog > Products > General & Data
-            Tabs</strong>. Governs product title, subtitle story, hero image badge, and high-converting purchase bullet
-          points.
+          💡 <strong>Where to update in FatherShops:</strong> Under <strong>Catalog > Products > General & Data Tabs</strong>. Governs product title, subtitle story, hero image badge, and high-converting purchase bullet points.
         </div>
         <div class="card-body">
 
@@ -637,15 +564,13 @@
               <div class="old-text">3-in-1 Fast Charging Dock for Phone & AirPods & Apple Watch</div>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="hero-title-en">3-in-1 Fast Charging Dock for Phone, AirPods & Apple Watch
-                Stand</div>
+              <div class="content-preview" id="hero-title-en">3-in-1 Fast Charging Dock for Phone, AirPods & Apple Watch Stand</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('hero-title-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="hero-title-ar">منصة شاحن 3 في 1 السريع للجوال، السماعات، وساعة أبل
-              </div>
+              <div class="content-preview arabic" id="hero-title-ar">منصة شاحن 3 في 1 السريع للجوال، السماعات، وساعة أبل</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('hero-title-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -663,21 +588,16 @@
             </div>
             <div class="old-content-box">
               <div class="old-tag">Live Site Existing Content:</div>
-              <div class="old-text">Every Device, One Charging Dock<br>Charge your phone, AirPods, and Apple Watch
-                together — no more cable clutter on your desk</div>
+              <div class="old-text">Every Device, One Charging Dock<br>Charge your phone, AirPods, and Apple Watch together — no more cable clutter on your desk</div>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="hero-subtitle-en">All Your Daily Essentials in One Place<br>Charge your
-                phone, Apple Watch, and AirPods together with zero cable clutter. Fast 7–8 days delivery across Saudi
-                Arabia.</div>
+              <div class="content-preview" id="hero-subtitle-en">All Your Daily Essentials in One Place<br>Charge your phone, Apple Watch, and AirPods together with zero cable clutter. Fast 7–8 days delivery across Saudi Arabia.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('hero-subtitle-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="hero-subtitle-ar">كل أجهزتك اليومية في مكان واحد<br>اشحن جوالك
-                وساعة أبل وسماعات الإيربودز معاً بكل سهولة وبدون فوضى أسلاك، مع توصيل سريع خلال 7–8 أيام لكافة مدن
-                المملكة.</div>
+              <div class="content-preview arabic" id="hero-subtitle-ar">كل أجهزتك اليومية في مكان واحد<br>اشحن جوالك وساعة أبل وسماعات الإيربودز معاً بكل سهولة وبدون فوضى أسلاك، مع توصيل سريع خلال 7–8 أيام لكافة مدن المملكة.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('hero-subtitle-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -695,40 +615,26 @@
             </div>
             <div class="old-content-box">
               <div class="old-tag">Live Site Existing Content:</div>
-              <div class="old-text">• All devices in one place<br>• Clean desk, no cable mess<br>• Phone upright while
-                charging<br>• Built-in watch stand</div>
+              <div class="old-text">• All devices in one place<br>• Clean desk, no cable mess<br>• Phone upright while charging<br>• Built-in watch stand</div>
             </div>
             <div class="default-icons-bar">
               <span class="icons-bar-label">Icons (default-icons):</span>
-              <span class="icon-chip" title="default-icons/image (30).png -&gt; ri-flashlight-line"><img
-                  src="../assets/default-icons/flashlight.png" alt="ri-flashlight-line"><span class="icon-meta"><span
-                    class="icon-item-title">15W Qi Fast Wireless Charging</span><span
-                    class="icon-search-key">ri-flashlight-line</span></span></span><span class="icon-chip"
-                title="default-icons/image (32).png -&gt; ri-plug-line"><img src="../assets/default-icons/plug.png"
-                  alt="ri-plug-line"><span class="icon-meta"><span class="icon-item-title">Clean Desk, Zero Cable
-                    Clutter</span><span class="icon-search-key">ri-plug-line</span></span></span><span class="icon-chip"
-                title="default-icons/image (46).png -&gt; ri-smartphone-line"><img
-                  src="../assets/default-icons/smartphone.png" alt="ri-smartphone-line"><span class="icon-meta"><span
-                    class="icon-item-title">60° Screen View for Face ID</span><span
-                    class="icon-search-key">ri-smartphone-line</span></span></span><span class="icon-chip"
-                title="default-icons/image (6).png -&gt; watch"><img src="../assets/default-icons/watch.png"
-                  alt="watch"><span class="icon-meta"><span class="icon-item-title">Dedicated Apple Watch
-                    Stand</span><span class="icon-search-key">watch</span></span></span>
+              <span class="icon-chip" title="default-icons/image (30).png -&gt; ri-flashlight-line"><img src="../assets/default-icons/flashlight.png" alt="ri-flashlight-line"><span class="icon-meta"><span class="icon-item-title">15W Qi Fast Wireless Charging</span><span class="icon-search-key">ri-flashlight-line</span></span></span><span class="icon-chip" title="default-icons/image (32).png -&gt; ri-plug-line"><img src="../assets/default-icons/plug.png" alt="ri-plug-line"><span class="icon-meta"><span class="icon-item-title">Clean Desk, Zero Cable Clutter</span><span class="icon-search-key">ri-plug-line</span></span></span><span class="icon-chip" title="default-icons/image (46).png -&gt; ri-smartphone-line"><img src="../assets/default-icons/smartphone.png" alt="ri-smartphone-line"><span class="icon-meta"><span class="icon-item-title">60° Screen View for Face ID</span><span class="icon-search-key">ri-smartphone-line</span></span></span><span class="icon-chip" title="default-icons/image (6).png -&gt; watch"><img src="../assets/default-icons/watch.png" alt="watch"><span class="icon-meta"><span class="icon-item-title">Dedicated Apple Watch Stand</span><span class="icon-search-key">watch</span></span></span>
             </div>
             <div class="copy-box">
               <div class="content-preview" id="hero-bullets-en">15W Qi Fast Wireless Charging
-                Clean Desk, Zero Cable Clutter
-                60° Screen View for Face ID
-                Dedicated Apple Watch Stand</div>
+Clean Desk, Zero Cable Clutter
+60° Screen View for Face ID
+Dedicated Apple Watch Stand</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('hero-bullets-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
               <div class="content-preview arabic" id="hero-bullets-ar">شحن لاسلكي سريع بقوة 15 واط
-                طاولة مرتبة بدون فوضى أسلاك
-                زاوية 60° مريحة لبصمة الوجه
-                حامل مخصص وآمن لساعة أبل</div>
+طاولة مرتبة بدون فوضى أسلاك
+زاوية 60° مريحة لبصمة الوجه
+حامل مخصص وآمن لساعة أبل</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('hero-bullets-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -750,8 +656,7 @@
           <span class="section-admin-path">FatherShops: Design > Modules > Product FAQs / Accordion</span>
         </div>
         <div class="card-admin-tip">
-          💡 <strong>Where to update in FatherShops:</strong> Under <strong>Design > Modules > FAQs</strong> or product
-          custom tabs. Directly answers buyer questions on compatibility, case thickness, and heating safety.
+          💡 <strong>Where to update in FatherShops:</strong> Under <strong>Design > Modules > FAQs</strong> or product custom tabs. Directly answers buyer questions on compatibility, case thickness, and heating safety.
         </div>
         <div class="card-body">
 
@@ -766,21 +671,16 @@
             </div>
             <div class="old-content-box">
               <div class="old-tag">Live Site Existing Content:</div>
-              <div class="old-text">ONE DOCK. ZERO CLUTTER.<br>Three devices, one charging spot<br>Phone, AirPods, and
-                Apple Watch powered together on a single dock — no scattered cables, no low-battery mornings</div>
+              <div class="old-text">ONE DOCK. ZERO CLUTTER.<br>Three devices, one charging spot<br>Phone, AirPods, and Apple Watch powered together on a single dock — no scattered cables, no low-battery mornings</div>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="faq-head-en">SMART CHARGING MADE SIMPLE<br>Three Devices, One Dedicated
-                Spot<br>Power your phone, AirPods, and Apple Watch together on a single sleek dock with fast 7–8 days
-                delivery across Saudi Arabia.</div>
+              <div class="content-preview" id="faq-head-en">SMART CHARGING MADE SIMPLE<br>Three Devices, One Dedicated Spot<br>Power your phone, AirPods, and Apple Watch together on a single sleek dock with fast 7–8 days delivery across Saudi Arabia.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('faq-head-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="faq-head-ar">شحن ذكي وأكثر بساطة<br>ثلاثة أجهزة في مكان شحن
-                واحد<br>اشحن جوالك وسماعاتك وساعتك معاً على منصة واحدة أنيقة، مع توصيل سريع وموثوق خلال 7–8 أيام لكافة
-                مدن المملكة.</div>
+              <div class="content-preview arabic" id="faq-head-ar">شحن ذكي وأكثر بساطة<br>ثلاثة أجهزة في مكان شحن واحد<br>اشحن جوالك وسماعاتك وساعتك معاً على منصة واحدة أنيقة، مع توصيل سريع وموثوق خلال 7–8 أيام لكافة مدن المملكة.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('faq-head-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -798,22 +698,16 @@
             </div>
             <div class="old-content-box">
               <div class="old-tag">Live Site Existing Content:</div>
-              <div class="old-text">Charges Your Phone, AirPods, And Apple Watch Together<br>A dedicated phone stand, an
-                AirPods charging slot, and a built-in Apple Watch stand let you power three devices from one compact
-                dock instead of using separate chargers.</div>
+              <div class="old-text">Charges Your Phone, AirPods, And Apple Watch Together<br>A dedicated phone stand, an AirPods charging slot, and a built-in Apple Watch stand let you power three devices from one compact dock instead of using separate chargers.</div>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="faq-1-en">How does charging 3 devices at once work on a single
-                cable?<br>The dock uses smart power distribution through one included Type-C cable, safely delivering
-                optimal fast power to your phone, watch, and earbuds simultaneously without overheating.</div>
+              <div class="content-preview" id="faq-1-en">How does charging 3 devices at once work on a single cable?<br>The dock uses smart power distribution through one included Type-C cable, safely delivering optimal fast power to your phone, watch, and earbuds simultaneously without overheating.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('faq-1-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="faq-1-ar">كيف يشحن 3 أجهزة معاً بكابل واحد فقط؟<br>تحتوي المنصة
-                على شريحة ذكية توزع الطاقة بكفاءة عبر كابل واحد متطور، لتمنح جوالك وساعتك وسماعاتك شحناً سريعاً وآمناً
-                في نفس الوقت وبدون سخونة.</div>
+              <div class="content-preview arabic" id="faq-1-ar">كيف يشحن 3 أجهزة معاً بكابل واحد فقط؟<br>تحتوي المنصة على شريحة ذكية توزع الطاقة بكفاءة عبر كابل واحد متطور، لتمنح جوالك وساعتك وسماعاتك شحناً سريعاً وآمناً في نفس الوقت وبدون سخونة.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('faq-1-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -831,22 +725,16 @@
             </div>
             <div class="old-content-box">
               <div class="old-tag">Live Site Existing Content:</div>
-              <div class="old-text">Designed For iPhone And Samsung Phones<br>The charging stand works with both iPhone
-                and Samsung devices, so you can keep your phone upright and visible while it charges regardless of the
-                brand you use.</div>
+              <div class="old-text">Designed For iPhone And Samsung Phones<br>The charging stand works with both iPhone and Samsung devices, so you can keep your phone upright and visible while it charges regardless of the brand you use.</div>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="faq-2-en">Is it compatible with my iPhone or Samsung Galaxy
-                phone?<br>Yes, it supports all wireless-charging iPhones (from iPhone 8 up to iPhone 16 Pro Max) and
-                Samsung Galaxy models, automatically matching the safest fast charging rate.</div>
+              <div class="content-preview" id="faq-2-en">Is it compatible with my iPhone or Samsung Galaxy phone?<br>Yes, it supports all wireless-charging iPhones (from iPhone 8 up to iPhone 16 Pro Max) and Samsung Galaxy models, automatically matching the safest fast charging rate.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('faq-2-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="faq-2-ar">هل تتوافق مع جوالات الآيفون وسامسونج؟<br>نعم، تدعم كافة
-                أجهزة الآيفون المزودة بالشحن اللاسلكي (من آيفون 8 حتى آيفون 16 برو ماكس) وجوالات سامسونج جالاكسي، مع ضبط
-                السرعة المناسبة تلقائياً.</div>
+              <div class="content-preview arabic" id="faq-2-ar">هل تتوافق مع جوالات الآيفون وسامسونج؟<br>نعم، تدعم كافة أجهزة الآيفون المزودة بالشحن اللاسلكي (من آيفون 8 حتى آيفون 16 برو ماكس) وجوالات سامسونج جالاكسي، مع ضبط السرعة المناسبة تلقائياً.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('faq-2-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -864,22 +752,16 @@
             </div>
             <div class="old-content-box">
               <div class="old-tag">Live Site Existing Content:</div>
-              <div class="old-text">Upright Stand Keeps Your Screen Visible<br>The vertical phone stand lets you check
-                notifications, watch videos, take video calls, and set alarms while your device stays in view and
-                charges.</div>
+              <div class="old-text">Upright Stand Keeps Your Screen Visible<br>The vertical phone stand lets you check notifications, watch videos, take video calls, and set alarms while your device stays in view and charges.</div>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="faq-3-en">Can I charge my phone with a protective cover or case
-                on?<br>Yes, powerful dual charging coils easily transmit power through standard silicone, plastic, and
-                leather cases up to 5mm thick. (Just avoid metal plates or card holders).</div>
+              <div class="content-preview" id="faq-3-en">Can I charge my phone with a protective cover or case on?<br>Yes, powerful dual charging coils easily transmit power through standard silicone, plastic, and leather cases up to 5mm thick. (Just avoid metal plates or card holders).</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('faq-3-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="faq-3-ar">هل يشحن الجوال بوجود كفر أو جراب الحماية؟<br>نعم بكل
-                سهولة، تخترق ملفات الشحن كفرات الحماية العادية المصنوعة من السيليكون أو البلاستيك أو الجلد حتى سُمك 5
-                ملم دون الحاجة لنزع الكفر.</div>
+              <div class="content-preview arabic" id="faq-3-ar">هل يشحن الجوال بوجود كفر أو جراب الحماية؟<br>نعم بكل سهولة، تخترق ملفات الشحن كفرات الحماية العادية المصنوعة من السيليكون أو البلاستيك أو الجلد حتى سُمك 5 ملم دون الحاجة لنزع الكفر.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('faq-3-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -897,22 +779,16 @@
             </div>
             <div class="old-content-box">
               <div class="old-tag">Live Site Existing Content:</div>
-              <div class="old-text">Built-In Watch Stand Reduces Desk Clutter<br>The integrated Apple Watch stand keeps
-                your watch elevated and organized, helping reduce cable mess and giving your setup a clean, modern look.
-              </div>
+              <div class="old-text">Built-In Watch Stand Reduces Desk Clutter<br>The integrated Apple Watch stand keeps your watch elevated and organized, helping reduce cable mess and giving your setup a clean, modern look.</div>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="faq-4-en">Is it safe for device batteries in the warm Saudi
-                summer?<br>Absolutely. Built-in smart heat dissipation channels and temperature control sensors protect
-                your device battery health and prevent overheating even in hot climates.</div>
+              <div class="content-preview" id="faq-4-en">Is it safe for device batteries in the warm Saudi summer?<br>Absolutely. Built-in smart heat dissipation channels and temperature control sensors protect your device battery health and prevent overheating even in hot climates.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('faq-4-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="faq-4-ar">هل الشاحن آمن على بطارية أجهزتي في حرارة الصيف؟<br>نعم
-                تماماً، المنصة مزودة بنظام تبريد ذكي وحماية حرارية متقدمة تحافظ على حرارة الأجهزة منخفضة وتضمن سلامة
-                البطارية طوال العام.</div>
+              <div class="content-preview arabic" id="faq-4-ar">هل الشاحن آمن على بطارية أجهزتي في حرارة الصيف؟<br>نعم تماماً، المنصة مزودة بنظام تبريد ذكي وحماية حرارية متقدمة تحافظ على حرارة الأجهزة منخفضة وتضمن سلامة البطارية طوال العام.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('faq-4-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -934,8 +810,7 @@
           <span class="section-admin-path">FatherShops: Design > Sections > 2-Column Banner</span>
         </div>
         <div class="card-admin-tip">
-          💡 <strong>Where to update in FatherShops:</strong> Under <strong>Design > Sections > 2-Column Promo</strong>.
-          Features the primary lifestyle heading, value story, and 3 certified domestic trust badges.
+          💡 <strong>Where to update in FatherShops:</strong> Under <strong>Design > Sections > 2-Column Promo</strong>. Features the primary lifestyle heading, value story, and 3 certified domestic trust badges.
         </div>
         <div class="card-body">
 
@@ -950,22 +825,16 @@
             </div>
             <div class="old-content-box">
               <div class="old-tag">Live Site Existing Content:</div>
-              <div class="old-text">ONE DOCK • THREE ESSENTIALS.<br>One dock charges your phone, earbuds, and watch
-                together<br>Built-in stand keeps your phone upright so notifications stay visible while it powers up.
-              </div>
+              <div class="old-text">ONE DOCK • THREE ESSENTIALS.<br>One dock charges your phone, earbuds, and watch together<br>Built-in stand keeps your phone upright so notifications stay visible while it powers up.</div>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="twocol-head-en">ONE DOCK • THREE ESSENTIALS<br>Streamline Your Bedside
-                and Work Desk<br>Keep your devices organized, upright, and charged ready for tomorrow. Enjoy fast 7–8
-                days delivery directly to your door.</div>
+              <div class="content-preview" id="twocol-head-en">ONE DOCK • THREE ESSENTIALS<br>Streamline Your Bedside and Work Desk<br>Keep your devices organized, upright, and charged ready for tomorrow. Enjoy fast 7–8 days delivery directly to your door.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('twocol-head-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="twocol-head-ar">منصة واحدة • لكل أجهزتك الأساسية<br>ترتيب وأناقة
-                لطاولة سريرك ومكتبك<br>حافظ على أجهزتك منظمة ومشحونة وجاهزة ليومك الجديد، مع توصيل سريع وموثوق خلال 7–8
-                أيام لباب منزلك.</div>
+              <div class="content-preview arabic" id="twocol-head-ar">منصة واحدة • لكل أجهزتك الأساسية<br>ترتيب وأناقة لطاولة سريرك ومكتبك<br>حافظ على أجهزتك منظمة ومشحونة وجاهزة ليومك الجديد، مع توصيل سريع وموثوق خلال 7–8 أيام لباب منزلك.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('twocol-head-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -987,31 +856,20 @@
             </div>
             <div class="default-icons-bar">
               <span class="icons-bar-label">Icons (default-icons):</span>
-              <span class="icon-chip" title="default-icons/image (24).png -&gt; ri-truck-line"><img
-                  src="../assets/default-icons/truck.png" alt="ri-truck-line"><span class="icon-meta"><span
-                    class="icon-item-title">Fast 7–8 Days Delivery</span><span
-                    class="icon-search-key">ri-truck-line</span></span></span><span class="icon-chip"
-                title="default-icons/image (40).png -&gt; ri-shield-check-line"><img
-                  src="../assets/default-icons/shield_check.png" alt="ri-shield-check-line"><span
-                  class="icon-meta"><span class="icon-item-title">7-Day Golden Guarantee</span><span
-                    class="icon-search-key">ri-shield-check-line</span></span></span><span class="icon-chip"
-                title="default-icons/image (20).png -&gt; ri-bank-card-line"><img
-                  src="../assets/default-icons/bank_card.png" alt="ri-bank-card-line"><span class="icon-meta"><span
-                    class="icon-item-title">Secure Mada & Apple Pay</span><span
-                    class="icon-search-key">ri-bank-card-line</span></span></span>
+              <span class="icon-chip" title="default-icons/image (24).png -&gt; ri-truck-line"><img src="../assets/default-icons/truck.png" alt="ri-truck-line"><span class="icon-meta"><span class="icon-item-title">Fast 7–8 Days Delivery</span><span class="icon-search-key">ri-truck-line</span></span></span><span class="icon-chip" title="default-icons/image (40).png -&gt; ri-shield-check-line"><img src="../assets/default-icons/shield_check.png" alt="ri-shield-check-line"><span class="icon-meta"><span class="icon-item-title">7-Day Golden Guarantee</span><span class="icon-search-key">ri-shield-check-line</span></span></span><span class="icon-chip" title="default-icons/image (20).png -&gt; ri-bank-card-line"><img src="../assets/default-icons/bank_card.png" alt="ri-bank-card-line"><span class="icon-meta"><span class="icon-item-title">Secure Mada &amp; Apple Pay</span><span class="icon-search-key">ri-bank-card-line</span></span></span>
             </div>
             <div class="copy-box">
               <div class="content-preview" id="twocol-cards-en">Fast 7–8 Days Delivery
-                7-Day Golden Guarantee
-                Secure Mada & Apple Pay</div>
+7-Day Golden Guarantee
+Secure Mada & Apple Pay</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('twocol-cards-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
               <div class="content-preview arabic" id="twocol-cards-ar">توصيل سريع خلال 7–8 أيام
-                الضمان الذهبي 7 أيام
-                دفع آمن بمدى وأبل باي</div>
+الضمان الذهبي 7 أيام
+دفع آمن بمدى وأبل باي</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('twocol-cards-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -1033,8 +891,7 @@
           <span class="section-admin-path">FatherShops: Design > Sections > 4-Block Product Focus</span>
         </div>
         <div class="card-admin-tip">
-          💡 <strong>Where to update in FatherShops:</strong> Under <strong>Design > Sections > Circular / 4-Block
-            Showcase</strong>. Emphasizes 360-degree device ergonomics around the central product cutout.
+          💡 <strong>Where to update in FatherShops:</strong> Under <strong>Design > Sections > Circular / 4-Block Showcase</strong>. Emphasizes 360-degree device ergonomics around the central product cutout.
         </div>
         <div class="card-body">
 
@@ -1049,22 +906,16 @@
             </div>
             <div class="old-content-box">
               <div class="old-tag">Live Site Existing Content:</div>
-              <div class="old-text">BUILT FOR EVERYDAY CHARGING<br>Charge your phone upright and keep it in view<br>The
-                vertical stand holds your device steady while you check notifications, take calls, or watch a video
-              </div>
+              <div class="old-text">BUILT FOR EVERYDAY CHARGING<br>Charge your phone upright and keep it in view<br>The vertical stand holds your device steady while you check notifications, take calls, or watch a video</div>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="center-head-en">BUILT FOR EVERYDAY CHARGING<br>Charge Your Phone Upright
-                and Keep It in View<br>The vertical stand holds your phone steady so you can check notifications, take
-                calls, or watch videos without interrupting charging.</div>
+              <div class="content-preview" id="center-head-en">BUILT FOR EVERYDAY CHARGING<br>Charge Your Phone Upright and Keep It in View<br>The vertical stand holds your phone steady so you can check notifications, take calls, or watch videos without interrupting charging.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('center-head-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="center-head-ar">صُممت لروتين شحن يومي أسهل<br>اشحن جوالك بوضع رأسي
-                وأبقِ شاشتك في مرمى بصرك<br>قاعدة ثابتة تمكنك من متابعة الإشعارات وإجراء المكالمات ومشاهدة الفيديو براحة
-                تامة أثناء الشحن.</div>
+              <div class="content-preview arabic" id="center-head-ar">صُممت لروتين شحن يومي أسهل<br>اشحن جوالك بوضع رأسي وأبقِ شاشتك في مرمى بصرك<br>قاعدة ثابتة تمكنك من متابعة الإشعارات وإجراء المكالمات ومشاهدة الفيديو براحة تامة أثناء الشحن.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('center-head-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -1086,21 +937,16 @@
             </div>
             <div class="default-icons-bar">
               <span class="icons-bar-label">Icon (default-icons):</span>
-              <span class="icon-chip" title="default-icons/image (30).png -&gt; ri-flashlight-line"><img
-                  src="../assets/default-icons/flashlight.png" alt="ri-flashlight-line"><span class="icon-meta"><span
-                    class="icon-item-title">All 3 Devices, One Spot</span><span
-                    class="icon-search-key">ri-flashlight-line</span></span></span>
+              <span class="icon-chip" title="default-icons/image (30).png -&gt; ri-flashlight-line"><img src="../assets/default-icons/flashlight.png" alt="ri-flashlight-line"><span class="icon-meta"><span class="icon-item-title">All 3 Devices, One Spot</span><span class="icon-search-key">ri-flashlight-line</span></span></span>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="center-b1-en">All 3 Devices, One Spot<br>Charge your phone, Apple Watch,
-                and AirPods together without multiple plugs.</div>
+              <div class="content-preview" id="center-b1-en">All 3 Devices, One Spot<br>Charge your phone, Apple Watch, and AirPods together without multiple plugs.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('center-b1-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="center-b1-ar">اشحن أجهزتك الثلاثة معاً<br>مكان واحد يجمع جوالك
-                وساعتك وسماعاتك بدون زحمة أفياش أو أسلاك.</div>
+              <div class="content-preview arabic" id="center-b1-ar">اشحن أجهزتك الثلاثة معاً<br>مكان واحد يجمع جوالك وساعتك وسماعاتك بدون زحمة أفياش أو أسلاك.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('center-b1-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -1122,21 +968,16 @@
             </div>
             <div class="default-icons-bar">
               <span class="icons-bar-label">Icon (default-icons):</span>
-              <span class="icon-chip" title="default-icons/image (46).png -&gt; ri-smartphone-line"><img
-                  src="../assets/default-icons/smartphone.png" alt="ri-smartphone-line"><span class="icon-meta"><span
-                    class="icon-item-title">Upright 60° Screen View</span><span
-                    class="icon-search-key">ri-smartphone-line</span></span></span>
+              <span class="icon-chip" title="default-icons/image (46).png -&gt; ri-smartphone-line"><img src="../assets/default-icons/smartphone.png" alt="ri-smartphone-line"><span class="icon-meta"><span class="icon-item-title">Upright 60° Screen View</span><span class="icon-search-key">ri-smartphone-line</span></span></span>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="center-b2-en">Upright 60° Screen View<br>Check WhatsApp messages and
-                unlock with Face ID without lifting your phone.</div>
+              <div class="content-preview" id="center-b2-en">Upright 60° Screen View<br>Check WhatsApp messages and unlock with Face ID without lifting your phone.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('center-b2-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="center-b2-ar">شاشة واضحة بزاوية 60°<br>تابع رسائل الواتساب وافتح
-                الجوال ببصمة الوجه بسهولة دون رفعه من الشاحن.</div>
+              <div class="content-preview arabic" id="center-b2-ar">شاشة واضحة بزاوية 60°<br>تابع رسائل الواتساب وافتح الجوال ببصمة الوجه بسهولة دون رفعه من الشاحن.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('center-b2-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -1154,26 +995,20 @@
             </div>
             <div class="old-content-box">
               <div class="old-tag">Live Site Existing Content:</div>
-              <div class="old-text">Charges Phone Upright<br>Keep screen visible for notifications, calls, and videos.
-              </div>
+              <div class="old-text">Charges Phone Upright<br>Keep screen visible for notifications, calls, and videos.</div>
             </div>
             <div class="default-icons-bar">
               <span class="icons-bar-label">Icon (default-icons):</span>
-              <span class="icon-chip" title="default-icons/image (39).png -&gt; ri-refresh-line"><img
-                  src="../assets/default-icons/refresh.png" alt="ri-refresh-line"><span class="icon-meta"><span
-                    class="icon-item-title">Dual-Angle Fast Charging</span><span
-                    class="icon-search-key">ri-refresh-line</span></span></span>
+              <span class="icon-chip" title="default-icons/image (39).png -&gt; ri-refresh-line"><img src="../assets/default-icons/refresh.png" alt="ri-refresh-line"><span class="icon-meta"><span class="icon-item-title">Dual-Angle Fast Charging</span><span class="icon-search-key">ri-refresh-line</span></span></span>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="center-b3-en">Dual-Angle Fast Charging<br>Charge vertically for video
-                calls or horizontally for watching YouTube and matches.</div>
+              <div class="content-preview" id="center-b3-en">Dual-Angle Fast Charging<br>Charge vertically for video calls or horizontally for watching YouTube and matches.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('center-b3-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="center-b3-ar">شحن رأسي وأفقي ذكي<br>اشحن عمودياً لمكالمات الفيديو
-                أو أفقياً لمشاهدة المباريات ومقاطع اليوتيوب براحة.</div>
+              <div class="content-preview arabic" id="center-b3-ar">شحن رأسي وأفقي ذكي<br>اشحن عمودياً لمكالمات الفيديو أو أفقياً لمشاهدة المباريات ومقاطع اليوتيوب براحة.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('center-b3-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -1191,26 +1026,20 @@
             </div>
             <div class="old-content-box">
               <div class="old-tag">Live Site Existing Content:</div>
-              <div class="old-text">Dedicated AirPods Slot<br>A secure charging area keeps earouds stored and ready.
-              </div>
+              <div class="old-text">Dedicated AirPods Slot<br>A secure charging area keeps earouds stored and ready.</div>
             </div>
             <div class="default-icons-bar">
               <span class="icons-bar-label">Icon (default-icons):</span>
-              <span class="icon-chip" title="default-icons/image (47).png -&gt; ri-headphone-line"><img
-                  src="../assets/default-icons/headphone.png" alt="ri-headphone-line"><span class="icon-meta"><span
-                    class="icon-item-title">Safe AirPods Drop & Charge</span><span
-                    class="icon-search-key">ri-headphone-line</span></span></span>
+              <span class="icon-chip" title="default-icons/image (47).png -&gt; ri-headphone-line"><img src="../assets/default-icons/headphone.png" alt="ri-headphone-line"><span class="icon-meta"><span class="icon-item-title">Safe AirPods Drop &amp; Charge</span><span class="icon-search-key">ri-headphone-line</span></span></span>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="center-b4-en">Safe AirPods Drop & Charge<br>Dedicated non-slip base holds
-                your AirPods securely so they are always full and ready.</div>
+              <div class="content-preview" id="center-b4-en">Safe AirPods Drop & Charge<br>Dedicated non-slip base holds your AirPods securely so they are always full and ready.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('center-b4-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="center-b4-ar">مكان مخصص لسماعاتك<br>قاعدة مانعة للانزلاق تثبت
-                سماعات الإيربودز بأمان لتكون مشحونة وجاهزة كل صباح.</div>
+              <div class="content-preview arabic" id="center-b4-ar">مكان مخصص لسماعاتك<br>قاعدة مانعة للانزلاق تثبت سماعات الإيربودز بأمان لتكون مشحونة وجاهزة كل صباح.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('center-b4-en', this)">📋 Copy Arabic</button>
               </div>
@@ -1232,8 +1061,7 @@
           <span class="section-admin-path">FatherShops: Design > Sections > Grid Column Benefits</span>
         </div>
         <div class="card-admin-tip">
-          💡 <strong>Where to update in FatherShops:</strong> Under <strong>Design > Sections > 4-Card Benefits
-            Grid</strong>. Highlights the daily routine transformations reported by customers.
+          💡 <strong>Where to update in FatherShops:</strong> Under <strong>Design > Sections > 4-Card Benefits Grid</strong>. Highlights the daily routine transformations reported by customers.
         </div>
         <div class="card-body">
 
@@ -1251,15 +1079,13 @@
               <div class="old-text">CUSTOMER-FAVORITE BENEFITS<br>Everyday benefits customers notice</div>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="grid-head-en">CUSTOMER-FAVORITE BENEFITS<br>Everyday Benefits Customers
-                Notice</div>
+              <div class="content-preview" id="grid-head-en">CUSTOMER-FAVORITE BENEFITS<br>Everyday Benefits Customers Notice</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('grid-head-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="grid-head-ar">مزايا عملية يفضلها عملاؤنا<br>فروقات وتفاصيل يومية
-                تلاحظها من أول استخدام</div>
+              <div class="content-preview arabic" id="grid-head-ar">مزايا عملية يفضلها عملاؤنا<br>فروقات وتفاصيل يومية تلاحظها من أول استخدام</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('grid-head-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -1277,26 +1103,20 @@
             </div>
             <div class="old-content-box">
               <div class="old-tag">Live Site Existing Content:</div>
-              <div class="old-text">Less Cable Clutter<br>One dock helps keep multiple charging cables off your desk.
-              </div>
+              <div class="old-text">Less Cable Clutter<br>One dock helps keep multiple charging cables off your desk.</div>
             </div>
             <div class="default-icons-bar">
               <span class="icons-bar-label">Icon (default-icons):</span>
-              <span class="icon-chip" title="default-icons/image (32).png -&gt; ri-plug-line"><img
-                  src="../assets/default-icons/plug.png" alt="ri-plug-line"><span class="icon-meta"><span
-                    class="icon-item-title">Zero Cable Clutter</span><span
-                    class="icon-search-key">ri-plug-line</span></span></span>
+              <span class="icon-chip" title="default-icons/image (32).png -&gt; ri-plug-line"><img src="../assets/default-icons/plug.png" alt="ri-plug-line"><span class="icon-meta"><span class="icon-item-title">Zero Cable Clutter</span><span class="icon-search-key">ri-plug-line</span></span></span>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="grid-b1-en">Zero Cable Clutter<br>One neat power cord replaces three
-                tangled bedside cables for a clean luxury setup.</div>
+              <div class="content-preview" id="grid-b1-en">Zero Cable Clutter<br>One neat power cord replaces three tangled bedside cables for a clean luxury setup.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('grid-b1-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="grid-b1-ar">وداعاً لفوضى الأسلاك<br>كابل واحد أنيق يستبدل ثلاثة
-                أسلاك متشابكة ويمنح طاولة سريرك ومكتبك ترتيباً راقياً.</div>
+              <div class="content-preview arabic" id="grid-b1-ar">وداعاً لفوضى الأسلاك<br>كابل واحد أنيق يستبدل ثلاثة أسلاك متشابكة ويمنح طاولة سريرك ومكتبك ترتيباً راقياً.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('grid-b1-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -1314,26 +1134,20 @@
             </div>
             <div class="old-content-box">
               <div class="old-tag">Live Site Existing Content:</div>
-              <div class="old-text">Phone Stays Visible<br>Keep your screen angled toward you so incoming messages,
-                calls, and alarms are easy to see.</div>
+              <div class="old-text">Phone Stays Visible<br>Keep your screen angled toward you so incoming messages, calls, and alarms are easy to see.</div>
             </div>
             <div class="default-icons-bar">
               <span class="icons-bar-label">Icon (default-icons):</span>
-              <span class="icon-chip" title="default-icons/image (38).png -&gt; ri-eye-line"><img
-                  src="../assets/default-icons/eye.png" alt="ri-eye-line"><span class="icon-meta"><span
-                    class="icon-item-title">Always in Clear View</span><span
-                    class="icon-search-key">ri-eye-line</span></span></span>
+              <span class="icon-chip" title="default-icons/image (38).png -&gt; ri-eye-line"><img src="../assets/default-icons/eye.png" alt="ri-eye-line"><span class="icon-meta"><span class="icon-item-title">Always in Clear View</span><span class="icon-search-key">ri-eye-line</span></span></span>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="grid-b2-en">Always in Clear View<br>Glance at OTP verification codes and
-                incoming calls instantly from your desk or bed.</div>
+              <div class="content-preview" id="grid-b2-en">Always in Clear View<br>Glance at OTP verification codes and incoming calls instantly from your desk or bed.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('grid-b2-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="grid-b2-ar">شاشة جوالك في مرمى بصرك<br>شاهد رموز التحقق (OTP)
-                والمكالمات الواردة بلمحة سريعة دون الحاجة لرفع الجوال.</div>
+              <div class="content-preview arabic" id="grid-b2-ar">شاشة جوالك في مرمى بصرك<br>شاهد رموز التحقق (OTP) والمكالمات الواردة بلمحة سريعة دون الحاجة لرفع الجوال.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('grid-b2-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -1351,26 +1165,20 @@
             </div>
             <div class="old-content-box">
               <div class="old-tag">Live Site Existing Content:</div>
-              <div class="old-text">Everything in One Place<br>Charge your everyday essentials in a single, dedicated
-                location instead of spreading them around the room.</div>
+              <div class="old-text">Everything in One Place<br>Charge your everyday essentials in a single, dedicated location instead of spreading them around the room.</div>
             </div>
             <div class="default-icons-bar">
               <span class="icons-bar-label">Icon (default-icons):</span>
-              <span class="icon-chip" title="default-icons/image (6).png -&gt; watch"><img
-                  src="../assets/default-icons/watch.png" alt="watch"><span class="icon-meta"><span
-                    class="icon-item-title">All Essentials in One Spot</span><span
-                    class="icon-search-key">watch</span></span></span>
+              <span class="icon-chip" title="default-icons/image (6).png -&gt; watch"><img src="../assets/default-icons/watch.png" alt="watch"><span class="icon-meta"><span class="icon-item-title">All Essentials in One Spot</span><span class="icon-search-key">watch</span></span></span>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="grid-b3-en">All Essentials in One Spot<br>Never misplace your Apple Watch
-                or AirPods again—everything charges organized together.</div>
+              <div class="content-preview" id="grid-b3-en">All Essentials in One Spot<br>Never misplace your Apple Watch or AirPods again—everything charges organized together.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('grid-b3-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="grid-b3-ar">كل أجهزتك في مكان واحد<br>انسَ ضياع الساعة أو
-                السماعات؛ كل أجهزتك منظمة ومشحونة معاً وتبدأ يومك جاهزاً.</div>
+              <div class="content-preview arabic" id="grid-b3-ar">كل أجهزتك في مكان واحد<br>انسَ ضياع الساعة أو السماعات؛ كل أجهزتك منظمة ومشحونة معاً وتبدأ يومك جاهزاً.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('grid-b3-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -1388,26 +1196,20 @@
             </div>
             <div class="old-content-box">
               <div class="old-tag">Live Site Existing Content:</div>
-              <div class="old-text">Cleaner Bedside Setup<br>Create a neat, distraction-free charging station on your
-                nightstand without tangled cords.</div>
+              <div class="old-text">Cleaner Bedside Setup<br>Create a neat, distraction-free charging station on your nightstand without tangled cords.</div>
             </div>
             <div class="default-icons-bar">
               <span class="icons-bar-label">Icon (default-icons):</span>
-              <span class="icon-chip" title="default-icons/image (30).png -&gt; ri-moon-clear-line"><img
-                  src="../assets/default-icons/moon.png" alt="ri-moon-clear-line"><span class="icon-meta"><span
-                    class="icon-item-title">Peaceful Nightstand Setup</span><span
-                    class="icon-search-key">ri-moon-clear-line</span></span></span>
+              <span class="icon-chip" title="default-icons/image (30).png -&gt; ri-moon-clear-line"><img src="../assets/default-icons/moon.png" alt="ri-moon-clear-line"><span class="icon-meta"><span class="icon-item-title">Peaceful Nightstand Setup</span><span class="icon-search-key">ri-moon-clear-line</span></span></span>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="grid-b4-en">Peaceful Nightstand Setup<br>Compact design with subtle,
-                sleep-friendly indicator lights for quiet, restful nights.</div>
+              <div class="content-preview" id="grid-b4-en">Peaceful Nightstand Setup<br>Compact design with subtle, sleep-friendly indicator lights for quiet, restful nights.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('grid-b4-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="grid-b4-ar">طاولة سرير هادئة ومرتبة<br>تصميم مدمج وأنيق بإضاءة
-                خافتة ومريحة للعين تضمن لك نوماً هادئاً بدون أي إزعاج.</div>
+              <div class="content-preview arabic" id="grid-b4-ar">طاولة سرير هادئة ومرتبة<br>تصميم مدمج وأنيق بإضاءة خافتة ومريحة للعين تضمن لك نوماً هادئاً بدون أي إزعاج.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('grid-b4-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -1429,8 +1231,7 @@
           <span class="section-admin-path">FatherShops: Design > Sections > Comparison Table</span>
         </div>
         <div class="card-admin-tip">
-          💡 <strong>Where to update in FatherShops:</strong> Under <strong>Design > Sections > Features Table</strong>.
-          Visually establishes Zelmiqo's superior value over cheaper alternatives.
+          💡 <strong>Where to update in FatherShops:</strong> Under <strong>Design > Sections > Features Table</strong>. Visually establishes Zelmiqo's superior value over cheaper alternatives.
         </div>
         <div class="card-body">
 
@@ -1445,22 +1246,16 @@
             </div>
             <div class="old-content-box">
               <div class="old-tag">Live Site Existing Content:</div>
-              <div class="old-text">SIMPLIFY YOUR CHARGING<br>Three devices, one power source<br>Place your phone,
-                AirPods, and Apple Watch on a single organized dock instead of dealing with separate adapters and cords.
-              </div>
+              <div class="old-text">SIMPLIFY YOUR CHARGING<br>Three devices, one power source<br>Place your phone, AirPods, and Apple Watch on a single organized dock instead of dealing with separate adapters and cords.</div>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="table-head-en">WHY CHOOSE ZELMIQO<br>Premium Quality Built for Daily
-                Reliability<br>Experience dual fast-charging coils, smart climate protection, and trusted Saudi
-                fulfillment.</div>
+              <div class="content-preview" id="table-head-en">WHY CHOOSE ZELMIQO<br>Premium Quality Built for Daily Reliability<br>Experience dual fast-charging coils, smart climate protection, and trusted Saudi fulfillment.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('table-head-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="table-head-ar">لماذا يفضل عملاؤنا منصة Zelmiqo؟<br>جودة واعتمادية
-                صُممت لراحتك اليومية<br>ملفات شحن مزدوجة، حماية حرارية متطورة، وتوصيل سريع موثوق لكافة مناطق المملكة.
-              </div>
+              <div class="content-preview arabic" id="table-head-ar">لماذا يفضل عملاؤنا منصة Zelmiqo؟<br>جودة واعتمادية صُممت لراحتك اليومية<br>ملفات شحن مزدوجة، حماية حرارية متطورة، وتوصيل سريع موثوق لكافة مناطق المملكة.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('table-head-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -1505,27 +1300,24 @@
             </div>
             <div class="old-content-box">
               <div class="old-tag">Live Site Existing Content:</div>
-              <div class="old-text">Row 1: Charges three devices: Zelmiqo (✓) vs Others (✕)<br>Row 2: Clean desk setup:
-                Zelmiqo (✓) vs Others (✕)<br>Row 3: Phone upright while charging: Zelmiqo (✓) vs Others (✕)<br>Row 4:
-                Built-in Apple Watch stand: Zelmiqo (✓) vs Others (✕)<br>Row 5: Dedicated AirPods slot: Zelmiqo (✓) vs
-                Others (✕)</div>
+              <div class="old-text">Row 1: Charges three devices: Zelmiqo (✓) vs Others (✕)<br>Row 2: Clean desk setup: Zelmiqo (✓) vs Others (✕)<br>Row 3: Phone upright while charging: Zelmiqo (✓) vs Others (✕)<br>Row 4: Built-in Apple Watch stand: Zelmiqo (✓) vs Others (✕)<br>Row 5: Dedicated AirPods slot: Zelmiqo (✓) vs Others (✕)</div>
             </div>
             <div class="copy-box">
               <div class="content-preview" id="table-rows-en">Charges 3 Devices at Once
-                Clutter-Free Organization
-                60° Upright Viewing Angle
-                Saudi Summer Heat Protection
-                Certified Local Checkout</div>
+Clutter-Free Organization
+60° Upright Viewing Angle
+Saudi Summer Heat Protection
+Certified Local Checkout</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('table-rows-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
               <div class="content-preview arabic" id="table-rows-ar">شحن 3 أجهزة في وقت واحد
-                تنظيم وترتيب كامل
-                زاوية رؤية رأسية 60°
-                حماية من حرارة الصيف
-                طرق دفع سعودية معتمدة</div>
+تنظيم وترتيب كامل
+زاوية رؤية رأسية 60°
+حماية من حرارة الصيف
+طرق دفع سعودية معتمدة</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('table-rows-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -1547,8 +1339,7 @@
           <span class="section-admin-path">FatherShops: Design > Sections > Marquee Trust Strip</span>
         </div>
         <div class="card-admin-tip">
-          💡 <strong>Where to update in FatherShops:</strong> Under <strong>Design > Modules > Scrolling
-            Marquee</strong>. Instills instant customer security across all devices.
+          💡 <strong>Where to update in FatherShops:</strong> Under <strong>Design > Modules > Scrolling Marquee</strong>. Instills instant customer security across all devices.
         </div>
         <div class="card-body">
 
@@ -1563,41 +1354,26 @@
             </div>
             <div class="old-content-box">
               <div class="old-tag">Live Site Existing Content:</div>
-              <div class="old-text">Privacy Protected | Trusted Quality Guarantee | Fast Worldwide Shipping | Secure
-                Global Delivery</div>
+              <div class="old-text">Privacy Protected | Trusted Quality Guarantee | Fast Worldwide Shipping | Secure Global Delivery</div>
             </div>
             <div class="default-icons-bar">
               <span class="icons-bar-label">Icons (default-icons):</span>
-              <span class="icon-chip" title="default-icons/image (24).png -&gt; ri-truck-line"><img
-                  src="../assets/default-icons/truck.png" alt="ri-truck-line"><span class="icon-meta"><span
-                    class="icon-item-title">Fast 7–8 Days Delivery Across Saudi Arabia</span><span
-                    class="icon-search-key">ri-truck-line</span></span></span><span class="icon-chip"
-                title="default-icons/image (40).png -&gt; ri-shield-check-line"><img
-                  src="../assets/default-icons/shield_check.png" alt="ri-shield-check-line"><span
-                  class="icon-meta"><span class="icon-item-title">7-Day Golden Guarantee</span><span
-                    class="icon-search-key">ri-shield-check-line</span></span></span><span class="icon-chip"
-                title="default-icons/image (20).png -&gt; ri-bank-card-line"><img
-                  src="../assets/default-icons/bank_card.png" alt="ri-bank-card-line"><span class="icon-meta"><span
-                    class="icon-item-title">Mada, Apple Pay, Visa & Mastercard Accepted</span><span
-                    class="icon-search-key">ri-bank-card-line</span></span></span><span class="icon-chip"
-                title="default-icons/image (39).png -&gt; ri-lock-line"><img src="../assets/default-icons/lock.png"
-                  alt="ri-lock-line"><span class="icon-meta"><span class="icon-item-title">Privacy Protected & Encrypted
-                    Checkout</span><span class="icon-search-key">ri-lock-line</span></span></span>
+              <span class="icon-chip" title="default-icons/image (24).png -&gt; ri-truck-line"><img src="../assets/default-icons/truck.png" alt="ri-truck-line"><span class="icon-meta"><span class="icon-item-title">Fast 7–8 Days Delivery Across Saudi Arabia</span><span class="icon-search-key">ri-truck-line</span></span></span><span class="icon-chip" title="default-icons/image (40).png -&gt; ri-shield-check-line"><img src="../assets/default-icons/shield_check.png" alt="ri-shield-check-line"><span class="icon-meta"><span class="icon-item-title">7-Day Golden Guarantee</span><span class="icon-search-key">ri-shield-check-line</span></span></span><span class="icon-chip" title="default-icons/image (20).png -&gt; ri-bank-card-line"><img src="../assets/default-icons/bank_card.png" alt="ri-bank-card-line"><span class="icon-meta"><span class="icon-item-title">Mada, Apple Pay, Visa &amp; Mastercard Accepted</span><span class="icon-search-key">ri-bank-card-line</span></span></span><span class="icon-chip" title="default-icons/image (39).png -&gt; ri-lock-line"><img src="../assets/default-icons/lock.png" alt="ri-lock-line"><span class="icon-meta"><span class="icon-item-title">Privacy Protected &amp; Encrypted Checkout</span><span class="icon-search-key">ri-lock-line</span></span></span>
             </div>
             <div class="copy-box">
               <div class="content-preview" id="marquee-text-en">Fast 7–8 Days Delivery Across Saudi Arabia
-                7-Day Golden Guarantee
-                Mada, Apple Pay, Visa & Mastercard Accepted
-                Privacy Protected & Encrypted Checkout</div>
+7-Day Golden Guarantee
+Mada, Apple Pay, Visa & Mastercard Accepted
+Privacy Protected & Encrypted Checkout</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('marquee-text-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
               <div class="content-preview arabic" id="marquee-text-ar">توصيل سريع خلال 7–8 أيام لكافة مدن المملكة
-                الضمان الذهبي 7 أيام
-                نقبل مدى، أبل باي، فيزا وماستركارد
-                خصوصية محمية ودفع إلكتروني مشفّر</div>
+الضمان الذهبي 7 أيام
+نقبل مدى، أبل باي، فيزا وماستركارد
+خصوصية محمية ودفع إلكتروني مشفّر</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('marquee-text-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -1619,9 +1395,7 @@
           <span class="section-admin-path">FatherShops: Design > Sections > Happy Customers Showcase</span>
         </div>
         <div class="card-admin-tip">
-          💡 <strong>Where to update in FatherShops:</strong> Under <strong>Design > Sections > Customer
-            Testimonials</strong>. Features authentic headline and social proof from verified buyers across Saudi
-          Arabia.
+          💡 <strong>Where to update in FatherShops:</strong> Under <strong>Design > Sections > Customer Testimonials</strong>. Features authentic headline and social proof from verified buyers across Saudi Arabia.
         </div>
         <div class="card-body">
 
@@ -1636,21 +1410,16 @@
             </div>
             <div class="old-content-box">
               <div class="old-tag">Live Site Existing Content:</div>
-              <div class="old-text">Our Happy Customers<br>Nothing makes us happier than happy customers - read their
-                stories below</div>
+              <div class="old-text">Our Happy Customers<br>Nothing makes us happier than happy customers - read their stories below</div>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="cust-head-en">OUR HAPPY CUSTOMERS<br>Real Experiences from Buyers Across
-                Saudi Arabia<br>Read verified feedback from customers who upgraded their daily charging setup with
-                Zelmiqo.</div>
+              <div class="content-preview" id="cust-head-en">OUR HAPPY CUSTOMERS<br>Real Experiences from Buyers Across Saudi Arabia<br>Read verified feedback from customers who upgraded their daily charging setup with Zelmiqo.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('cust-head-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="cust-head-ar">تجارب عملائنا المعتمدة<br>تقييمات حقيقية من متسوقين
-                بمختلف مدن المملكة<br>قصص موثقة من مشترين حقيقيين طوروا تجربة شحن أجهزتهم اليومية وتخلصوا من فوضى
-                الأسلاك.</div>
+              <div class="content-preview arabic" id="cust-head-ar">تجارب عملائنا المعتمدة<br>تقييمات حقيقية من متسوقين بمختلف مدن المملكة<br>قصص موثقة من مشترين حقيقيين طوروا تجربة شحن أجهزتهم اليومية وتخلصوا من فوضى الأسلاك.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('cust-head-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -1672,8 +1441,7 @@
           <span class="section-admin-path">FatherShops: Catalog > Reviews > Product Reviews</span>
         </div>
         <div class="card-admin-tip">
-          💡 <strong>Where to update in FatherShops:</strong> Under <strong>Catalog > Reviews</strong> or product
-          reviews app. Displays aggregate star metrics and verified feedback.
+          💡 <strong>Where to update in FatherShops:</strong> Under <strong>Catalog > Reviews</strong> or product reviews app. Displays aggregate star metrics and verified feedback.
         </div>
         <div class="card-body">
 
@@ -1688,21 +1456,16 @@
             </div>
             <div class="old-content-box">
               <div class="old-tag">Live Site Existing Content:</div>
-              <div class="old-text">Customer Reviews: 4.8 out of 5 based on 128 reviews<br>5 Star (92%), 4 Star (6%), 3
-                Star (2%)</div>
+              <div class="old-text">Customer Reviews: 4.8 out of 5 based on 128 reviews<br>5 Star (92%), 4 Star (6%), 3 Star (2%)</div>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="rev-stats-en">⭐️⭐️⭐️⭐️⭐️ 4.9 out of 5 Stars (Based on 128 Verified
-                Purchases across Saudi Arabia)<br>94% would recommend to a friend • Fast 7–8 days delivery to Riyadh,
-                Jeddah, Dammam & all Saudi regions</div>
+              <div class="content-preview" id="rev-stats-en">⭐️⭐️⭐️⭐️⭐️ 4.9 out of 5 Stars (Based on 128 Verified Purchases across Saudi Arabia)<br>94% would recommend to a friend • Fast 7–8 days delivery to Riyadh, Jeddah, Dammam & all Saudi regions</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('rev-stats-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="rev-stats-ar">⭐️⭐️⭐️⭐️⭐️ 4.9 من 5 نجوم (استناداً إلى 128 تقييم
-                موثق لعملاء داخل المملكة العربية السعودية)<br>94% يوصون بالمنتج لأصدقائهم • توصيل سريع وموثوق خلال 7–8
-                أيام للرياض، جدة، الدمام وكافة مدن المملكة</div>
+              <div class="content-preview arabic" id="rev-stats-ar">⭐️⭐️⭐️⭐️⭐️ 4.9 من 5 نجوم (استناداً إلى 128 تقييم موثق لعملاء داخل المملكة العربية السعودية)<br>94% يوصون بالمنتج لأصدقائهم • توصيل سريع وموثوق خلال 7–8 أيام للرياض، جدة، الدمام وكافة مدن المملكة</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('rev-stats-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -1724,8 +1487,7 @@
           <span class="section-admin-path">FatherShops: Design > Sections > Product Recommendations</span>
         </div>
         <div class="card-admin-tip">
-          💡 <strong>Where to update in FatherShops:</strong> Under <strong>Design > Sections > Related
-            Products</strong>. Recommends complementary smart accessories for an elevated checkout cart value.
+          💡 <strong>Where to update in FatherShops:</strong> Under <strong>Design > Sections > Related Products</strong>. Recommends complementary smart accessories for an elevated checkout cart value.
         </div>
         <div class="card-body">
 
@@ -1743,15 +1505,13 @@
               <div class="old-text">MORE TO EXPLORE<br>You May Also Like</div>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="rel-head-en">MORE TO EXPLORE<br>You May Also Like<br>Thoughtfully
-                selected essentials for your everyday comfort and convenience.</div>
+              <div class="content-preview" id="rel-head-en">MORE TO EXPLORE<br>You May Also Like<br>Thoughtfully selected essentials for your everyday comfort and convenience.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('rel-head-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="rel-head-ar">المزيد لتستكشفه<br>منتجات مختارة قد تنال
-                إعجابك<br>ابتكارات وإكسسوارات مختارة بعناية لراحتك وسهولة استخدامك كل يوم.</div>
+              <div class="content-preview arabic" id="rel-head-ar">المزيد لتستكشفه<br>منتجات مختارة قد تنال إعجابك<br>ابتكارات وإكسسوارات مختارة بعناية لراحتك وسهولة استخدامك كل يوم.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('rel-head-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -1773,9 +1533,7 @@
           <span class="section-admin-path">FatherShops: Catalog > Products > Edit Product > SEO Tab</span>
         </div>
         <div class="card-admin-tip">
-          💡 <strong>Where to update in FatherShops:</strong> Under <strong>Catalog > Products > Edit > SEO
-            Tab</strong>. Controls Google search listings, social previews, and organic search discoverability in Saudi
-          Arabia.
+          💡 <strong>Where to update in FatherShops:</strong> Under <strong>Catalog > Products > Edit > SEO Tab</strong>. Controls Google search listings, social previews, and organic search discoverability in Saudi Arabia.
         </div>
         <div class="card-body">
 
@@ -1793,15 +1551,13 @@
               <div class="old-text">3-in-1 Fast Charging Dock - Zelmiqo</div>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="seo-title-en">3-in-1 Fast Charging Dock for Phone, AirPods & Apple Watch
-                | Zelmiqo KSA</div>
+              <div class="content-preview" id="seo-title-en">3-in-1 Fast Charging Dock for Phone, AirPods & Apple Watch | Zelmiqo KSA</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('seo-title-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="seo-title-ar">منصة شاحن 3 في 1 السريع للجوال، السماعات، وساعة أبل
-                | Zelmiqo السعودية</div>
+              <div class="content-preview arabic" id="seo-title-ar">منصة شاحن 3 في 1 السريع للجوال، السماعات، وساعة أبل | Zelmiqo السعودية</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('seo-title-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -1822,17 +1578,13 @@
               <div class="old-text">Default product description text.</div>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="seo-desc-en">Eliminate cable clutter with the 3-in-1 Fast Charging Dock.
-                Simultaneously powers your phone, Apple Watch, and AirPods on one sleek dock. Fast 7–8 days delivery
-                across Saudi Arabia with secure Mada, Apple Pay, Visa & Mastercard checkout.</div>
+              <div class="content-preview" id="seo-desc-en">Eliminate cable clutter with the 3-in-1 Fast Charging Dock. Simultaneously powers your phone, Apple Watch, and AirPods on one sleek dock. Fast 7–8 days delivery across Saudi Arabia with secure Mada, Apple Pay, Visa & Mastercard checkout.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('seo-desc-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="seo-desc-ar">تخلص من فوضى وتشابك الأسلاك مع منصة شاحن 3 في 1
-                السريع. اشحن الجوال، ساعة أبل، وسماعات الإيربودز معاً على منصة واحدة مدمجة. توصيل سريع خلال 7–8 أيام
-                لكافة مدن المملكة مع الدفع الآمن عبر مدى وأبل باي.</div>
+              <div class="content-preview arabic" id="seo-desc-ar">تخلص من فوضى وتشابك الأسلاك مع منصة شاحن 3 في 1 السريع. اشحن الجوال، ساعة أبل، وسماعات الإيربودز معاً على منصة واحدة مدمجة. توصيل سريع خلال 7–8 أيام لكافة مدن المملكة مع الدفع الآمن عبر مدى وأبل باي.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('seo-desc-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -1853,15 +1605,13 @@
               <div class="old-text">None / empty</div>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="seo-keywords-en">3 in 1 wireless charging dock, fast charging stand saudi
-                arabia, iphone apple watch airpods charger, 3 in 1 dock ksa 7-8 days delivery, charger</div>
+              <div class="content-preview" id="seo-keywords-en">3 in 1 wireless charging dock, fast charging stand saudi arabia, iphone apple watch airpods charger, 3 in 1 dock ksa 7-8 days delivery, charger</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('seo-keywords-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="seo-keywords-ar">شاحن 3 في 1 سريع السعودية, منصة شحن ايفون وساعة
-                ابل, شاحن ايربودز مكتبي, شاحن لاسلكي توصيل 7-8 ايام, متجر Zelmiqo</div>
+              <div class="content-preview arabic" id="seo-keywords-ar">شاحن 3 في 1 سريع السعودية, منصة شحن ايفون وساعة ابل, شاحن ايربودز مكتبي, شاحن لاسلكي توصيل 7-8 ايام, متجر Zelmiqo</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('seo-keywords-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -1871,10 +1621,10 @@
         </div>
       </div>
 
-    </div>
-  </div>
+        </div>
+      </div>
 
-  </div>
+    </div>
 
   <!-- Toast Notification -->
   <div class="toast" id="toastMsg">✓ Copied to clipboard!</div>
@@ -2078,5 +1828,4 @@
     });
   </script>
 </body>
-
 </html>

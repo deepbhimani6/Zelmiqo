@@ -1,6 +1,5 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -18,13 +17,7 @@
       --red-accent: #e61919;
       --green: #10b981;
     }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
+    * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
       background: var(--bg-light);
@@ -32,7 +25,6 @@
       line-height: 1.5;
       padding-bottom: 60px;
     }
-
     header.top-header {
       background: var(--primary);
       color: #fff;
@@ -44,25 +36,22 @@
       top: 0;
       z-index: 100;
       border-bottom: 2px solid var(--gold);
-      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
       gap: 16px;
       flex-wrap: wrap;
     }
-
     .brand-title {
       display: flex;
       align-items: center;
       gap: 12px;
       flex-wrap: wrap;
     }
-
     .brand-title h1 {
       font-size: 20px;
       font-weight: 700;
       color: #fff;
       letter-spacing: 0.4px;
     }
-
     .brand-title .badge {
       background: var(--gold);
       color: var(--primary);
@@ -73,31 +62,27 @@
       text-transform: uppercase;
       letter-spacing: 0.5px;
     }
-
     .hub-container {
       max-width: 1300px;
       margin: 28px auto 0 auto;
       padding: 0 24px;
     }
-
     .stats-row {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
       gap: 20px;
       margin-bottom: 36px;
     }
-
     .stat-card {
       background: #fff;
       border: 1px solid var(--border);
       border-radius: 10px;
       padding: 20px 24px;
-      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+      box-shadow: 0 2px 8px rgba(0,0,0,0.04);
       display: flex;
       flex-direction: column;
       gap: 6px;
     }
-
     .stat-label {
       font-size: 12px;
       font-weight: 700;
@@ -105,19 +90,16 @@
       text-transform: uppercase;
       letter-spacing: 0.5px;
     }
-
     .stat-value {
       font-size: 24px;
       font-weight: 800;
       color: var(--primary);
     }
-
     .stat-sub {
       font-size: 12px;
       color: var(--green);
       font-weight: 600;
     }
-
     .grid-section-title {
       font-size: 18px;
       font-weight: 800;
@@ -127,31 +109,27 @@
       align-items: center;
       gap: 10px;
     }
-
     .pages-grid {
       display: grid;
       grid-template-columns: repeat(auto-fill, minmax(380px, 1fr));
       gap: 24px;
       margin-bottom: 48px;
     }
-
     .page-card {
       background: #fff;
       border: 1px solid var(--border);
       border-radius: 12px;
       overflow: hidden;
-      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+      box-shadow: 0 2px 8px rgba(0,0,0,0.04);
       display: flex;
       flex-direction: column;
       transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
     }
-
     .page-card:hover {
       transform: translateY(-4px);
-      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.08);
       border-color: var(--gold);
     }
-
     .card-banner {
       background: #1e293b;
       padding: 16px 20px;
@@ -160,7 +138,6 @@
       align-items: center;
       border-bottom: 1px solid #334155;
     }
-
     .card-badge {
       background: var(--red-accent);
       color: #fff;
@@ -169,13 +146,11 @@
       padding: 3px 8px;
       border-radius: 4px;
     }
-
     .card-banner h3 {
       font-size: 16px;
       font-weight: 700;
       color: #fff;
     }
-
     .card-content {
       padding: 20px;
       flex: 1;
@@ -183,14 +158,12 @@
       flex-direction: column;
       justify-content: space-between;
     }
-
     .card-desc {
       font-size: 13px;
       color: #475569;
       line-height: 1.5;
       margin-bottom: 16px;
     }
-
     .card-meta {
       font-size: 11.5px;
       color: var(--text-muted);
@@ -200,11 +173,9 @@
       border: 1px solid #e2e8f0;
       margin-bottom: 16px;
     }
-
     .card-meta strong {
       color: var(--primary);
     }
-
     .open-btn {
       display: inline-flex;
       align-items: center;
@@ -219,19 +190,16 @@
       font-weight: 700;
       transition: background 0.2s;
     }
-
     .open-btn:hover {
       background: var(--gold);
       color: var(--primary);
     }
-
     .header-actions {
       display: flex;
       align-items: center;
       gap: 12px;
       flex-wrap: wrap;
     }
-
     .hub-link-btn {
       background: #1e293b;
       color: var(--gold);
@@ -247,7 +215,6 @@
       transition: all 0.2s;
       cursor: pointer;
     }
-
     .hub-link-btn:hover,
     .hub-link-btn.active-btn {
       background: var(--gold);
@@ -255,13 +222,12 @@
     }
   </style>
 </head>
-
 <body>
 
   <header class="top-header">
     <div class="brand-title">
       <h1>Zelmiqo Content Workstation Hub</h1>
-      <span class="badge">Saudi Arabia & Global Launch</span>
+      <span class="badge">Saudi Arabia &amp; Global Launch</span>
     </div>
     <div class="header-actions">
       <a href="../all-pages.html" class="hub-link-btn">🔗 All Pages</a>
@@ -273,7 +239,7 @@
 
     <div class="stats-row">
       <div class="stat-card">
-        <span class="stat-label">In-Scope Store & UI Pages</span>
+        <span class="stat-label">In-Scope Store &amp; UI Pages</span>
         <span class="stat-value">33 Pages</span>
         <span class="stat-sub">✓ 12 Store Pages + 21 Flagship Products</span>
       </div>
@@ -285,7 +251,7 @@
       <div class="stat-card">
         <span class="stat-label">Target Market Localization</span>
         <span class="stat-value">Saudi Arabia</span>
-        <span class="stat-sub">✓ Mada, Apple Pay, Visa & MC</span>
+        <span class="stat-sub">✓ Mada, Apple Pay, Visa &amp; MC</span>
       </div>
       <div class="stat-card">
         <span class="stat-label">Bilingual Copy Quality</span>
@@ -307,8 +273,7 @@
         </div>
         <div class="card-content">
           <div class="card-desc">
-            Complete homepage visual workstation with 8 annotated image views covering Hero Slider (Neck Fan & Summer
-            Deals), 3 Trust Pillars, 8 Categories, New Arrivals, Mid Banners, Trending, and Testimonials.
+            Complete homepage visual workstation with 8 annotated image views covering Hero Slider (Neck Fan & Summer Deals), 3 Trust Pillars, 8 Categories, New Arrivals, Mid Banners, Trending, and Testimonials.
           </div>
           <div class="card-meta">
             <strong>Target URL:</strong> https://zelmiqo.com/<br>
@@ -326,8 +291,7 @@
         </div>
         <div class="card-content">
           <div class="card-desc">
-            Full catalog listing page with red boxes on Header, Category filter pills, Sorting options, Product card
-            badges (SAR Price & trust badges), and bottom trust banner.
+            Full catalog listing page with red boxes on Header, Category filter pills, Sorting options, Product card badges (SAR Price & trust badges), and bottom trust banner.
           </div>
           <div class="card-meta">
             <strong>Target URL:</strong> https://zelmiqo.com/catalog<br>
@@ -345,12 +309,11 @@
         </div>
         <div class="card-content">
           <div class="card-desc">
-            Brand story, 7 signature product categories, 7–8 days delivery standard, 7-day Golden Guarantee, and 1-year
-            hardware warranty in class-free inline EN & AR HTML.
+            Brand story, 7 signature product categories, 7–8 days delivery standard, 7-day Golden Guarantee, and 1-year hardware warranty in class-free inline EN &amp; AR HTML.
           </div>
           <div class="card-meta">
             <strong>Target URL:</strong> https://zelmiqo.com/about-us<br>
-            <strong>Theme:</strong> #c9a24b Gold & #0d1c2a Navy
+            <strong>Theme:</strong> #c9a24b Gold &amp; #0d1c2a Navy
           </div>
           <a href="about-us.html" class="open-btn">Open About Us UI →</a>
         </div>
@@ -364,12 +327,11 @@
         </div>
         <div class="card-content">
           <div class="card-desc">
-            Consistent 7–8 days delivery timelines, fulfillment workflow, carrier tracking (SMSA, Aramex, Redbox), and
-            protective electronics packaging in inline EN & AR HTML.
+            Consistent 7–8 days delivery timelines, fulfillment workflow, carrier tracking (SMSA, Aramex, Redbox), and protective electronics packaging in inline EN &amp; AR HTML.
           </div>
           <div class="card-meta">
             <strong>Target URL:</strong> https://zelmiqo.com/delivery<br>
-            <strong>Theme:</strong> #c9a24b Gold & #0d1c2a Navy
+            <strong>Theme:</strong> #c9a24b Gold &amp; #0d1c2a Navy
           </div>
           <a href="delivery-information.html" class="open-btn">Open Delivery Info UI →</a>
         </div>
@@ -383,12 +345,11 @@
         </div>
         <div class="card-content">
           <div class="card-desc">
-            Data collection transparency, encrypted third-party payment processing (never stored on servers), cookie
-            usage, privacy rights, and bilingual inline UI blocks.
+            Data collection transparency, encrypted third-party payment processing (never stored on servers), cookie usage, privacy rights, and bilingual inline UI blocks.
           </div>
           <div class="card-meta">
             <strong>Target URL:</strong> https://zelmiqo.com/privacy<br>
-            <strong>Theme:</strong> #c9a24b Gold & #0d1c2a Navy
+            <strong>Theme:</strong> #c9a24b Gold &amp; #0d1c2a Navy
           </div>
           <a href="privacy-policy.html" class="open-btn">Open Privacy Policy UI →</a>
         </div>
@@ -397,19 +358,18 @@
       <!-- 6. Terms & Conditions -->
       <div class="page-card">
         <div class="card-banner">
-          <h3>Terms & Conditions (الشروط والأحكام)</h3>
+          <h3>Terms &amp; Conditions (الشروط والأحكام)</h3>
           <span class="card-badge">EN + AR Live UI</span>
         </div>
         <div class="card-content">
           <div class="card-desc">
-            Account eligibility, pricing, 7–8 days delivery commitments, customer responsibilities, intellectual
-            property, and store terms formatted in inline EN & AR HTML.
+            Account eligibility, pricing, 7–8 days delivery commitments, customer responsibilities, intellectual property, and store terms formatted in inline EN &amp; AR HTML.
           </div>
           <div class="card-meta">
             <strong>Target URL:</strong> https://zelmiqo.com/terms<br>
-            <strong>Theme:</strong> #c9a24b Gold & #0d1c2a Navy
+            <strong>Theme:</strong> #c9a24b Gold &amp; #0d1c2a Navy
           </div>
-          <a href="terms-and-conditions.html" class="open-btn">Open Terms & Conditions UI →</a>
+          <a href="terms-and-conditions.html" class="open-btn">Open Terms &amp; Conditions UI →</a>
         </div>
       </div>
 
@@ -421,12 +381,11 @@
         </div>
         <div class="card-content">
           <div class="card-desc">
-            1-year hardware warranty coverage for electronics, cooling fans, massagers, and chargers, 7-day replacement
-            window, exclusions, and claim guide in EN & AR HTML.
+            1-year hardware warranty coverage for electronics, cooling fans, massagers, and chargers, 7-day replacement window, exclusions, and claim guide in EN &amp; AR HTML.
           </div>
           <div class="card-meta">
             <strong>Target URL:</strong> https://zelmiqo.com/warranty<br>
-            <strong>Theme:</strong> #c9a24b Gold & #0d1c2a Navy
+            <strong>Theme:</strong> #c9a24b Gold &amp; #0d1c2a Navy
           </div>
           <a href="warranty-policy.html" class="open-btn">Open Warranty Policy UI →</a>
         </div>
@@ -435,17 +394,16 @@
       <!-- 8. Return & Refund Policy -->
       <div class="page-card">
         <div class="card-banner">
-          <h3>Return & Refund Policy (سياسة الإرجاع والاسترداد)</h3>
+          <h3>Return &amp; Refund Policy (سياسة الإرجاع والاسترداد)</h3>
           <span class="card-badge">EN + AR Live UI</span>
         </div>
         <div class="card-content">
           <div class="card-desc">
-            7-day return & exchange window, free return shipping on defective/wrong items, Visa, Mastercard, Mada &
-            Apple Pay refunds within 7 business days, and hygiene rules in EN & AR HTML.
+            7-day return &amp; exchange window, free return shipping on defective/wrong items, Visa, Mastercard, Mada &amp; Apple Pay refunds within 7 business days, and hygiene rules in EN &amp; AR HTML.
           </div>
           <div class="card-meta">
             <strong>Target URL:</strong> https://zelmiqo.com/return-refund<br>
-            <strong>Theme:</strong> #c9a24b Gold & #0d1c2a Navy
+            <strong>Theme:</strong> #c9a24b Gold &amp; #0d1c2a Navy
           </div>
           <a href="return-and-refund-policy.html" class="open-btn">Open Returns Policy UI →</a>
         </div>
@@ -459,8 +417,7 @@
         </div>
         <div class="card-content">
           <div class="card-desc">
-            VIP customer concierge welcome, dedicated WhatsApp channel (+966) with under 15-minute response SLA, support
-            email, operating hours, Riyadh HQ address, and contact form microcopy.
+            VIP customer concierge welcome, dedicated WhatsApp channel (+966) with under 15-minute response SLA, support email, operating hours, Riyadh HQ address, and contact form microcopy.
           </div>
           <div class="card-meta">
             <strong>Target URL:</strong> https://zelmiqo.com/page/contact<br>
@@ -478,8 +435,7 @@
         </div>
         <div class="card-content">
           <div class="card-desc">
-            High-converting lifestyle tech guides: 48°C summer personal cooling survival guide, the Zelmiqo engineering
-            philosophy, executive desk setups, and car protection.
+            High-converting lifestyle tech guides: 48°C summer personal cooling survival guide, the Zelmiqo engineering philosophy, executive desk setups, and car protection.
           </div>
           <div class="card-meta">
             <strong>Target URL:</strong> https://zelmiqo.com/blog<br>
@@ -497,8 +453,7 @@
         </div>
         <div class="card-content">
           <div class="card-desc">
-            Global store header with bilingual rotating marquee announcement, brand logo and tagline, navigation links,
-            currency switcher, and search bar microcopy.
+            Global store header with bilingual rotating marquee announcement, brand logo and tagline, navigation links, currency switcher, and search bar microcopy.
           </div>
           <div class="card-meta">
             <strong>Scope:</strong> Global Component<br>
@@ -516,8 +471,7 @@
         </div>
         <div class="card-content">
           <div class="card-desc">
-            Official Commercial Registration (CR) and VAT notice, quick directory links, customer policies, VIP WhatsApp
-            concierge channels, and certified payment partner badges.
+            Official Commercial Registration (CR) and VAT notice, quick directory links, customer policies, VIP WhatsApp concierge channels, and certified payment partner badges.
           </div>
           <div class="card-meta">
             <strong>Scope:</strong> Global Component<br>
@@ -540,34 +494,22 @@
           <div style="display: flex; align-items: center; gap: 10px;">
             <span style="font-size: 20px;">📱</span>
             <div>
-              <h3 style="color: #fff; font-size: 17px;">3-in-1 Fast Charging Dock for Phone, AirPods & Apple Watch (منصة
-                شحن لاسلكي 3 في 1)</h3>
-              <div style="font-size: 12px; color: var(--gold); font-weight: 600;">Gold Standard Template for All 21
-                Product Detail Pages</div>
+              <h3 style="color: #fff; font-size: 17px;">3-in-1 Fast Charging Dock for Phone, AirPods & Apple Watch (منصة شحن لاسلكي 3 في 1)</h3>
+              <div style="font-size: 12px; color: var(--gold); font-weight: 600;">Gold Standard Template for All 21 Product Detail Pages</div>
             </div>
           </div>
-          <span class="card-badge" style="background: var(--gold); color: var(--primary);">11 Sections & 58 Copy
-            Hooks</span>
+          <span class="card-badge" style="background: var(--gold); color: var(--primary);">11 Sections & 58 Copy Hooks</span>
         </div>
         <div class="card-content">
           <div class="card-desc" style="max-width: 100%;">
-            Complete 10-section product detail architecture: <strong>(1)</strong> Purchase Area & Buy Box,
-            <strong>(2)</strong> FAQs Accordion, <strong>(3)</strong> Two Col Section, <strong>(4)</strong> Center Img &
-            4 Side-by-Side Blocks, <strong>(5)</strong> 2 Col Img 4 Block Benefits Grid, <strong>(6)</strong> Comparison
-            Table (Zelmiqo vs Others), <strong>(7)</strong> Marquee Trust Ribbon, <strong>(8)</strong> Customers Photo
-            Showcase, <strong>(9)</strong> Ratings & Reviews, <strong>(10)</strong> Related Products Ecosystem, and
-            <strong>(11)</strong> SEO Meta. All annotated with `#e61919` red bounding boxes and bilingual English/Gulf
-            Arabic copy.
+            Complete 10-section product detail architecture: <strong>(1)</strong> Purchase Area & Buy Box, <strong>(2)</strong> FAQs Accordion, <strong>(3)</strong> Two Col Section, <strong>(4)</strong> Center Img & 4 Side-by-Side Blocks, <strong>(5)</strong> 2 Col Img 4 Block Benefits Grid, <strong>(6)</strong> Comparison Table (Zelmiqo vs Others), <strong>(7)</strong> Marquee Trust Ribbon, <strong>(8)</strong> Customers Photo Showcase, <strong>(9)</strong> Ratings & Reviews, <strong>(10)</strong> Related Products Ecosystem, and <strong>(11)</strong> SEO Meta. All annotated with `#e61919` red bounding boxes and bilingual English/Gulf Arabic copy.
           </div>
           <div class="card-meta" style="display: flex; gap: 30px; margin-top: 12px;">
-            <div><strong>Target URL:</strong>
-              https://zelmiqo.com/products/3-in-1-fast-charging-dock-phone-airpods-apple-watch-stand</div>
+            <div><strong>Target URL:</strong> https://zelmiqo.com/products/3-in-1-fast-charging-dock-phone-airpods-apple-watch-stand</div>
             <div><strong>Visual Assets:</strong> 11 Annotated JPGs in ../assets/</div>
             <div><strong>Pricing:</strong> SAR 129.00</div>
           </div>
-          <a href="../products-html-pages/3-in-1-fast-charging-dock.html" class="open-btn"
-            style="background: var(--gold); color: var(--primary); text-align: center; margin-top: 14px; font-weight: 800; font-size: 14px; padding: 10px 20px;">Open
-            3-in-1 Charging Dock Workstation →</a>
+          <a href="../products-html-pages/3-in-1-fast-charging-dock.html" class="open-btn" style="background: var(--gold); color: var(--primary); text-align: center; margin-top: 14px; font-weight: 800; font-size: 14px; padding: 10px 20px;">Open 3-in-1 Charging Dock Workstation →</a>
         </div>
       </div>
 
@@ -577,34 +519,22 @@
           <div style="display: flex; align-items: center; gap: 10px;">
             <span style="font-size: 20px;">❄️</span>
             <div>
-              <h3 style="color: #fff; font-size: 17px;">Portable Bladeless Neck Fan with Smart Digital LED Display
-                (مروحة الرقبة التوربينية بدون شفرات مع شاشة رقمية ذكية)</h3>
-              <div style="font-size: 12px; color: var(--gold); font-weight: 600;">Pilot 2 Workstation • Flagship Summer
-                Cooling Essential</div>
+              <h3 style="color: #fff; font-size: 17px;">Portable Bladeless Neck Fan with Smart Digital LED Display (مروحة الرقبة التوربينية بدون شفرات مع شاشة رقمية ذكية)</h3>
+              <div style="font-size: 12px; color: var(--gold); font-weight: 600;">Pilot 2 Workstation • Flagship Summer Cooling Essential</div>
             </div>
           </div>
-          <span class="card-badge" style="background: var(--gold); color: var(--primary);">11 Sections & 58 Copy
-            Hooks</span>
+          <span class="card-badge" style="background: var(--gold); color: var(--primary);">11 Sections & 58 Copy Hooks</span>
         </div>
         <div class="card-content">
           <div class="card-desc" style="max-width: 100%;">
-            Complete 11-section product detail architecture: <strong>(1)</strong> Purchase Area & Buy Box,
-            <strong>(2)</strong> FAQs Accordion, <strong>(3)</strong> Two Col Section, <strong>(4)</strong> Center Img &
-            4 Side-by-Side Blocks, <strong>(5)</strong> 2 Col Img 4 Block Benefits Grid, <strong>(6)</strong> Comparison
-            Table (Zelmiqo vs Others), <strong>(7)</strong> Marquee Trust Ribbon, <strong>(8)</strong> Customers Photo
-            Showcase, <strong>(9)</strong> Ratings & Reviews, <strong>(10)</strong> Related Products Ecosystem, and
-            <strong>(11)</strong> SEO Meta. Pure update content related data in verbatim English & authentic Gulf Arabic
-            with one-click copy buttons and interactive ScrollSpy.
+            Complete 11-section product detail architecture: <strong>(1)</strong> Purchase Area & Buy Box, <strong>(2)</strong> FAQs Accordion, <strong>(3)</strong> Two Col Section, <strong>(4)</strong> Center Img & 4 Side-by-Side Blocks, <strong>(5)</strong> 2 Col Img 4 Block Benefits Grid, <strong>(6)</strong> Comparison Table (Zelmiqo vs Others), <strong>(7)</strong> Marquee Trust Ribbon, <strong>(8)</strong> Customers Photo Showcase, <strong>(9)</strong> Ratings & Reviews, <strong>(10)</strong> Related Products Ecosystem, and <strong>(11)</strong> SEO Meta. Pure update content related data in verbatim English & authentic Gulf Arabic with one-click copy buttons and interactive ScrollSpy.
           </div>
           <div class="card-meta" style="display: flex; gap: 30px; margin-top: 12px;">
-            <div><strong>Target URL:</strong> https://zelmiqo.com/products/portable-bladeless-neck-fan-digital-display
-            </div>
+            <div><strong>Target URL:</strong> https://zelmiqo.com/products/portable-bladeless-neck-fan-digital-display</div>
             <div><strong>Pricing:</strong> SAR 89.00</div>
             <div><strong>Fulfillment:</strong> Fast 7–8 Days Delivery from Riyadh Warehouse</div>
           </div>
-          <a href="../products-html-pages/portable-bladeless-neck-fan.html" class="open-btn"
-            style="background: var(--gold); color: var(--primary); text-align: center; margin-top: 14px; font-weight: 800; font-size: 14px; padding: 10px 20px;">Open
-            Portable Neck Fan Workstation →</a>
+          <a href="../products-html-pages/portable-bladeless-neck-fan.html" class="open-btn" style="background: var(--gold); color: var(--primary); text-align: center; margin-top: 14px; font-weight: 800; font-size: 14px; padding: 10px 20px;">Open Portable Neck Fan Workstation →</a>
         </div>
       </div>
 
@@ -616,25 +546,21 @@
             <span style="font-size: 18px;">❄️</span>
             <h3 style="color: #fff; font-size: 15px;">3-in-1 Portable Air Cooler Fan with Humidifier & LED Light</h3>
           </div>
-          <span class="card-badge" style="background: var(--gold); color: var(--primary);">Climate & Cooling • 11
-            Sections</span>
+          <span class="card-badge" style="background: var(--gold); color: var(--primary);">Climate & Cooling • 11 Sections</span>
         </div>
         <div class="card-content">
-          <div
-            style="font-size: 13px; font-weight: 700; color: var(--gold); margin-bottom: 8px; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; direction: rtl;">
+          <div style="font-size: 13px; font-weight: 700; color: var(--gold); margin-bottom: 8px; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; direction: rtl;">
             مكيف ومبرد هواء صيفي متنقل 3 في 1 مع مرطب رذاذ وإضاءة ليلية
           </div>
           <div class="card-desc">
-            Arctic evaporative cooling mist for desk and bedside. Combats dry AC air and summer heat waves across Saudi
-            Arabia.
+            Arctic evaporative cooling mist for desk and bedside. Combats dry AC air and summer heat waves across Saudi Arabia.
           </div>
           <div class="card-meta">
             <strong>Target URL:</strong> https://zelmiqo.com/products/3-in-1-portable-air-cooler-fan<br>
             <strong>Pricing:</strong> SAR 119.00<br>
             <strong>Delivery:</strong> Fast 7–8 Days Across Saudi Arabia
           </div>
-          <a href="../products-html-pages/3-in-1-portable-air-cooler.html" class="open-btn">Open Product Workstation
-            →</a>
+          <a href="../products-html-pages/3-in-1-portable-air-cooler.html" class="open-btn">Open Product Workstation →</a>
         </div>
       </div>
 
@@ -645,25 +571,21 @@
             <span style="font-size: 18px;">💨</span>
             <h3 style="color: #fff; font-size: 15px;">Mini USB Rechargeable Handheld & Desktop Fan with 3 Speeds</h3>
           </div>
-          <span class="card-badge" style="background: var(--gold); color: var(--primary);">Climate & Cooling • 11
-            Sections</span>
+          <span class="card-badge" style="background: var(--gold); color: var(--primary);">Climate & Cooling • 11 Sections</span>
         </div>
         <div class="card-content">
-          <div
-            style="font-size: 13px; font-weight: 700; color: var(--gold); margin-bottom: 8px; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; direction: rtl;">
+          <div style="font-size: 13px; font-weight: 700; color: var(--gold); margin-bottom: 8px; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; direction: rtl;">
             مروحة الجيب اليدوية والمكتبية القابلة للشحن مع قاعدة وحامل جوال
           </div>
           <div class="card-desc">
-            Pocket-sized personal arctic breeze with built-in phone stand. Essential for outdoor commutes, campus walks,
-            and Umrah pilgrimage.
+            Pocket-sized personal arctic breeze with built-in phone stand. Essential for outdoor commutes, campus walks, and Umrah pilgrimage.
           </div>
           <div class="card-meta">
             <strong>Target URL:</strong> https://zelmiqo.com/products/mini-usb-rechargeable-handheld-desktop-fan<br>
             <strong>Pricing:</strong> SAR 49.00<br>
             <strong>Delivery:</strong> Fast 7–8 Days Across Saudi Arabia
           </div>
-          <a href="../products-html-pages/mini-usb-rechargeable-fan.html" class="open-btn">Open Product Workstation
-            →</a>
+          <a href="../products-html-pages/mini-usb-rechargeable-fan.html" class="open-btn">Open Product Workstation →</a>
         </div>
       </div>
 
@@ -674,25 +596,21 @@
             <span style="font-size: 18px;">🌬️</span>
             <h3 style="color: #fff; font-size: 15px;">Portable Bladeless Neck Fan with 5 Turbo Speeds & LED Display</h3>
           </div>
-          <span class="card-badge" style="background: var(--gold); color: var(--primary);">Climate & Cooling • 11
-            Sections</span>
+          <span class="card-badge" style="background: var(--gold); color: var(--primary);">Climate & Cooling • 11 Sections</span>
         </div>
         <div class="card-content">
-          <div
-            style="font-size: 13px; font-weight: 700; color: var(--gold); margin-bottom: 8px; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; direction: rtl;">
+          <div style="font-size: 13px; font-weight: 700; color: var(--gold); margin-bottom: 8px; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; direction: rtl;">
             مروحة الرقبة التوربينية بدون شفرات بـ 5 سرعات وشاشة ذكية
           </div>
           <div class="card-desc">
-            Hands-free surround personal airflow with ultra-quiet brushless twin turbines. Keeps your neck and face
-            sweat-free in 45°C+ summer heat.
+            Hands-free surround personal airflow with ultra-quiet brushless twin turbines. Keeps your neck and face sweat-free in 45°C+ summer heat.
           </div>
           <div class="card-meta">
             <strong>Target URL:</strong> https://zelmiqo.com/products/portable-bladeless-neck-fan-5-speeds<br>
             <strong>Pricing:</strong> SAR 95.00<br>
             <strong>Delivery:</strong> Fast 7–8 Days Across Saudi Arabia
           </div>
-          <a href="../products-html-pages/portable-bladeless-neck-fan-5-speeds.html" class="open-btn">Open Product
-            Workstation →</a>
+          <a href="../products-html-pages/portable-bladeless-neck-fan-5-speeds.html" class="open-btn">Open Product Workstation →</a>
         </div>
       </div>
 
@@ -703,17 +621,14 @@
             <span style="font-size: 18px;">✨</span>
             <h3 style="color: #fff; font-size: 15px;">3D Double-Sided Silicone Facial Cleansing Brush</h3>
           </div>
-          <span class="card-badge" style="background: var(--gold); color: var(--primary);">Beauty Tech • 11
-            Sections</span>
+          <span class="card-badge" style="background: var(--gold); color: var(--primary);">Beauty Tech • 11 Sections</span>
         </div>
         <div class="card-content">
-          <div
-            style="font-size: 13px; font-weight: 700; color: var(--gold); margin-bottom: 8px; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; direction: rtl;">
+          <div style="font-size: 13px; font-weight: 700; color: var(--gold); margin-bottom: 8px; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; direction: rtl;">
             فرشاة تنظيف الوجه السيليكونية ثلاثية الأبعاد 3D للمسام والمساج
           </div>
           <div class="card-desc">
-            Dual-sided food-grade silicone and ultra-fine microfibers for deep pore purification and gentle facial
-            massage.
+            Dual-sided food-grade silicone and ultra-fine microfibers for deep pore purification and gentle facial massage.
           </div>
           <div class="card-meta">
             <strong>Target URL:</strong> https://zelmiqo.com/products/3d-silicone-facial-brush<br>
@@ -731,25 +646,21 @@
             <span style="font-size: 18px;">💆‍♀️</span>
             <h3 style="color: #fff; font-size: 15px;">5-in-1 EMS Skin Tightening Massager with LED Light Therapy</h3>
           </div>
-          <span class="card-badge" style="background: var(--gold); color: var(--primary);">Beauty Tech • 11
-            Sections</span>
+          <span class="card-badge" style="background: var(--gold); color: var(--primary);">Beauty Tech • 11 Sections</span>
         </div>
         <div class="card-content">
-          <div
-            style="font-size: 13px; font-weight: 700; color: var(--gold); margin-bottom: 8px; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; direction: rtl;">
+          <div style="font-size: 13px; font-weight: 700; color: var(--gold); margin-bottom: 8px; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; direction: rtl;">
             جهاز شد ونحت الوجه 5 في 1 مع نبضات EMS وعلاج ضوئي LED
           </div>
           <div class="card-desc">
-            Clinic-grade facelift at home with microcurrent EMS, 42°C thermal infusion, and tri-color phototherapy for
-            sculpted jawline and collagen renewal.
+            Clinic-grade facelift at home with microcurrent EMS, 42°C thermal infusion, and tri-color phototherapy for sculpted jawline and collagen renewal.
           </div>
           <div class="card-meta">
             <strong>Target URL:</strong> https://zelmiqo.com/products/5-in-1-ems-facial-massager-led-light-therapy<br>
             <strong>Pricing:</strong> SAR 135.00<br>
             <strong>Delivery:</strong> Fast 7–8 Days Across Saudi Arabia
           </div>
-          <a href="../products-html-pages/5-in-1-ems-facial-massager.html" class="open-btn">Open Product Workstation
-            →</a>
+          <a href="../products-html-pages/5-in-1-ems-facial-massager.html" class="open-btn">Open Product Workstation →</a>
         </div>
       </div>
 
@@ -760,25 +671,21 @@
             <span style="font-size: 18px;">💎</span>
             <h3 style="color: #fff; font-size: 15px;">PorePure Vacuum Blackhead Remover with LED Screen & 5 Levels</h3>
           </div>
-          <span class="card-badge" style="background: var(--gold); color: var(--primary);">Beauty Tech • 11
-            Sections</span>
+          <span class="card-badge" style="background: var(--gold); color: var(--primary);">Beauty Tech • 11 Sections</span>
         </div>
         <div class="card-content">
-          <div
-            style="font-size: 13px; font-weight: 700; color: var(--gold); margin-bottom: 8px; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; direction: rtl;">
+          <div style="font-size: 13px; font-weight: 700; color: var(--gold); margin-bottom: 8px; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; direction: rtl;">
             جهاز شفط وتنظيف الرؤوس السوداء والمسام مع شاشة LED ذكية
           </div>
           <div class="card-desc">
-            Dermatologist-safe calibrated pore vacuum extraction with 5 suction tiers, 4 beauty probes, and crystal HD
-            display.
+            Dermatologist-safe calibrated pore vacuum extraction with 5 suction tiers, 4 beauty probes, and crystal HD display.
           </div>
           <div class="card-meta">
             <strong>Target URL:</strong> https://zelmiqo.com/products/deep-pore-blackhead-remover-vacuum<br>
             <strong>Pricing:</strong> SAR 99.00<br>
             <strong>Delivery:</strong> Fast 7–8 Days Across Saudi Arabia
           </div>
-          <a href="../products-html-pages/deep-pore-blackhead-remover.html" class="open-btn">Open Product Workstation
-            →</a>
+          <a href="../products-html-pages/deep-pore-blackhead-remover.html" class="open-btn">Open Product Workstation →</a>
         </div>
       </div>
 
@@ -789,25 +696,21 @@
             <span style="font-size: 18px;">💆‍♂️</span>
             <h3 style="color: #fff; font-size: 15px;">Portable Scalp Massage Comb with Liquid Hair Oil Applicator</h3>
           </div>
-          <span class="card-badge" style="background: var(--gold); color: var(--primary);">Hair Wellness • 11
-            Sections</span>
+          <span class="card-badge" style="background: var(--gold); color: var(--primary);">Hair Wellness • 11 Sections</span>
         </div>
         <div class="card-content">
-          <div
-            style="font-size: 13px; font-weight: 700; color: var(--gold); margin-bottom: 8px; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; direction: rtl;">
+          <div style="font-size: 13px; font-weight: 700; color: var(--gold); margin-bottom: 8px; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; direction: rtl;">
             مشط مساج فروة الرأس المتنقل مع موزع زيوت وسيروم الشعر الدقيق
           </div>
           <div class="card-desc">
-            Delivers rosemary oils and hair growth serums directly to follicles via rolling ball teeth and gentle
-            micro-vibrations with zero messy hands.
+            Delivers rosemary oils and hair growth serums directly to follicles via rolling ball teeth and gentle micro-vibrations with zero messy hands.
           </div>
           <div class="card-meta">
             <strong>Target URL:</strong> https://zelmiqo.com/products/portable-scalp-massage-liquid-comb<br>
             <strong>Pricing:</strong> SAR 135.00<br>
             <strong>Delivery:</strong> Fast 7–8 Days Across Saudi Arabia
           </div>
-          <a href="../products-html-pages/portable-scalp-massage-comb.html" class="open-btn">Open Product Workstation
-            →</a>
+          <a href="../products-html-pages/portable-scalp-massage-comb.html" class="open-btn">Open Product Workstation →</a>
         </div>
       </div>
 
@@ -818,17 +721,14 @@
             <span style="font-size: 18px;">🌊</span>
             <h3 style="color: #fff; font-size: 15px;">DermaSonic Ultrasonic Skin Scrubber & Deep Pore Spatula</h3>
           </div>
-          <span class="card-badge" style="background: var(--gold); color: var(--primary);">Beauty Tech • 11
-            Sections</span>
+          <span class="card-badge" style="background: var(--gold); color: var(--primary);">Beauty Tech • 11 Sections</span>
         </div>
         <div class="card-content">
-          <div
-            style="font-size: 13px; font-weight: 700; color: var(--gold); margin-bottom: 8px; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; direction: rtl;">
+          <div style="font-size: 13px; font-weight: 700; color: var(--gold); margin-bottom: 8px; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; direction: rtl;">
             جهاز تقشير وتنظيف البشرة بالموجات فوق الصوتية والأيونات والنبضات
           </div>
           <div class="card-desc">
-            24,000Hz ultrasonic wave peeling spatula with Ion+ pore extraction, Ion- nutrient infusion, and EMS lifting
-            for radiant glass skin.
+            24,000Hz ultrasonic wave peeling spatula with Ion+ pore extraction, Ion- nutrient infusion, and EMS lifting for radiant glass skin.
           </div>
           <div class="card-meta">
             <strong>Target URL:</strong> https://zelmiqo.com/products/ultrasonic-skin-scrubber-deep-pore-care<br>
@@ -844,28 +744,23 @@
         <div class="card-banner" style="background: #1e293b;">
           <div style="display: flex; align-items: center; gap: 8px;">
             <span style="font-size: 18px;">🖐️</span>
-            <h3 style="color: #fff; font-size: 15px;">Bionic Finger Shiatsu Neck & Shoulder Kneading Massager with Heat
-            </h3>
+            <h3 style="color: #fff; font-size: 15px;">Bionic Finger Shiatsu Neck & Shoulder Kneading Massager with Heat</h3>
           </div>
-          <span class="card-badge" style="background: var(--gold); color: var(--primary);">Wellness Tech • 11
-            Sections</span>
+          <span class="card-badge" style="background: var(--gold); color: var(--primary);">Wellness Tech • 11 Sections</span>
         </div>
         <div class="card-content">
-          <div
-            style="font-size: 13px; font-weight: 700; color: var(--gold); margin-bottom: 8px; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; direction: rtl;">
+          <div style="font-size: 13px; font-weight: 700; color: var(--gold); margin-bottom: 8px; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; direction: rtl;">
             جهاز مساج وتدليك الرقبة والأكتاف الحيوي 4D مع تدفئة حرارية
           </div>
           <div class="card-desc">
-            Authentic human-touch 4D thumb kneading with 42°C infrared heat to melt away desk stiffness and neck tension
-            in 15 minutes.
+            Authentic human-touch 4D thumb kneading with 42°C infrared heat to melt away desk stiffness and neck tension in 15 minutes.
           </div>
           <div class="card-meta">
             <strong>Target URL:</strong> https://zelmiqo.com/products/bionic-finger-neck-shoulder-massager<br>
             <strong>Pricing:</strong> SAR 149.00<br>
             <strong>Delivery:</strong> Fast 7–8 Days Across Saudi Arabia
           </div>
-          <a href="../products-html-pages/bionic-finger-neck-massager.html" class="open-btn">Open Product Workstation
-            →</a>
+          <a href="../products-html-pages/bionic-finger-neck-massager.html" class="open-btn">Open Product Workstation →</a>
         </div>
       </div>
 
@@ -874,20 +769,16 @@
         <div class="card-banner" style="background: #1e293b;">
           <div style="display: flex; align-items: center; gap: 8px;">
             <span style="font-size: 18px;">⚡️</span>
-            <h3 style="color: #fff; font-size: 15px;">ProPercuss 9-Speed Deep Tissue Fascia Massage Gun with LCD Touch
-            </h3>
+            <h3 style="color: #fff; font-size: 15px;">ProPercuss 9-Speed Deep Tissue Fascia Massage Gun with LCD Touch</h3>
           </div>
-          <span class="card-badge" style="background: var(--gold); color: var(--primary);">Recovery Tech • 11
-            Sections</span>
+          <span class="card-badge" style="background: var(--gold); color: var(--primary);">Recovery Tech • 11 Sections</span>
         </div>
         <div class="card-content">
-          <div
-            style="font-size: 13px; font-weight: 700; color: var(--gold); margin-bottom: 8px; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; direction: rtl;">
+          <div style="font-size: 13px; font-weight: 700; color: var(--gold); margin-bottom: 8px; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; direction: rtl;">
             مسدس تدليك العضلات العميق الاحترافي بـ 9 سرعات وشاشة لمس ذكية
           </div>
           <div class="card-desc">
-            Pro-athlete 3,200 RPM percussive recovery gun with 9 digital speed tiers, LCD touchscreen, and 4 therapy
-            heads for muscle soreness.
+            Pro-athlete 3,200 RPM percussive recovery gun with 9 digital speed tiers, LCD touchscreen, and 4 therapy heads for muscle soreness.
           </div>
           <div class="card-meta">
             <strong>Target URL:</strong> https://zelmiqo.com/products/smart-fascia-deep-tissue-massage-gun<br>
@@ -905,17 +796,14 @@
             <span style="font-size: 18px;">☕️</span>
             <h3 style="color: #fff; font-size: 15px;">ThermoDesk Smart Heated Beverage Coaster & Mug Warmer</h3>
           </div>
-          <span class="card-badge" style="background: var(--gold); color: var(--primary);">Smart Living • 11
-            Sections</span>
+          <span class="card-badge" style="background: var(--gold); color: var(--primary);">Smart Living • 11 Sections</span>
         </div>
         <div class="card-content">
-          <div
-            style="font-size: 13px; font-weight: 700; color: var(--gold); margin-bottom: 8px; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; direction: rtl;">
+          <div style="font-size: 13px; font-weight: 700; color: var(--gold); margin-bottom: 8px; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; direction: rtl;">
             قاعدة تسخين الأكواب والمشروبات الذكية للمكتب مع 3 درجات حرارة
           </div>
           <div class="card-desc">
-            Smart constant temperature heating plate with 3 custom warmth levels (55/65/75°C), tempered glass, and
-            8-hour auto-shutoff safety.
+            Smart constant temperature heating plate with 3 custom warmth levels (55/65/75°C), tempered glass, and 8-hour auto-shutoff safety.
           </div>
           <div class="card-meta">
             <strong>Target URL:</strong> https://zelmiqo.com/products/thermodesk-smart-heated-beverage-coaster<br>
@@ -931,28 +819,23 @@
         <div class="card-banner" style="background: #1e293b;">
           <div style="display: flex; align-items: center; gap: 8px;">
             <span style="font-size: 18px;">🌈</span>
-            <h3 style="color: #fff; font-size: 15px;">MeteoTouch Wireless Color Touchscreen Weather Station & Dual Alarm
-            </h3>
+            <h3 style="color: #fff; font-size: 15px;">MeteoTouch Wireless Color Touchscreen Weather Station & Dual Alarm</h3>
           </div>
-          <span class="card-badge" style="background: var(--gold); color: var(--primary);">Smart Living • 11
-            Sections</span>
+          <span class="card-badge" style="background: var(--gold); color: var(--primary);">Smart Living • 11 Sections</span>
         </div>
         <div class="card-content">
-          <div
-            style="font-size: 13px; font-weight: 700; color: var(--gold); margin-bottom: 8px; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; direction: rtl;">
+          <div style="font-size: 13px; font-weight: 700; color: var(--gold); margin-bottom: 8px; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; direction: rtl;">
             محطة الأرصاد الجوية المنزلية الذكية اللاسلكية بشاشة لمس ملونة ومنبه
           </div>
           <div class="card-desc">
-            High-precision meteorological home console with 60m remote outdoor transmitter, barometer trend forecasting,
-            and dual alarm clock.
+            High-precision meteorological home console with 60m remote outdoor transmitter, barometer trend forecasting, and dual alarm clock.
           </div>
           <div class="card-meta">
             <strong>Target URL:</strong> https://zelmiqo.com/products/wireless-touchscreen-weather-station-clock<br>
             <strong>Pricing:</strong> SAR 149.00<br>
             <strong>Delivery:</strong> Fast 7–8 Days Across Saudi Arabia
           </div>
-          <a href="../products-html-pages/wireless-weather-station-alarm.html" class="open-btn">Open Product Workstation
-            →</a>
+          <a href="../products-html-pages/wireless-weather-station-alarm.html" class="open-btn">Open Product Workstation →</a>
         </div>
       </div>
 
@@ -961,20 +844,16 @@
         <div class="card-banner" style="background: #1e293b;">
           <div style="display: flex; align-items: center; gap: 8px;">
             <span style="font-size: 18px;">🚗</span>
-            <h3 style="color: #fff; font-size: 15px;">TitaniumShield Foldable Car Windshield Sun Shade Umbrella (UPF
-              50+)</h3>
+            <h3 style="color: #fff; font-size: 15px;">TitaniumShield Foldable Car Windshield Sun Shade Umbrella (UPF 50+)</h3>
           </div>
-          <span class="card-badge" style="background: var(--gold); color: var(--primary);">Automotive Tech • 11
-            Sections</span>
+          <span class="card-badge" style="background: var(--gold); color: var(--primary);">Automotive Tech • 11 Sections</span>
         </div>
         <div class="card-content">
-          <div
-            style="font-size: 13px; font-weight: 700; color: var(--gold); margin-bottom: 8px; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; direction: rtl;">
+          <div style="font-size: 13px; font-weight: 700; color: var(--gold); margin-bottom: 8px; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; direction: rtl;">
             مظلة الزجاج الأمامي العازلة للحرارة وأشعة الشمس للسيارات
           </div>
           <div class="card-desc">
-            Pops open in 3 seconds to block 99% UV rays and drop cabin heat by up to 30°C. Protects dashboard and
-            leather from 50°C summer sun.
+            Pops open in 3 seconds to block 99% UV rays and drop cabin heat by up to 30°C. Protects dashboard and leather from 50°C summer sun.
           </div>
           <div class="card-meta">
             <strong>Target URL:</strong> https://zelmiqo.com/products/foldable-car-windshield-sun-shade-umbrella<br>
@@ -992,17 +871,14 @@
             <span style="font-size: 18px;">🌪️</span>
             <h3 style="color: #fff; font-size: 15px;">NutriBlend 6-Blade Portable USB Smoothie Maker & Fruit Juicer</h3>
           </div>
-          <span class="card-badge" style="background: var(--gold); color: var(--primary);">Kitchen Tech • 11
-            Sections</span>
+          <span class="card-badge" style="background: var(--gold); color: var(--primary);">Kitchen Tech • 11 Sections</span>
         </div>
         <div class="card-content">
-          <div
-            style="font-size: 13px; font-weight: 700; color: var(--gold); margin-bottom: 8px; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; direction: rtl;">
+          <div style="font-size: 13px; font-weight: 700; color: var(--gold); margin-bottom: 8px; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; direction: rtl;">
             خلاط العصائر والسموذي المحمول بـ 6 شفرات فولاذية وشحن USB
           </div>
           <div class="card-desc">
-            High-torque 22,000 RPM ice-crushing portable blender with food-grade Tritan cup and 4,000mAh battery for 15
-            fresh smoothies.
+            High-torque 22,000 RPM ice-crushing portable blender with food-grade Tritan cup and 4,000mAh battery for 15 fresh smoothies.
           </div>
           <div class="card-meta">
             <strong>Target URL:</strong> https://zelmiqo.com/products/nutriblend-portable-6-blade-juicer<br>
@@ -1020,25 +896,21 @@
             <span style="font-size: 18px;">🥤</span>
             <h3 style="color: #fff; font-size: 15px;">DuoCup Portable Double-Cup Blender & Travel Smoothie Maker</h3>
           </div>
-          <span class="card-badge" style="background: var(--gold); color: var(--primary);">Kitchen Tech • 11
-            Sections</span>
+          <span class="card-badge" style="background: var(--gold); color: var(--primary);">Kitchen Tech • 11 Sections</span>
         </div>
         <div class="card-content">
-          <div
-            style="font-size: 13px; font-weight: 700; color: var(--gold); margin-bottom: 8px; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; direction: rtl;">
+          <div style="font-size: 13px; font-weight: 700; color: var(--gold); margin-bottom: 8px; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; direction: rtl;">
             خلاط العصائر المحمول بنظام الكوبين المزدوجين DuoCup والشحن السريع
           </div>
           <div class="card-desc">
-            Blend one, take both. Comes with two detachable sports Tritan bottles and individual sip lids for couples
-            and active lifestyles.
+            Blend one, take both. Comes with two detachable sports Tritan bottles and individual sip lids for couples and active lifestyles.
           </div>
           <div class="card-meta">
             <strong>Target URL:</strong> https://zelmiqo.com/products/portable-double-cup-juicer-blender<br>
             <strong>Pricing:</strong> SAR 172.00<br>
             <strong>Delivery:</strong> Fast 7–8 Days Across Saudi Arabia
           </div>
-          <a href="../products-html-pages/portable-double-cup-juicer.html" class="open-btn">Open Product Workstation
-            →</a>
+          <a href="../products-html-pages/portable-double-cup-juicer.html" class="open-btn">Open Product Workstation →</a>
         </div>
       </div>
 
@@ -1047,28 +919,23 @@
         <div class="card-banner" style="background: #1e293b;">
           <div style="display: flex; align-items: center; gap: 8px;">
             <span style="font-size: 18px;">🍊</span>
-            <h3 style="color: #fff; font-size: 15px;">FreshPress Wireless Automatic Citrus Juicer & Orange Extractor
-            </h3>
+            <h3 style="color: #fff; font-size: 15px;">FreshPress Wireless Automatic Citrus Juicer & Orange Extractor</h3>
           </div>
-          <span class="card-badge" style="background: var(--gold); color: var(--primary);">Kitchen Tech • 11
-            Sections</span>
+          <span class="card-badge" style="background: var(--gold); color: var(--primary);">Kitchen Tech • 11 Sections</span>
         </div>
         <div class="card-content">
-          <div
-            style="font-size: 13px; font-weight: 700; color: var(--gold); margin-bottom: 8px; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; direction: rtl;">
+          <div style="font-size: 13px; font-weight: 700; color: var(--gold); margin-bottom: 8px; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; direction: rtl;">
             عصارة الحمضيات والبرتقال الكهربائية اللاسلكية الأوتوماتيكية بضغطة زر
           </div>
           <div class="card-desc">
-            Hands-free motorized 360° slow-masticating orange and pomegranate squeezer. 100% pure fresh juice with zero
-            manual hand strain.
+            Hands-free motorized 360° slow-masticating orange and pomegranate squeezer. 100% pure fresh juice with zero manual hand strain.
           </div>
           <div class="card-meta">
             <strong>Target URL:</strong> https://zelmiqo.com/products/wireless-automatic-citrus-juicer-press<br>
             <strong>Pricing:</strong> SAR 109.00<br>
             <strong>Delivery:</strong> Fast 7–8 Days Across Saudi Arabia
           </div>
-          <a href="../products-html-pages/portable-usb-citrus-juicer.html" class="open-btn">Open Product Workstation
-            →</a>
+          <a href="../products-html-pages/portable-usb-citrus-juicer.html" class="open-btn">Open Product Workstation →</a>
         </div>
       </div>
 
@@ -1079,25 +946,21 @@
             <span style="font-size: 18px;">🧹</span>
             <h3 style="color: #fff; font-size: 15px;">TurboClean Pro Cordless Handheld Car Vacuum Cleaner (9,000Pa)</h3>
           </div>
-          <span class="card-badge" style="background: var(--gold); color: var(--primary);">Automotive Care • 11
-            Sections</span>
+          <span class="card-badge" style="background: var(--gold); color: var(--primary);">Automotive Care • 11 Sections</span>
         </div>
         <div class="card-content">
-          <div
-            style="font-size: 13px; font-weight: 700; color: var(--gold); margin-bottom: 8px; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; direction: rtl;">
+          <div style="font-size: 13px; font-weight: 700; color: var(--gold); margin-bottom: 8px; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; direction: rtl;">
             مكنسة السيارة اللاسلكية المحمولة بقوة شفط 9000 باسكال وفلتر HEPA
           </div>
           <div class="card-desc">
-            Cyclone 9,000Pa suction easily picks up desert sand, biscuit crumbs, and pet hair. Includes washable HEPA
-            filter and detailing crevice tools.
+            Cyclone 9,000Pa suction easily picks up desert sand, biscuit crumbs, and pet hair. Includes washable HEPA filter and detailing crevice tools.
           </div>
           <div class="card-meta">
             <strong>Target URL:</strong> https://zelmiqo.com/products/cordless-handheld-car-vacuum-cleaner<br>
             <strong>Pricing:</strong> SAR 159.00<br>
             <strong>Delivery:</strong> Fast 7–8 Days Across Saudi Arabia
           </div>
-          <a href="../products-html-pages/cordless-handheld-car-vacuum.html" class="open-btn">Open Product Workstation
-            →</a>
+          <a href="../products-html-pages/cordless-handheld-car-vacuum.html" class="open-btn">Open Product Workstation →</a>
         </div>
       </div>
 
@@ -1108,25 +971,21 @@
             <span style="font-size: 18px;">🚀</span>
             <h3 style="color: #fff; font-size: 15px;">ProVac 2-in-1 Wireless Car Vacuum Cleaner & Air Duster Blower</h3>
           </div>
-          <span class="card-badge" style="background: var(--gold); color: var(--primary);">Automotive Care • 11
-            Sections</span>
+          <span class="card-badge" style="background: var(--gold); color: var(--primary);">Automotive Care • 11 Sections</span>
         </div>
         <div class="card-content">
-          <div
-            style="font-size: 13px; font-weight: 700; color: var(--gold); margin-bottom: 8px; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; direction: rtl;">
+          <div style="font-size: 13px; font-weight: 700; color: var(--gold); margin-bottom: 8px; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; direction: rtl;">
             مكنسة ومنفاخ هواء السيارة اللاسلكي 2 في 1 بمحرك براشلس توربيني
           </div>
           <div class="card-desc">
-            Dual-function 75,000 RPM brushless turbine vacuums debris and blasts high-speed air to detail AC vents and
-            clean keyboards.
+            Dual-function 75,000 RPM brushless turbine vacuums debris and blasts high-speed air to detail AC vents and clean keyboards.
           </div>
           <div class="card-meta">
             <strong>Target URL:</strong> https://zelmiqo.com/products/portable-wireless-car-vacuum-air-duster<br>
             <strong>Pricing:</strong> SAR 179.00<br>
             <strong>Delivery:</strong> Fast 7–8 Days Across Saudi Arabia
           </div>
-          <a href="../products-html-pages/portable-wireless-car-vacuum.html" class="open-btn">Open Product Workstation
-            →</a>
+          <a href="../products-html-pages/portable-wireless-car-vacuum.html" class="open-btn">Open Product Workstation →</a>
         </div>
       </div>
 
@@ -1135,29 +994,23 @@
         <div class="card-banner" style="background: #1e293b;">
           <div style="display: flex; align-items: center; gap: 8px;">
             <span style="font-size: 18px;">🎮</span>
-            <h3 style="color: #fff; font-size: 15px;">R36S Retro Handheld Game Console (جهاز ألعاب الفيديو المحمول R36S)
-            </h3>
+            <h3 style="color: #fff; font-size: 15px;">R36S Retro Handheld Game Console (جهاز ألعاب الفيديو المحمول R36S)</h3>
           </div>
-          <span class="card-badge" style="background: var(--gold); color: var(--primary);">Gaming Tech • 11
-            Sections</span>
+          <span class="card-badge" style="background: var(--gold); color: var(--primary);">Gaming Tech • 11 Sections</span>
         </div>
         <div class="card-content">
-          <div
-            style="font-size: 13px; font-weight: 700; color: var(--gold); margin-bottom: 8px; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; direction: rtl;">
+          <div style="font-size: 13px; font-weight: 700; color: var(--gold); margin-bottom: 8px; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; direction: rtl;">
             جهاز ألعاب الفيديو المحمول الكلاسيكي R36S بشاشة 3.5 بوصة IPS و15,000 لعبة
           </div>
           <div class="card-desc">
-            Ultra-portable retro gaming powerhouse featuring 15,000+ preloaded games, 3.5" OCA IPS display, dual 3D
-            joysticks, and 3500mAh battery for 6-8 hours playtime.
+            Ultra-portable retro gaming powerhouse featuring 15,000+ preloaded games, 3.5" OCA IPS display, dual 3D joysticks, and 3500mAh battery for 6-8 hours playtime.
           </div>
           <div class="card-meta">
-            <strong>Target URL:</strong>
-            https://zelmiqo.com/products/r36s-retro-handheld-game-console-3-5-ipsscreen-64g-15000-games-pocket<br>
+            <strong>Target URL:</strong> https://zelmiqo.com/products/r36s-retro-handheld-game-console-3-5-ipsscreen-64g-15000-games-pocket<br>
             <strong>Pricing:</strong> SAR 83.80<br>
             <strong>Delivery:</strong> Fast 7–8 Days Across Saudi Arabia
           </div>
-          <a href="../products-html-pages/r36s-retro-handheld-game-console.html" class="open-btn">Open Product
-            Workstation →</a>
+          <a href="../products-html-pages/r36s-retro-handheld-game-console.html" class="open-btn">Open Product Workstation →</a>
         </div>
       </div>
 
@@ -1166,5 +1019,4 @@
   </div>
 
 </body>
-
 </html>
