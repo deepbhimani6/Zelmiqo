@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -19,14 +20,20 @@
       --red-accent: #e61919;
       --green: #10b981;
     }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
       background: #f1f5f9;
       color: var(--text-main);
       line-height: 1.5;
     }
-    
+
     /* Top Header Bar */
     header.top-header {
       background: var(--primary);
@@ -39,19 +46,22 @@
       top: 0;
       z-index: 100;
       border-bottom: 2px solid var(--gold);
-      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
     }
+
     .brand-title {
       display: flex;
       align-items: center;
       gap: 12px;
     }
+
     .brand-title h1 {
       font-size: 20px;
       font-weight: 700;
       color: #fff;
       letter-spacing: 0.5px;
     }
+
     .brand-title .badge {
       background: var(--gold);
       color: var(--primary);
@@ -62,11 +72,13 @@
       text-transform: uppercase;
       letter-spacing: 0.5px;
     }
+
     .header-actions {
       display: flex;
       align-items: center;
       gap: 12px;
     }
+
     .hub-link-btn {
       background: #1e293b;
       color: var(--gold);
@@ -81,10 +93,12 @@
       gap: 6px;
       transition: all 0.2s;
     }
+
     .hub-link-btn:hover {
       background: var(--gold);
       color: var(--primary);
     }
+
     .header-tip {
       color: #94a3b8;
       font-size: 13px;
@@ -106,6 +120,7 @@
       flex-direction: column;
       overflow: hidden;
     }
+
     .visual-toolbar {
       background: #111e2e;
       padding: 10px 14px;
@@ -115,6 +130,7 @@
       border-bottom: 1px solid var(--border-dark);
       z-index: 10;
     }
+
     .visual-toolbar button {
       background: #0f172a;
       color: #94a3b8;
@@ -128,13 +144,15 @@
       outline: none;
       transition: all 0.2s;
     }
+
     .visual-toolbar button.active {
       background: var(--gold);
       color: var(--primary);
       border-color: var(--gold);
       font-weight: 800;
-      box-shadow: 0 0 10px rgba(212,175,55,0.4);
+      box-shadow: 0 0 10px rgba(212, 175, 55, 0.4);
     }
+
     .visual-content {
       flex: 1;
       overflow-y: auto;
@@ -143,22 +161,25 @@
       flex-direction: column;
       align-items: center;
     }
+
     .image-wrapper {
       position: relative;
       width: 100%;
       max-width: 900px;
-      box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
       border-radius: 8px;
       overflow: hidden;
       background: #000;
       margin-bottom: 16px;
     }
+
     .image-wrapper img {
       width: 100%;
       height: auto;
       display: block;
       border-radius: 8px;
     }
+
     .slider-hint-box {
       width: 100%;
       max-width: 900px;
@@ -169,7 +190,7 @@
       color: #cbd5e1;
       font-size: 13px;
       margin-top: 4px;
-      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
     }
 
     /* RIGHT PANE: Workstation Copy Cards */
@@ -194,6 +215,7 @@
       z-index: 50;
       border-bottom: 1px solid var(--border);
     }
+
     .section-nav-pills a {
       background: #fff;
       border: 1px solid #cbd5e1;
@@ -209,6 +231,7 @@
       outline: none;
       transition: all 0.2s;
     }
+
     .section-nav-pills a.active {
       background: var(--gold);
       color: var(--primary);
@@ -224,16 +247,19 @@
       border: 1px solid var(--border);
       border-radius: 10px;
       margin-bottom: 24px;
-      box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
       transition: all 0.3s ease;
     }
+
     .content-card.highlight {
       border: 2px solid var(--gold);
       box-shadow: 0 0 22px rgba(212, 175, 55, 0.35);
     }
+
     .content-card:hover {
-      box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
     }
+
     .card-header {
       background: #f1f5f9;
       padding: 12px 20px;
@@ -243,11 +269,13 @@
       justify-content: space-between;
       align-items: center;
     }
+
     .card-header-title {
       display: flex;
       align-items: center;
       gap: 10px;
     }
+
     .card-main-badge {
       background: var(--red-accent);
       color: #fff;
@@ -256,11 +284,13 @@
       padding: 3px 8px;
       border-radius: 4px;
     }
+
     .card-header h3 {
       font-size: 15px;
       font-weight: 700;
       color: var(--primary);
     }
+
     .section-admin-path {
       font-size: 11px;
       color: #64748b;
@@ -269,6 +299,7 @@
       border-radius: 4px;
       font-family: monospace;
     }
+
     .card-admin-tip {
       background: #f8fafc;
       border-left: 3px solid #3b82f6;
@@ -276,30 +307,36 @@
       font-size: 12px;
       color: #334155;
     }
+
     .card-body {
       padding: 16px 20px;
     }
+
     .field-row {
       margin-bottom: 18px;
       padding-bottom: 18px;
       border-bottom: 1px solid #f1f5f9;
     }
+
     .field-row:last-child {
       margin-bottom: 0;
       padding-bottom: 0;
       border-bottom: none;
     }
+
     .field-header {
       display: flex;
       justify-content: space-between;
       align-items: center;
       margin-bottom: 6px;
     }
+
     .field-title-wrap {
       display: flex;
       align-items: center;
       gap: 8px;
     }
+
     .field-callout-pill {
       background: var(--red-accent);
       color: #fff;
@@ -308,15 +345,18 @@
       padding: 2px 6px;
       border-radius: 4px;
     }
+
     .field-title-text {
       font-size: 13px;
       font-weight: 700;
       color: #0f172a;
     }
+
     .field-target-loc {
       font-size: 11px;
       color: #94a3b8;
     }
+
     .old-content-box {
       background: #fff5f5;
       border-left: 3px solid #f87171;
@@ -326,6 +366,7 @@
       margin-bottom: 8px;
       border-radius: 0 4px 4px 0;
     }
+
     .old-tag {
       font-size: 10px;
       font-weight: 800;
@@ -334,6 +375,7 @@
       margin-bottom: 2px;
       color: #b91c1c;
     }
+
     .old-text {
       font-size: 12px;
       color: #7f1d1d;
@@ -341,6 +383,7 @@
       word-break: break-word;
       line-height: 1.5;
     }
+
     .copy-box {
       background: #f8fafc;
       border: 1px solid var(--border);
@@ -349,7 +392,11 @@
       margin-bottom: 8px;
       position: relative;
     }
-    .copy-box:last-child { margin-bottom: 0; }
+
+    .copy-box:last-child {
+      margin-bottom: 0;
+    }
+
     .content-preview {
       font-size: 13px;
       color: #1e293b;
@@ -357,6 +404,7 @@
       word-break: break-word;
       line-height: 1.5;
     }
+
     .content-preview.arabic {
       direction: rtl;
       text-align: right;
@@ -369,11 +417,13 @@
       margin-top: 4px;
       border-radius: 4px;
     }
+
     .copy-btn-bar {
       display: flex;
       justify-content: flex-end;
       margin-top: 6px;
     }
+
     .copy-btn {
       background: #fff;
       color: var(--primary);
@@ -388,16 +438,19 @@
       gap: 4px;
       transition: all 0.2s;
     }
+
     .copy-btn:hover {
       background: var(--gold);
       color: var(--primary);
       border-color: var(--gold);
     }
+
     .copy-btn.copied {
       background: var(--green);
       color: #fff;
       border-color: var(--green);
     }
+
     .toast {
       position: fixed;
       bottom: 24px;
@@ -409,10 +462,11 @@
       border-radius: 6px;
       font-size: 13px;
       font-weight: 600;
-      box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
       z-index: 99999;
       display: none;
     }
+
     .default-icons-bar {
       display: flex;
       flex-wrap: wrap;
@@ -424,6 +478,7 @@
       padding: 8px 12px;
       margin-bottom: 10px;
     }
+
     .default-icons-bar .icons-bar-label {
       font-size: 10px;
       font-weight: 800;
@@ -433,6 +488,7 @@
       margin-right: 4px;
       flex-shrink: 0;
     }
+
     .icon-chip {
       display: inline-flex;
       align-items: center;
@@ -445,22 +501,26 @@
       color: #0d1c2a;
       box-shadow: 0 1px 2px rgba(13, 28, 42, 0.04);
     }
+
     .icon-chip img {
       width: 18px;
       height: 18px;
       object-fit: contain;
       flex-shrink: 0;
     }
+
     .icon-chip .icon-meta {
       display: flex;
       flex-direction: column;
       line-height: 1.2;
     }
+
     .icon-chip .icon-item-title {
       font-weight: 700;
       color: #0d1c2a;
       font-size: 11px;
     }
+
     .icon-chip .icon-search-key {
       font-size: 10px;
       color: #64748b;
@@ -468,6 +528,7 @@
     }
   </style>
 </head>
+
 <body>
 
   <!-- Top Header Bar -->
@@ -489,16 +550,22 @@
     <!-- LEFT PANE: Visual Website with Pixel-Perfect Embedded Callouts -->
     <div class="visual-pane">
       <div class="visual-toolbar">
-        <button class="active" data-key="hero" onclick="selectSection('hero', 'card-product-hero')">1. Purchase Area</button>
+        <button class="active" data-key="hero" onclick="selectSection('hero', 'card-product-hero')">1. Purchase
+          Area</button>
         <button data-key="faqs" onclick="selectSection('faqs', 'card-product-faqs')">2. FAQs Accordion</button>
         <button data-key="two_col" onclick="selectSection('two_col', 'card-product-two-col')">3. Two Col Hero</button>
-        <button data-key="center_4blocks" onclick="selectSection('center_4blocks', 'card-product-center-blocks')">4. Center Img & 4 Blocks</button>
-        <button data-key="benefits_grid" onclick="selectSection('benefits_grid', 'card-product-benefits-grid')">5. 2 Col Img 4 Block</button>
+        <button data-key="center_4blocks" onclick="selectSection('center_4blocks', 'card-product-center-blocks')">4.
+          Center Img & 4 Blocks</button>
+        <button data-key="benefits_grid" onclick="selectSection('benefits_grid', 'card-product-benefits-grid')">5. 2 Col
+          Img 4 Block</button>
         <button data-key="table" onclick="selectSection('table', 'card-product-table')">6. Comparison Table</button>
         <button data-key="marquee" onclick="selectSection('marquee', 'card-product-marquee')">7. Marquee Ribbon</button>
-        <button data-key="customers" onclick="selectSection('customers', 'card-product-customers')">8. Customers Gallery</button>
-        <button data-key="reviews" onclick="selectSection('reviews', 'card-product-reviews')">9. Customer Reviews</button>
-        <button data-key="related" onclick="selectSection('related', 'card-product-related')">10. Related Products</button>
+        <button data-key="customers" onclick="selectSection('customers', 'card-product-customers')">8. Customers
+          Gallery</button>
+        <button data-key="reviews" onclick="selectSection('reviews', 'card-product-reviews')">9. Customer
+          Reviews</button>
+        <button data-key="related" onclick="selectSection('related', 'card-product-related')">10. Related
+          Products</button>
         <button data-key="full" onclick="selectSection('full', 'card-product-seo')">11. Full Page & SEO</button>
       </div>
 
@@ -508,7 +575,8 @@
         </div>
 
         <div class="slider-hint-box" id="sliderHint">
-          <strong>⚡️ Product Purchase Area & Sidebar:</strong> Main gallery, high-converting product title, SAR pricing, trusted payment badges, and purchase CTAs.
+          <strong>⚡️ Product Purchase Area & Sidebar:</strong> Main gallery, high-converting product title, SAR pricing,
+          trusted payment badges, and purchase CTAs.
         </div>
       </div>
     </div>
@@ -518,11 +586,14 @@
 
       <!-- Sticky Navigation Bar for Cards (ScrollSpy Active) -->
       <div class="section-nav-pills" id="sectionNavPills">
-        <a href="javascript:void(0)" class="active" onclick="selectSection('hero', 'card-product-hero')">1. Purchase Area</a>
+        <a href="javascript:void(0)" class="active" onclick="selectSection('hero', 'card-product-hero')">1. Purchase
+          Area</a>
         <a href="javascript:void(0)" onclick="selectSection('faqs', 'card-product-faqs')">2. FAQs</a>
         <a href="javascript:void(0)" onclick="selectSection('two_col', 'card-product-two-col')">3. Two Col Hero</a>
-        <a href="javascript:void(0)" onclick="selectSection('center_4blocks', 'card-product-center-blocks')">4. Center & 4 Blocks</a>
-        <a href="javascript:void(0)" onclick="selectSection('benefits_grid', 'card-product-benefits-grid')">5. Benefits Grid</a>
+        <a href="javascript:void(0)" onclick="selectSection('center_4blocks', 'card-product-center-blocks')">4. Center &
+          4 Blocks</a>
+        <a href="javascript:void(0)" onclick="selectSection('benefits_grid', 'card-product-benefits-grid')">5. Benefits
+          Grid</a>
         <a href="javascript:void(0)" onclick="selectSection('table', 'card-product-table')">6. Comparison Table</a>
         <a href="javascript:void(0)" onclick="selectSection('marquee', 'card-product-marquee')">7. Marquee</a>
         <a href="javascript:void(0)" onclick="selectSection('customers', 'card-product-customers')">8. Customers</a>
@@ -534,7 +605,7 @@
       <!-- ============================================================== -->
       <!-- SECTION 1: FIRST IMAGE & SIDEBAR CONTENT (PURCHASE AREA)       -->
       <!-- ============================================================== -->
-            <!-- ============================================================== -->
+      <!-- ============================================================== -->
       <!-- SECTION 1: FIRST IMAGE & SIDEBAR CONTENT (PURCHASE AREA)       -->
       <!-- ============================================================== -->
       <div class="content-card" id="card-product-hero">
@@ -546,7 +617,9 @@
           <span class="section-admin-path">FatherShops: Catalog > Products > Edit Product (PRD-01)</span>
         </div>
         <div class="card-admin-tip">
-          💡 <strong>Where to update in FatherShops:</strong> Under <strong>Catalog > Products > General & Data Tabs</strong>. Governs product title, subtitle story, hero image badge, and high-converting purchase bullet points.
+          💡 <strong>Where to update in FatherShops:</strong> Under <strong>Catalog > Products > General & Data
+            Tabs</strong>. Governs product title, subtitle story, hero image badge, and high-converting purchase bullet
+          points.
         </div>
         <div class="card-body">
 
@@ -564,13 +637,15 @@
               <div class="old-text">3-in-1 Fast Charging Dock for Phone & AirPods & Apple Watch</div>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="hero-title-en">DuoCup Portable Double-Cup Blender & Travel Smoothie Maker with 2 Bottles</div>
+              <div class="content-preview" id="hero-title-en">DuoCup Portable Double-Cup Blender & Travel Smoothie Maker
+                with 2 Bottles</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('hero-title-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="hero-title-ar">خلاط العصائر المحمول بنظام الكوبين المزدوجين DuoCup والشحن السريع</div>
+              <div class="content-preview arabic" id="hero-title-ar">خلاط العصائر المحمول بنظام الكوبين المزدوجين DuoCup
+                والشحن السريع</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('hero-title-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -588,16 +663,21 @@
             </div>
             <div class="old-content-box">
               <div class="old-tag">Live Site Existing Content:</div>
-              <div class="old-text">Every Device, One Charging Dock<br>Charge your phone, AirPods, and Apple Watch together — no more cable clutter on your desk</div>
+              <div class="old-text">Every Device, One Charging Dock<br>Charge your phone, AirPods, and Apple Watch
+                together — no more cable clutter on your desk</div>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="hero-subtitle-en">Blend One, Take Both — Dual Portable Cups for Couples & Busy Days<br>Comes with two individual sports drinking bottles and grab-and-go travel lids. Fast 7–8 days delivery across Saudi Arabia.</div>
+              <div class="content-preview" id="hero-subtitle-en">Blend One, Take Both — Dual Portable Cups for Couples &
+                Busy Days<br>Comes with two individual sports drinking bottles and grab-and-go travel lids. Fast 7–8
+                days delivery across Saudi Arabia.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('hero-subtitle-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="hero-subtitle-ar">اخلط الأول وخذ الاثنين معاً — كوبان رياضيان منفصلان للأزواج وأيام العمل المزدحمة<br>يأتي مع كأسين رياضيين وأغطية شرب مانعة للتسرب مع حزام مريح، مع توصيل سريع خلال 7–8 أيام لكافة مدن المملكة.</div>
+              <div class="content-preview arabic" id="hero-subtitle-ar">اخلط الأول وخذ الاثنين معاً — كوبان رياضيان
+                منفصلان للأزواج وأيام العمل المزدحمة<br>يأتي مع كأسين رياضيين وأغطية شرب مانعة للتسرب مع حزام مريح، مع
+                توصيل سريع خلال 7–8 أيام لكافة مدن المملكة.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('hero-subtitle-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -615,26 +695,41 @@
             </div>
             <div class="old-content-box">
               <div class="old-tag">Live Site Existing Content:</div>
-              <div class="old-text">• All devices in one place<br>• Clean desk, no cable mess<br>• Phone upright while charging<br>• Built-in watch stand</div>
+              <div class="old-text">• All devices in one place<br>• Clean desk, no cable mess<br>• Phone upright while
+                charging<br>• Built-in watch stand</div>
             </div>
             <div class="default-icons-bar">
               <span class="icons-bar-label">Icons (default-icons):</span>
-              <span class="icon-chip" title="default-icons/image (29).png -&gt; ri-drinks-line"><img src="../assets/default-icons/cup.png" alt="ri-drinks-line"><span class="icon-meta"><span class="icon-item-title">2 Detachable Food-Grade Tritan Travel Bottles</span><span class="icon-search-key">ri-drinks-line</span></span></span><span class="icon-chip" title="default-icons/image (31).png -&gt; ri-sword-line"><img src="../assets/default-icons/blade.png" alt="ri-sword-line"><span class="icon-meta"><span class="icon-item-title">6 Stainless Steel High-Velocity Blades</span><span class="icon-search-key">ri-sword-line</span></span></span><span class="icon-chip" title="default-icons/image (30).png -&gt; ri-flashlight-line"><img src="../assets/default-icons/flashlight.png" alt="ri-flashlight-line"><span class="icon-meta"><span class="icon-item-title">20,000 RPM Powerful Blending Motor</span><span class="icon-search-key">ri-flashlight-line</span></span></span><span class="icon-chip" title="default-icons/image (44).png -&gt; ri-battery-2-charge-line"><img src="../assets/default-icons/battery_charge.png" alt="ri-battery-2-charge-line"><span class="icon-meta"><span class="icon-item-title">4,000mAh Battery with Universal USB-C Charging</span><span class="icon-search-key">ri-battery-2-charge-line</span></span></span>
+              <span class="icon-chip" title="default-icons/image (29).png -&gt; ri-drinks-line"><img
+                  src="../assets/default-icons/cup.png" alt="ri-drinks-line"><span class="icon-meta"><span
+                    class="icon-item-title">2 Detachable Food-Grade Tritan Travel Bottles</span><span
+                    class="icon-search-key">ri-drinks-line</span></span></span><span class="icon-chip"
+                title="default-icons/image (31).png -&gt; ri-sword-line"><img src="../assets/default-icons/blade.png"
+                  alt="ri-sword-line"><span class="icon-meta"><span class="icon-item-title">6 Stainless Steel
+                    High-Velocity Blades</span><span class="icon-search-key">ri-sword-line</span></span></span><span
+                class="icon-chip" title="default-icons/image (30).png -&gt; ri-flashlight-line"><img
+                  src="../assets/default-icons/flashlight.png" alt="ri-flashlight-line"><span class="icon-meta"><span
+                    class="icon-item-title">20,000 RPM Powerful Blending Motor</span><span
+                    class="icon-search-key">ri-flashlight-line</span></span></span><span class="icon-chip"
+                title="default-icons/image (44).png -&gt; ri-battery-2-charge-line"><img
+                  src="../assets/default-icons/battery_charge.png" alt="ri-battery-2-charge-line"><span
+                  class="icon-meta"><span class="icon-item-title">4,000mAh Battery with Universal USB-C
+                    Charging</span><span class="icon-search-key">ri-battery-2-charge-line</span></span></span>
             </div>
             <div class="copy-box">
               <div class="content-preview" id="hero-bullets-en">2 Detachable Food-Grade Tritan Travel Bottles
-6 Stainless Steel High-Velocity Blades
-20,000 RPM Powerful Blending Motor
-4,000mAh Battery with Universal USB-C Charging</div>
+                6 Stainless Steel High-Velocity Blades
+                20,000 RPM Powerful Blending Motor
+                4,000mAh Battery with Universal USB-C Charging</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('hero-bullets-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
               <div class="content-preview arabic" id="hero-bullets-ar">كوبان متنقلان من التريتان الصحي خاليان من BPA
-6 شفرات فولاذية حادة لسحق الفواكه والثلج
-محرك قوي بسرعة 20,000 دورة بالدقيقة
-بطارية 4000 مللي أمبير مع شحن تايب سي سريع</div>
+                6 شفرات فولاذية حادة لسحق الفواكه والثلج
+                محرك قوي بسرعة 20,000 دورة بالدقيقة
+                بطارية 4000 مللي أمبير مع شحن تايب سي سريع</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('hero-bullets-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -656,7 +751,8 @@
           <span class="section-admin-path">FatherShops: Design > Modules > Product FAQs / Accordion</span>
         </div>
         <div class="card-admin-tip">
-          💡 <strong>Where to update in FatherShops:</strong> Under <strong>Design > Modules > FAQs</strong> or product custom tabs. Directly answers buyer questions on compatibility, case thickness, and heating safety.
+          💡 <strong>Where to update in FatherShops:</strong> Under <strong>Design > Modules > FAQs</strong> or product
+          custom tabs. Directly answers buyer questions on compatibility, case thickness, and heating safety.
         </div>
         <div class="card-body">
 
@@ -671,16 +767,21 @@
             </div>
             <div class="old-content-box">
               <div class="old-tag">Live Site Existing Content:</div>
-              <div class="old-text">ONE DOCK. ZERO CLUTTER.<br>Three devices, one charging spot<br>Phone, AirPods, and Apple Watch powered together on a single dock — no scattered cables, no low-battery mornings</div>
+              <div class="old-text">ONE DOCK. ZERO CLUTTER.<br>Three devices, one charging spot<br>Phone, AirPods, and
+                Apple Watch powered together on a single dock — no scattered cables, no low-battery mornings</div>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="faq-head-en">DOUBLE THE CAPACITY, ZERO MORNING DELAYS<br>Perfect for Couples, Workout Partners & Families<br>Blend your morning shake, cap it to go, and immediately make a second bottle without washing. Fast 7–8 days delivery across Saudi Arabia.</div>
+              <div class="content-preview" id="faq-head-en">DOUBLE THE CAPACITY, ZERO MORNING DELAYS<br>Perfect for
+                Couples, Workout Partners & Families<br>Blend your morning shake, cap it to go, and immediately make a
+                second bottle without washing. Fast 7–8 days delivery across Saudi Arabia.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('faq-head-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="faq-head-ar">ضعف السعة وبدون أي تأخير في الصباح<br>مثالي للأزواج، شركاء النادي، والعائلات النشيطة<br>اخلط عصيرك الصباحي وأغلقه، ثم حضر الكوب الثاني لشريكك فوراً بدون غسيل. توصيل سريع خلال 7–8 أيام لكافة مدن المملكة.</div>
+              <div class="content-preview arabic" id="faq-head-ar">ضعف السعة وبدون أي تأخير في الصباح<br>مثالي للأزواج،
+                شركاء النادي، والعائلات النشيطة<br>اخلط عصيرك الصباحي وأغلقه، ثم حضر الكوب الثاني لشريكك فوراً بدون
+                غسيل. توصيل سريع خلال 7–8 أيام لكافة مدن المملكة.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('faq-head-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -698,16 +799,22 @@
             </div>
             <div class="old-content-box">
               <div class="old-tag">Live Site Existing Content:</div>
-              <div class="old-text">Charges Your Phone, AirPods, And Apple Watch Together<br>A dedicated phone stand, an AirPods charging slot, and a built-in Apple Watch stand let you power three devices from one compact dock instead of using separate chargers.</div>
+              <div class="old-text">Charges Your Phone, AirPods, And Apple Watch Together<br>A dedicated phone stand, an
+                AirPods charging slot, and a built-in Apple Watch stand let you power three devices from one compact
+                dock instead of using separate chargers.</div>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="faq-1-en">What is the advantage of having two separate cups included?<br>You can prepare two different drinks (e.g. green detox juice for you, fresh strawberry banana smoothie for your child or spouse) without washing the cup in between.</div>
+              <div class="content-preview" id="faq-1-en">What is the advantage of having two separate cups
+                included?<br>You can prepare two different drinks (e.g. green detox juice for you, fresh strawberry
+                banana smoothie for your child or spouse) without washing the cup in between.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('faq-1-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="faq-1-ar">ما هي ميزة وجود كوبين منفصلين مع الخلاط؟<br>تستطيع تحضير مشروبين مختلفين (مثل عصير الديتوكس الصحي لك، وعصير الفراولة والموز المنعش لطفلك أو شريكك) دون الحاجة لغسيل الكوب بين المرتين.</div>
+              <div class="content-preview arabic" id="faq-1-ar">ما هي ميزة وجود كوبين منفصلين مع الخلاط؟<br>تستطيع تحضير
+                مشروبين مختلفين (مثل عصير الديتوكس الصحي لك، وعصير الفراولة والموز المنعش لطفلك أو شريكك) دون الحاجة
+                لغسيل الكوب بين المرتين.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('faq-1-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -725,16 +832,22 @@
             </div>
             <div class="old-content-box">
               <div class="old-tag">Live Site Existing Content:</div>
-              <div class="old-text">Designed For iPhone And Samsung Phones<br>The charging stand works with both iPhone and Samsung devices, so you can keep your phone upright and visible while it charges regardless of the brand you use.</div>
+              <div class="old-text">Designed For iPhone And Samsung Phones<br>The charging stand works with both iPhone
+                and Samsung devices, so you can keep your phone upright and visible while it charges regardless of the
+                brand you use.</div>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="faq-2-en">Do both bottles come with drinking lids for easy transport?<br>Yes! Each 400ml bottle includes its own leak-proof drinking lid and durable silicone carry strap for effortless gym, work, or car commutes.</div>
+              <div class="content-preview" id="faq-2-en">Do both bottles come with drinking lids for easy
+                transport?<br>Yes! Each 400ml bottle includes its own leak-proof drinking lid and durable silicone carry
+                strap for effortless gym, work, or car commutes.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('faq-2-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="faq-2-ar">هل يأتي الكوبان بأغطية شرب منفصلة ومحكمة؟<br>نعم بالتأكيد! كلا الكوبين مزودان بغطاء رياضي مانع للتسرب مع فوهة شرب مريحة وحزام سيليكوني لسهولة الحمل في النادي أو السيارة أو العمل.</div>
+              <div class="content-preview arabic" id="faq-2-ar">هل يأتي الكوبان بأغطية شرب منفصلة ومحكمة؟<br>نعم
+                بالتأكيد! كلا الكوبين مزودان بغطاء رياضي مانع للتسرب مع فوهة شرب مريحة وحزام سيليكوني لسهولة الحمل في
+                النادي أو السيارة أو العمل.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('faq-2-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -752,16 +865,22 @@
             </div>
             <div class="old-content-box">
               <div class="old-tag">Live Site Existing Content:</div>
-              <div class="old-text">Upright Stand Keeps Your Screen Visible<br>The vertical phone stand lets you check notifications, watch videos, take video calls, and set alarms while your device stays in view and charges.</div>
+              <div class="old-text">Upright Stand Keeps Your Screen Visible<br>The vertical phone stand lets you check
+                notifications, watch videos, take video calls, and set alarms while your device stays in view and
+                charges.</div>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="faq-3-en">Can it blend crushed ice and frozen acai packs?<br>Yes, 6 high-velocity stainless steel blades crush frozen fruit cubes, acai packs, protein powder, and chilled milk into smooth velvet shakes.</div>
+              <div class="content-preview" id="faq-3-en">Can it blend crushed ice and frozen acai packs?<br>Yes, 6
+                high-velocity stainless steel blades crush frozen fruit cubes, acai packs, protein powder, and chilled
+                milk into smooth velvet shakes.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('faq-3-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="faq-3-ar">هل يخلط الثلج المجروش وخلطات الآساي المثلجة؟<br>نعم بكل كفاءة، الشفرات الست مع المحرك القوي تخلط مكعبات المانجو والآساي المثلجة ومشروبات الحليب الباردة لقوام ناعم ومتجانس.</div>
+              <div class="content-preview arabic" id="faq-3-ar">هل يخلط الثلج المجروش وخلطات الآساي المثلجة؟<br>نعم بكل
+                كفاءة، الشفرات الست مع المحرك القوي تخلط مكعبات المانجو والآساي المثلجة ومشروبات الحليب الباردة لقوام
+                ناعم ومتجانس.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('faq-3-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -779,16 +898,22 @@
             </div>
             <div class="old-content-box">
               <div class="old-tag">Live Site Existing Content:</div>
-              <div class="old-text">Built-In Watch Stand Reduces Desk Clutter<br>The integrated Apple Watch stand keeps your watch elevated and organized, helping reduce cable mess and giving your setup a clean, modern look.</div>
+              <div class="old-text">Built-In Watch Stand Reduces Desk Clutter<br>The integrated Apple Watch stand keeps
+                your watch elevated and organized, helping reduce cable mess and giving your setup a clean, modern look.
+              </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="faq-4-en">How do I switch the base from the first cup to the second?<br>Simply unscrew the motor base from the first cup, cap it with its travel lid, screw the base onto the second filled cup, and double-click to blend.</div>
+              <div class="content-preview" id="faq-4-en">How do I switch the base from the first cup to the
+                second?<br>Simply unscrew the motor base from the first cup, cap it with its travel lid, screw the base
+                onto the second filled cup, and double-click to blend.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('faq-4-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="faq-4-ar">كيف يتم نقل قاعدة المحرك من الكوب الأول إلى الكوب الثاني؟<br>بكل بساطة تفك قاعدة المحرك من الكوب الأول وتغلقه بغطاء الشرب، ثم تركب القاعدة على الكوب الثاني وتضغط زر التشغيل مرتين لتبدأ الخلط فوراً.</div>
+              <div class="content-preview arabic" id="faq-4-ar">كيف يتم نقل قاعدة المحرك من الكوب الأول إلى الكوب
+                الثاني؟<br>بكل بساطة تفك قاعدة المحرك من الكوب الأول وتغلقه بغطاء الشرب، ثم تركب القاعدة على الكوب
+                الثاني وتضغط زر التشغيل مرتين لتبدأ الخلط فوراً.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('faq-4-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -810,7 +935,8 @@
           <span class="section-admin-path">FatherShops: Design > Sections > 2-Column Banner</span>
         </div>
         <div class="card-admin-tip">
-          💡 <strong>Where to update in FatherShops:</strong> Under <strong>Design > Sections > 2-Column Promo</strong>. Features the primary lifestyle heading, value story, and 3 certified domestic trust badges.
+          💡 <strong>Where to update in FatherShops:</strong> Under <strong>Design > Sections > 2-Column Promo</strong>.
+          Features the primary lifestyle heading, value story, and 3 certified domestic trust badges.
         </div>
         <div class="card-body">
 
@@ -825,16 +951,22 @@
             </div>
             <div class="old-content-box">
               <div class="old-tag">Live Site Existing Content:</div>
-              <div class="old-text">ONE DOCK • THREE ESSENTIALS.<br>One dock charges your phone, earbuds, and watch together<br>Built-in stand keeps your phone upright so notifications stay visible while it powers up.</div>
+              <div class="old-text">ONE DOCK • THREE ESSENTIALS.<br>One dock charges your phone, earbuds, and watch
+                together<br>Built-in stand keeps your phone upright so notifications stay visible while it powers up.
+              </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="twocol-head-en">2-IN-1 PORTABLE BLENDER • DUAL BOTTLE FREEDOM<br>Blend Delicious Fresh Drinks for Two in Under a Minute<br>Enjoy complete versatility with dual Tritan bottles engineered for modern active lifestyles. Fast 7–8 days delivery across Saudi Arabia.</div>
+              <div class="content-preview" id="twocol-head-en">2-IN-1 PORTABLE BLENDER • DUAL BOTTLE FREEDOM<br>Blend
+                Delicious Fresh Drinks for Two in Under a Minute<br>Enjoy complete versatility with dual Tritan bottles
+                engineered for modern active lifestyles. Fast 7–8 days delivery across Saudi Arabia.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('twocol-head-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="twocol-head-ar">خلاط 2 في 1 متنقل • حرية الكوب المزدوج<br>اصنع مشروبات طازجة ولذيذة لشخصين في أقل من دقيقة<br>تمتع بأقصى درجات المرونة مع كوبين من التريتان الصحي صُمما ليناسبا نمط حياتك اليومي النشط، مع توصيل سريع وموثوق خلال 7–8 أيام لكافة مدن المملكة.</div>
+              <div class="content-preview arabic" id="twocol-head-ar">خلاط 2 في 1 متنقل • حرية الكوب المزدوج<br>اصنع
+                مشروبات طازجة ولذيذة لشخصين في أقل من دقيقة<br>تمتع بأقصى درجات المرونة مع كوبين من التريتان الصحي صُمما
+                ليناسبا نمط حياتك اليومي النشط، مع توصيل سريع وموثوق خلال 7–8 أيام لكافة مدن المملكة.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('twocol-head-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -856,20 +988,31 @@
             </div>
             <div class="default-icons-bar">
               <span class="icons-bar-label">Icons (default-icons):</span>
-              <span class="icon-chip" title="default-icons/image (24).png -&gt; ri-truck-line"><img src="../assets/default-icons/truck.png" alt="ri-truck-line"><span class="icon-meta"><span class="icon-item-title">Fast 7–8 Days Delivery</span><span class="icon-search-key">ri-truck-line</span></span></span><span class="icon-chip" title="default-icons/image (40).png -&gt; ri-shield-check-line"><img src="../assets/default-icons/shield_check.png" alt="ri-shield-check-line"><span class="icon-meta"><span class="icon-item-title">7-Day Golden Guarantee</span><span class="icon-search-key">ri-shield-check-line</span></span></span><span class="icon-chip" title="default-icons/image (20).png -&gt; ri-bank-card-line"><img src="../assets/default-icons/bank_card.png" alt="ri-bank-card-line"><span class="icon-meta"><span class="icon-item-title">Secure Mada &amp; Apple Pay</span><span class="icon-search-key">ri-bank-card-line</span></span></span>
+              <span class="icon-chip" title="default-icons/image (24).png -&gt; ri-truck-line"><img
+                  src="../assets/default-icons/truck.png" alt="ri-truck-line"><span class="icon-meta"><span
+                    class="icon-item-title">Fast 7–8 Days Delivery</span><span
+                    class="icon-search-key">ri-truck-line</span></span></span><span class="icon-chip"
+                title="default-icons/image (40).png -&gt; ri-shield-check-line"><img
+                  src="../assets/default-icons/shield_check.png" alt="ri-shield-check-line"><span
+                  class="icon-meta"><span class="icon-item-title">7-Day Golden Guarantee</span><span
+                    class="icon-search-key">ri-shield-check-line</span></span></span><span class="icon-chip"
+                title="default-icons/image (20).png -&gt; ri-bank-card-line"><img
+                  src="../assets/default-icons/bank_card.png" alt="ri-bank-card-line"><span class="icon-meta"><span
+                    class="icon-item-title">Secure Mada & Apple Pay</span><span
+                    class="icon-search-key">ri-bank-card-line</span></span></span>
             </div>
             <div class="copy-box">
               <div class="content-preview" id="twocol-cards-en">Fast 7–8 Days Delivery
-7-Day Golden Guarantee
-Secure Mada & Apple Pay</div>
+                7-Day Golden Guarantee
+                Secure Mada & Apple Pay</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('twocol-cards-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
               <div class="content-preview arabic" id="twocol-cards-ar">توصيل سريع خلال 7–8 أيام
-الضمان الذهبي 7 أيام
-دفع آمن بمدى وأبل باي</div>
+                الضمان الذهبي 7 أيام
+                دفع آمن بمدى وأبل باي</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('twocol-cards-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -891,7 +1034,8 @@ Secure Mada & Apple Pay</div>
           <span class="section-admin-path">FatherShops: Design > Sections > 4-Block Product Focus</span>
         </div>
         <div class="card-admin-tip">
-          💡 <strong>Where to update in FatherShops:</strong> Under <strong>Design > Sections > Circular / 4-Block Showcase</strong>. Emphasizes 360-degree device ergonomics around the central product cutout.
+          💡 <strong>Where to update in FatherShops:</strong> Under <strong>Design > Sections > Circular / 4-Block
+            Showcase</strong>. Emphasizes 360-degree device ergonomics around the central product cutout.
         </div>
         <div class="card-body">
 
@@ -906,16 +1050,22 @@ Secure Mada & Apple Pay</div>
             </div>
             <div class="old-content-box">
               <div class="old-tag">Live Site Existing Content:</div>
-              <div class="old-text">BUILT FOR EVERYDAY CHARGING<br>Charge your phone upright and keep it in view<br>The vertical stand holds your device steady while you check notifications, take calls, or watch a video</div>
+              <div class="old-text">BUILT FOR EVERYDAY CHARGING<br>Charge your phone upright and keep it in view<br>The
+                vertical stand holds your device steady while you check notifications, take calls, or watch a video
+              </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="center-head-en">DUAL CUP MODULAR EXTRACTION SYSTEM<br>One Motor Base Powers Two Travel Bottles<br>Equipped with leak-proof silicone gaskets and micro-switch safety interlocks for effortless on-the-go blending.</div>
+              <div class="content-preview" id="center-head-en">DUAL CUP MODULAR EXTRACTION SYSTEM<br>One Motor Base
+                Powers Two Travel Bottles<br>Equipped with leak-proof silicone gaskets and micro-switch safety
+                interlocks for effortless on-the-go blending.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('center-head-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="center-head-ar">نظام خلط تركيبي مزدوج الكؤوس<br>قاعدة محرك واحدة تشغل كوبين متنقلين بكفاءة<br>مزود بحلقات سيليكونية مانعة للتسرب وقفل أمان ذكي لخلط آمن وسلس في أي وقت ومكان.</div>
+              <div class="content-preview arabic" id="center-head-ar">نظام خلط تركيبي مزدوج الكؤوس<br>قاعدة محرك واحدة
+                تشغل كوبين متنقلين بكفاءة<br>مزود بحلقات سيليكونية مانعة للتسرب وقفل أمان ذكي لخلط آمن وسلس في أي وقت
+                ومكان.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('center-head-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -937,16 +1087,21 @@ Secure Mada & Apple Pay</div>
             </div>
             <div class="default-icons-bar">
               <span class="icons-bar-label">Icon (default-icons):</span>
-              <span class="icon-chip" title="default-icons/image (29).png -&gt; ri-drinks-line"><img src="../assets/default-icons/cup.png" alt="ri-drinks-line"><span class="icon-meta"><span class="icon-item-title">Two Individual 400ml Cups</span><span class="icon-search-key">ri-drinks-line</span></span></span>
+              <span class="icon-chip" title="default-icons/image (29).png -&gt; ri-drinks-line"><img
+                  src="../assets/default-icons/cup.png" alt="ri-drinks-line"><span class="icon-meta"><span
+                    class="icon-item-title">Two Individual 400ml Cups</span><span
+                    class="icon-search-key">ri-drinks-line</span></span></span>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="center-b1-en">Two Individual 400ml Cups<br>Molded from crystal-clear, shatter-resistant food-grade Tritan material.</div>
+              <div class="content-preview" id="center-b1-en">Two Individual 400ml Cups<br>Molded from crystal-clear,
+                shatter-resistant food-grade Tritan material.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('center-b1-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="center-b1-ar">كوبان منفصلان بسعة 400 مل لكل كوب<br>مصنوعان من مادة التريتان الغذائية الشفافة والمقاومة للصدمات والكسر.</div>
+              <div class="content-preview arabic" id="center-b1-ar">كوبان منفصلان بسعة 400 مل لكل كوب<br>مصنوعان من مادة
+                التريتان الغذائية الشفافة والمقاومة للصدمات والكسر.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('center-b1-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -968,16 +1123,21 @@ Secure Mada & Apple Pay</div>
             </div>
             <div class="default-icons-bar">
               <span class="icons-bar-label">Icon (default-icons):</span>
-              <span class="icon-chip" title="default-icons/image (31).png -&gt; ri-sword-line"><img src="../assets/default-icons/blade.png" alt="ri-sword-line"><span class="icon-meta"><span class="icon-item-title">6 Stainless Steel Blades</span><span class="icon-search-key">ri-sword-line</span></span></span>
+              <span class="icon-chip" title="default-icons/image (31).png -&gt; ri-sword-line"><img
+                  src="../assets/default-icons/blade.png" alt="ri-sword-line"><span class="icon-meta"><span
+                    class="icon-item-title">6 Stainless Steel Blades</span><span
+                    class="icon-search-key">ri-sword-line</span></span></span>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="center-b2-en">6 Stainless Steel Blades<br>Serrated precision edges slice through fibrous fruits, nuts, and ice smoothly.</div>
+              <div class="content-preview" id="center-b2-en">6 Stainless Steel Blades<br>Serrated precision edges slice
+                through fibrous fruits, nuts, and ice smoothly.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('center-b2-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="center-b2-ar">6 شفرات ستانلس ستيل حادة<br>حواف مسننة دقيقة تقطع الألياف الصلبة والمكسرات ومكعبات الثلج بنعومة وسرعة.</div>
+              <div class="content-preview arabic" id="center-b2-ar">6 شفرات ستانلس ستيل حادة<br>حواف مسننة دقيقة تقطع
+                الألياف الصلبة والمكسرات ومكعبات الثلج بنعومة وسرعة.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('center-b2-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -995,20 +1155,26 @@ Secure Mada & Apple Pay</div>
             </div>
             <div class="old-content-box">
               <div class="old-tag">Live Site Existing Content:</div>
-              <div class="old-text">Charges Phone Upright<br>Keep screen visible for notifications, calls, and videos.</div>
+              <div class="old-text">Charges Phone Upright<br>Keep screen visible for notifications, calls, and videos.
+              </div>
             </div>
             <div class="default-icons-bar">
               <span class="icons-bar-label">Icon (default-icons):</span>
-              <span class="icon-chip" title="default-icons/image (39).png -&gt; ri-lock-line"><img src="../assets/default-icons/lock.png" alt="ri-lock-line"><span class="icon-meta"><span class="icon-item-title">Individual Sip-Through Lids</span><span class="icon-search-key">ri-lock-line</span></span></span>
+              <span class="icon-chip" title="default-icons/image (39).png -&gt; ri-lock-line"><img
+                  src="../assets/default-icons/lock.png" alt="ri-lock-line"><span class="icon-meta"><span
+                    class="icon-item-title">Individual Sip-Through Lids</span><span
+                    class="icon-search-key">ri-lock-line</span></span></span>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="center-b3-en">Individual Sip-Through Lids<br>Each cup has its own spill-proof sports cap and sturdy silicone carrying lanyard.</div>
+              <div class="content-preview" id="center-b3-en">Individual Sip-Through Lids<br>Each cup has its own
+                spill-proof sports cap and sturdy silicone carrying lanyard.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('center-b3-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="center-b3-ar">أغطية شرب رياضية مستقلة<br>لكل كوب غطاؤه الرياضي الخاص المحكم ضد التسرب مع حزام سيليكوني متين.</div>
+              <div class="content-preview arabic" id="center-b3-ar">أغطية شرب رياضية مستقلة<br>لكل كوب غطاؤه الرياضي
+                الخاص المحكم ضد التسرب مع حزام سيليكوني متين.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('center-b3-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -1026,20 +1192,26 @@ Secure Mada & Apple Pay</div>
             </div>
             <div class="old-content-box">
               <div class="old-tag">Live Site Existing Content:</div>
-              <div class="old-text">Dedicated AirPods Slot<br>A secure charging area keeps earouds stored and ready.</div>
+              <div class="old-text">Dedicated AirPods Slot<br>A secure charging area keeps earouds stored and ready.
+              </div>
             </div>
             <div class="default-icons-bar">
               <span class="icons-bar-label">Icon (default-icons):</span>
-              <span class="icon-chip" title="default-icons/image (44).png -&gt; ri-battery-2-charge-line"><img src="../assets/default-icons/battery_charge.png" alt="ri-battery-2-charge-line"><span class="icon-meta"><span class="icon-item-title">Dual Lithium 4,000mAh Battery</span><span class="icon-search-key">ri-battery-2-charge-line</span></span></span>
+              <span class="icon-chip" title="default-icons/image (44).png -&gt; ri-battery-2-charge-line"><img
+                  src="../assets/default-icons/battery_charge.png" alt="ri-battery-2-charge-line"><span
+                  class="icon-meta"><span class="icon-item-title">Dual Lithium 4,000mAh Battery</span><span
+                    class="icon-search-key">ri-battery-2-charge-line</span></span></span>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="center-b4-en">Dual Lithium 4,000mAh Battery<br>USB-C fast charge delivers up to 18 blending cycles on a single full charge.</div>
+              <div class="content-preview" id="center-b4-en">Dual Lithium 4,000mAh Battery<br>USB-C fast charge delivers
+                up to 18 blending cycles on a single full charge.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('center-b4-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="center-b4-ar">بطارية ليثيوم مزدوجة 4000 مللي أمبير<br>شحن سريع عبر منفذ Type-C يكفي لتحضير حتى 18 كوب عصير بالشحنة الواحدة.</div>
+              <div class="content-preview arabic" id="center-b4-ar">بطارية ليثيوم مزدوجة 4000 مللي أمبير<br>شحن سريع عبر
+                منفذ Type-C يكفي لتحضير حتى 18 كوب عصير بالشحنة الواحدة.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('center-b4-en', this)">📋 Copy Arabic</button>
               </div>
@@ -1061,7 +1233,8 @@ Secure Mada & Apple Pay</div>
           <span class="section-admin-path">FatherShops: Design > Sections > Grid Column Benefits</span>
         </div>
         <div class="card-admin-tip">
-          💡 <strong>Where to update in FatherShops:</strong> Under <strong>Design > Sections > 4-Card Benefits Grid</strong>. Highlights the daily routine transformations reported by customers.
+          💡 <strong>Where to update in FatherShops:</strong> Under <strong>Design > Sections > 4-Card Benefits
+            Grid</strong>. Highlights the daily routine transformations reported by customers.
         </div>
         <div class="card-body">
 
@@ -1079,13 +1252,15 @@ Secure Mada & Apple Pay</div>
               <div class="old-text">CUSTOMER-FAVORITE BENEFITS<br>Everyday benefits customers notice</div>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="grid-head-en">EVERYDAY BENEFITS YOU WILL NOTICE IMMEDIATELY<br>Smoothies for You & Your Partner with Zero Extra Dishes</div>
+              <div class="content-preview" id="grid-head-en">EVERYDAY BENEFITS YOU WILL NOTICE IMMEDIATELY<br>Smoothies
+                for You & Your Partner with Zero Extra Dishes</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('grid-head-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="grid-head-ar">مزايا يومية تشعر بقيمتها من أول استخدام<br>عصائر طازجة لك ولشريكك بدون مواعين إضافية في المطبخ</div>
+              <div class="content-preview arabic" id="grid-head-ar">مزايا يومية تشعر بقيمتها من أول استخدام<br>عصائر
+                طازجة لك ولشريكك بدون مواعين إضافية في المطبخ</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('grid-head-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -1103,20 +1278,26 @@ Secure Mada & Apple Pay</div>
             </div>
             <div class="old-content-box">
               <div class="old-tag">Live Site Existing Content:</div>
-              <div class="old-text">Less Cable Clutter<br>One dock helps keep multiple charging cables off your desk.</div>
+              <div class="old-text">Less Cable Clutter<br>One dock helps keep multiple charging cables off your desk.
+              </div>
             </div>
             <div class="default-icons-bar">
               <span class="icons-bar-label">Icon (default-icons):</span>
-              <span class="icon-chip" title="default-icons/image (30).png -&gt; ri-sparkling-line"><img src="../assets/default-icons/sparkles.png" alt="ri-sparkling-line"><span class="icon-meta"><span class="icon-item-title">No Flavor Contamination</span><span class="icon-search-key">ri-sparkling-line</span></span></span>
+              <span class="icon-chip" title="default-icons/image (30).png -&gt; ri-sparkling-line"><img
+                  src="../assets/default-icons/sparkles.png" alt="ri-sparkling-line"><span class="icon-meta"><span
+                    class="icon-item-title">No Flavor Contamination</span><span
+                    class="icon-search-key">ri-sparkling-line</span></span></span>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="grid-b1-en">No Flavor Contamination<br>Keep sweet fruit smoothies and savory protein shakes completely separate.</div>
+              <div class="content-preview" id="grid-b1-en">No Flavor Contamination<br>Keep sweet fruit smoothies and
+                savory protein shakes completely separate.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('grid-b1-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="grid-b1-ar">بدون اختلاط النكهات والروائح<br>احتفظ بنكهة عصير الفواكه المنعش بشكل مستقل تماماً عن مشروب البروتين الخاص بالنادي.</div>
+              <div class="content-preview arabic" id="grid-b1-ar">بدون اختلاط النكهات والروائح<br>احتفظ بنكهة عصير
+                الفواكه المنعش بشكل مستقل تماماً عن مشروب البروتين الخاص بالنادي.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('grid-b1-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -1134,20 +1315,26 @@ Secure Mada & Apple Pay</div>
             </div>
             <div class="old-content-box">
               <div class="old-tag">Live Site Existing Content:</div>
-              <div class="old-text">Phone Stays Visible<br>Keep your screen angled toward you so incoming messages, calls, and alarms are easy to see.</div>
+              <div class="old-text">Phone Stays Visible<br>Keep your screen angled toward you so incoming messages,
+                calls, and alarms are easy to see.</div>
             </div>
             <div class="default-icons-bar">
               <span class="icons-bar-label">Icon (default-icons):</span>
-              <span class="icon-chip" title="default-icons/image (18).png -&gt; ri-briefcase-line"><img src="../assets/default-icons/briefcase.png" alt="ri-briefcase-line"><span class="icon-meta"><span class="icon-item-title">Gym &amp; Office Ready at Once</span><span class="icon-search-key">ri-briefcase-line</span></span></span>
+              <span class="icon-chip" title="default-icons/image (18).png -&gt; ri-briefcase-line"><img
+                  src="../assets/default-icons/briefcase.png" alt="ri-briefcase-line"><span class="icon-meta"><span
+                    class="icon-item-title">Gym & Office Ready at Once</span><span
+                    class="icon-search-key">ri-briefcase-line</span></span></span>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="grid-b2-en">Gym & Office Ready at Once<br>Pack one bottle for your morning workout and send the second to work with your spouse.</div>
+              <div class="content-preview" id="grid-b2-en">Gym & Office Ready at Once<br>Pack one bottle for your
+                morning workout and send the second to work with your spouse.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('grid-b2-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="grid-b2-ar">جاهز للنادي والدوام في نفس اللحظة<br>خذ كاساً لتمارين الصباح وأرسل الكاس الآخر طازجاً مع شريكك لعمله بكل راحة.</div>
+              <div class="content-preview arabic" id="grid-b2-ar">جاهز للنادي والدوام في نفس اللحظة<br>خذ كاساً لتمارين
+                الصباح وأرسل الكاس الآخر طازجاً مع شريكك لعمله بكل راحة.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('grid-b2-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -1165,20 +1352,26 @@ Secure Mada & Apple Pay</div>
             </div>
             <div class="old-content-box">
               <div class="old-tag">Live Site Existing Content:</div>
-              <div class="old-text">Everything in One Place<br>Charge your everyday essentials in a single, dedicated location instead of spreading them around the room.</div>
+              <div class="old-text">Everything in One Place<br>Charge your everyday essentials in a single, dedicated
+                location instead of spreading them around the room.</div>
             </div>
             <div class="default-icons-bar">
               <span class="icons-bar-label">Icon (default-icons):</span>
-              <span class="icon-chip" title="default-icons/image (37).png -&gt; ri-time-line"><img src="../assets/default-icons/time.png" alt="ri-time-line"><span class="icon-meta"><span class="icon-item-title">Saves 15 Minutes Every Morning</span><span class="icon-search-key">ri-time-line</span></span></span>
+              <span class="icon-chip" title="default-icons/image (37).png -&gt; ri-time-line"><img
+                  src="../assets/default-icons/time.png" alt="ri-time-line"><span class="icon-meta"><span
+                    class="icon-item-title">Saves 15 Minutes Every Morning</span><span
+                    class="icon-search-key">ri-time-line</span></span></span>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="grid-b3-en">Saves 15 Minutes Every Morning<br>No need to wash the blender cup before making the second household breakfast drink.</div>
+              <div class="content-preview" id="grid-b3-en">Saves 15 Minutes Every Morning<br>No need to wash the blender
+                cup before making the second household breakfast drink.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('grid-b3-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="grid-b3-ar">يوفر 15 دقيقة من وقتك الصباحي<br>لا داعي للوقوف على المغسلة لغسل الكأس بين العصير الأول والثاني أثناء الاستعجال.</div>
+              <div class="content-preview arabic" id="grid-b3-ar">يوفر 15 دقيقة من وقتك الصباحي<br>لا داعي للوقوف على
+                المغسلة لغسل الكأس بين العصير الأول والثاني أثناء الاستعجال.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('grid-b3-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -1196,20 +1389,26 @@ Secure Mada & Apple Pay</div>
             </div>
             <div class="old-content-box">
               <div class="old-tag">Live Site Existing Content:</div>
-              <div class="old-text">Cleaner Bedside Setup<br>Create a neat, distraction-free charging station on your nightstand without tangled cords.</div>
+              <div class="old-text">Cleaner Bedside Setup<br>Create a neat, distraction-free charging station on your
+                nightstand without tangled cords.</div>
             </div>
             <div class="default-icons-bar">
               <span class="icons-bar-label">Icon (default-icons):</span>
-              <span class="icon-chip" title="default-icons/image (40).png -&gt; ri-shield-star-line"><img src="../assets/default-icons/shield_star.png" alt="ri-shield-star-line"><span class="icon-meta"><span class="icon-item-title">Shatterproof Tritan Durability</span><span class="icon-search-key">ri-shield-star-line</span></span></span>
+              <span class="icon-chip" title="default-icons/image (40).png -&gt; ri-shield-star-line"><img
+                  src="../assets/default-icons/shield_star.png" alt="ri-shield-star-line"><span class="icon-meta"><span
+                    class="icon-item-title">Shatterproof Tritan Durability</span><span
+                    class="icon-search-key">ri-shield-star-line</span></span></span>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="grid-b4-en">Shatterproof Tritan Durability<br>Withstands accidental drops on kitchen tiles or gym rubber floors without cracking.</div>
+              <div class="content-preview" id="grid-b4-en">Shatterproof Tritan Durability<br>Withstands accidental drops
+                on kitchen tiles or gym rubber floors without cracking.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('grid-b4-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="grid-b4-ar">متانة تريتان فائقة ومقاومة للصدمات<br>يتحمل السقوط العرضي على أرضية المطبخ أو أرضيات النادي المطاطية دون أي كسر.</div>
+              <div class="content-preview arabic" id="grid-b4-ar">متانة تريتان فائقة ومقاومة للصدمات<br>يتحمل السقوط
+                العرضي على أرضية المطبخ أو أرضيات النادي المطاطية دون أي كسر.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('grid-b4-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -1231,7 +1430,8 @@ Secure Mada & Apple Pay</div>
           <span class="section-admin-path">FatherShops: Design > Sections > Comparison Table</span>
         </div>
         <div class="card-admin-tip">
-          💡 <strong>Where to update in FatherShops:</strong> Under <strong>Design > Sections > Features Table</strong>. Visually establishes Zelmiqo's superior value over cheaper alternatives.
+          💡 <strong>Where to update in FatherShops:</strong> Under <strong>Design > Sections > Features Table</strong>.
+          Visually establishes Zelmiqo's superior value over cheaper alternatives.
         </div>
         <div class="card-body">
 
@@ -1246,23 +1446,29 @@ Secure Mada & Apple Pay</div>
             </div>
             <div class="old-content-box">
               <div class="old-tag">Live Site Existing Content:</div>
-              <div class="old-text">SIMPLIFY YOUR CHARGING<br>Three devices, one power source<br>Place your phone, AirPods, and Apple Watch on a single organized dock instead of dealing with separate adapters and cords.</div>
+              <div class="old-text">SIMPLIFY YOUR CHARGING<br>Three devices, one power source<br>Place your phone,
+                AirPods, and Apple Watch on a single organized dock instead of dealing with separate adapters and cords.
+              </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="table-head-en">WHY CHOOSE ZELMIQO DUOCUP<br>Complete Dual-Bottle Value with Real Blending Power<br>Compare our 2 Tritan bottles, 6 blades, and dual battery with basic single-cup blenders.</div>
+              <div class="content-preview" id="table-head-en">WHY CHOOSE ZELMIQO DUOCUP<br>Complete Dual-Bottle Value
+                with Real Blending Power<br>Compare our 2 Tritan bottles, 6 blades, and dual battery with basic
+                single-cup blenders.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('table-head-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="table-head-ar">لماذا يفضل عملاؤنا خلاط الكوبين من Zelmiqo؟<br>قيمة مضاعفة بكوبين متكاملين وقوة خلط حقيقية<br>قارن بين الكوبين الرياضيين والبطارية المزدوجة لدينا مقابل الخلاطات الفردية المحدودة في السوق.</div>
+              <div class="content-preview arabic" id="table-head-ar">لماذا يفضل عملاؤنا خلاط الكوبين من Zelmiqo؟<br>قيمة
+                مضاعفة بكوبين متكاملين وقوة خلط حقيقية<br>قارن بين الكوبين الرياضيين والبطارية المزدوجة لدينا مقابل
+                الخلاطات الفردية المحدودة في السوق.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('table-head-ar', this)">📋 Copy Arabic</button>
               </div>
             </div>
           </div>
 
-                    <!-- [Columns] Table Column Headers (Brand vs Competitors) -->
+          <!-- [Columns] Table Column Headers (Brand vs Competitors) -->
           <div class="field-row">
             <div class="field-header">
               <div class="field-title-wrap">
@@ -1289,7 +1495,7 @@ Secure Mada & Apple Pay</div>
             </div>
           </div>
 
-<!-- [2] 5-Row Comparison Matrix -->
+          <!-- [2] 5-Row Comparison Matrix -->
           <div class="field-row">
             <div class="field-header">
               <div class="field-title-wrap">
@@ -1300,24 +1506,27 @@ Secure Mada & Apple Pay</div>
             </div>
             <div class="old-content-box">
               <div class="old-tag">Live Site Existing Content:</div>
-              <div class="old-text">Row 1: Charges three devices: Zelmiqo (✓) vs Others (✕)<br>Row 2: Clean desk setup: Zelmiqo (✓) vs Others (✕)<br>Row 3: Phone upright while charging: Zelmiqo (✓) vs Others (✕)<br>Row 4: Built-in Apple Watch stand: Zelmiqo (✓) vs Others (✕)<br>Row 5: Dedicated AirPods slot: Zelmiqo (✓) vs Others (✕)</div>
+              <div class="old-text">Row 1: Charges three devices: Zelmiqo (✓) vs Others (✕)<br>Row 2: Clean desk setup:
+                Zelmiqo (✓) vs Others (✕)<br>Row 3: Phone upright while charging: Zelmiqo (✓) vs Others (✕)<br>Row 4:
+                Built-in Apple Watch stand: Zelmiqo (✓) vs Others (✕)<br>Row 5: Dedicated AirPods slot: Zelmiqo (✓) vs
+                Others (✕)</div>
             </div>
             <div class="copy-box">
               <div class="content-preview" id="table-rows-en">2 Travel Bottles Included
-6 Serrated 3D Blades
-4,000mAh Battery Capacity
-100% BPA-Free Tritan
-Fast KSA Delivery</div>
+                6 Serrated 3D Blades
+                4,000mAh Battery Capacity
+                100% BPA-Free Tritan
+                Fast KSA Delivery</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('table-rows-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
               <div class="content-preview arabic" id="table-rows-ar">كوبان متنقلان مشمولان
-6 شفرات مسننة 3D
-بطارية ضخمة 4000 مللي أمبير
-تريتان صحي 100% خالٍ من BPA
-شحن سريع لكافة المدن</div>
+                6 شفرات مسننة 3D
+                بطارية ضخمة 4000 مللي أمبير
+                تريتان صحي 100% خالٍ من BPA
+                شحن سريع لكافة المدن</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('table-rows-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -1339,7 +1548,8 @@ Fast KSA Delivery</div>
           <span class="section-admin-path">FatherShops: Design > Sections > Marquee Trust Strip</span>
         </div>
         <div class="card-admin-tip">
-          💡 <strong>Where to update in FatherShops:</strong> Under <strong>Design > Modules > Scrolling Marquee</strong>. Instills instant customer security across all devices.
+          💡 <strong>Where to update in FatherShops:</strong> Under <strong>Design > Modules > Scrolling
+            Marquee</strong>. Instills instant customer security across all devices.
         </div>
         <div class="card-body">
 
@@ -1354,26 +1564,41 @@ Fast KSA Delivery</div>
             </div>
             <div class="old-content-box">
               <div class="old-tag">Live Site Existing Content:</div>
-              <div class="old-text">Privacy Protected | Trusted Quality Guarantee | Fast Worldwide Shipping | Secure Global Delivery</div>
+              <div class="old-text">Privacy Protected | Trusted Quality Guarantee | Fast Worldwide Shipping | Secure
+                Global Delivery</div>
             </div>
             <div class="default-icons-bar">
               <span class="icons-bar-label">Icons (default-icons):</span>
-              <span class="icon-chip" title="default-icons/image (24).png -&gt; ri-truck-line"><img src="../assets/default-icons/truck.png" alt="ri-truck-line"><span class="icon-meta"><span class="icon-item-title">Fast 7–8 Days Delivery Across Saudi Arabia</span><span class="icon-search-key">ri-truck-line</span></span></span><span class="icon-chip" title="default-icons/image (40).png -&gt; ri-shield-check-line"><img src="../assets/default-icons/shield_check.png" alt="ri-shield-check-line"><span class="icon-meta"><span class="icon-item-title">7-Day Golden Guarantee</span><span class="icon-search-key">ri-shield-check-line</span></span></span><span class="icon-chip" title="default-icons/image (20).png -&gt; ri-bank-card-line"><img src="../assets/default-icons/bank_card.png" alt="ri-bank-card-line"><span class="icon-meta"><span class="icon-item-title">Mada, Apple Pay, Visa &amp; Mastercard Accepted</span><span class="icon-search-key">ri-bank-card-line</span></span></span><span class="icon-chip" title="default-icons/image (39).png -&gt; ri-lock-line"><img src="../assets/default-icons/lock.png" alt="ri-lock-line"><span class="icon-meta"><span class="icon-item-title">Privacy Protected &amp; Encrypted Checkout</span><span class="icon-search-key">ri-lock-line</span></span></span>
+              <span class="icon-chip" title="default-icons/image (24).png -&gt; ri-truck-line"><img
+                  src="../assets/default-icons/truck.png" alt="ri-truck-line"><span class="icon-meta"><span
+                    class="icon-item-title">Fast 7–8 Days Delivery Across Saudi Arabia</span><span
+                    class="icon-search-key">ri-truck-line</span></span></span><span class="icon-chip"
+                title="default-icons/image (40).png -&gt; ri-shield-check-line"><img
+                  src="../assets/default-icons/shield_check.png" alt="ri-shield-check-line"><span
+                  class="icon-meta"><span class="icon-item-title">7-Day Golden Guarantee</span><span
+                    class="icon-search-key">ri-shield-check-line</span></span></span><span class="icon-chip"
+                title="default-icons/image (20).png -&gt; ri-bank-card-line"><img
+                  src="../assets/default-icons/bank_card.png" alt="ri-bank-card-line"><span class="icon-meta"><span
+                    class="icon-item-title">Mada, Apple Pay, Visa & Mastercard Accepted</span><span
+                    class="icon-search-key">ri-bank-card-line</span></span></span><span class="icon-chip"
+                title="default-icons/image (39).png -&gt; ri-lock-line"><img src="../assets/default-icons/lock.png"
+                  alt="ri-lock-line"><span class="icon-meta"><span class="icon-item-title">Privacy Protected & Encrypted
+                    Checkout</span><span class="icon-search-key">ri-lock-line</span></span></span>
             </div>
             <div class="copy-box">
               <div class="content-preview" id="marquee-text-en">Fast 7–8 Days Delivery Across Saudi Arabia
-7-Day Golden Guarantee
-Mada, Apple Pay, Visa & Mastercard Accepted
-Privacy Protected & Encrypted Checkout</div>
+                7-Day Golden Guarantee
+                Mada, Apple Pay, Visa & Mastercard Accepted
+                Privacy Protected & Encrypted Checkout</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('marquee-text-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
               <div class="content-preview arabic" id="marquee-text-ar">توصيل سريع خلال 7–8 أيام لكافة مدن المملكة
-الضمان الذهبي 7 أيام
-نقبل مدى، أبل باي، فيزا وماستركارد
-خصوصية محمية ودفع إلكتروني مشفّر</div>
+                الضمان الذهبي 7 أيام
+                نقبل مدى، أبل باي، فيزا وماستركارد
+                خصوصية محمية ودفع إلكتروني مشفّر</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('marquee-text-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -1395,7 +1620,9 @@ Privacy Protected & Encrypted Checkout</div>
           <span class="section-admin-path">FatherShops: Design > Sections > Happy Customers Showcase</span>
         </div>
         <div class="card-admin-tip">
-          💡 <strong>Where to update in FatherShops:</strong> Under <strong>Design > Sections > Customer Testimonials</strong>. Features authentic headline and social proof from verified buyers across Saudi Arabia.
+          💡 <strong>Where to update in FatherShops:</strong> Under <strong>Design > Sections > Customer
+            Testimonials</strong>. Features authentic headline and social proof from verified buyers across Saudi
+          Arabia.
         </div>
         <div class="card-body">
 
@@ -1410,16 +1637,20 @@ Privacy Protected & Encrypted Checkout</div>
             </div>
             <div class="old-content-box">
               <div class="old-tag">Live Site Existing Content:</div>
-              <div class="old-text">Our Happy Customers<br>Nothing makes us happier than happy customers - read their stories below</div>
+              <div class="old-text">Our Happy Customers<br>Nothing makes us happier than happy customers - read their
+                stories below</div>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="cust-head-en">OUR HAPPY CUSTOMERS<br>Real Dual-Cup Experiences Across Saudi Arabia<br>Read verified reviews from couples, roommates, and busy fitness enthusiasts.</div>
+              <div class="content-preview" id="cust-head-en">OUR HAPPY CUSTOMERS<br>Real Dual-Cup Experiences Across
+                Saudi Arabia<br>Read verified reviews from couples, roommates, and busy fitness enthusiasts.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('cust-head-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="cust-head-ar">تجارب عملائنا المعتمدة<br>قصص نجاح حقيقية لأزواج ورياضيين في مختلف مدن المملكة<br>تقييمات موثقة لعملاء وفروا وقتهم واستمتعوا بكوبين من العصير الطازج معاً كل صباح.</div>
+              <div class="content-preview arabic" id="cust-head-ar">تجارب عملائنا المعتمدة<br>قصص نجاح حقيقية لأزواج
+                ورياضيين في مختلف مدن المملكة<br>تقييمات موثقة لعملاء وفروا وقتهم واستمتعوا بكوبين من العصير الطازج معاً
+                كل صباح.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('cust-head-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -1441,7 +1672,8 @@ Privacy Protected & Encrypted Checkout</div>
           <span class="section-admin-path">FatherShops: Catalog > Reviews > Product Reviews</span>
         </div>
         <div class="card-admin-tip">
-          💡 <strong>Where to update in FatherShops:</strong> Under <strong>Catalog > Reviews</strong> or product reviews app. Displays aggregate star metrics and verified feedback.
+          💡 <strong>Where to update in FatherShops:</strong> Under <strong>Catalog > Reviews</strong> or product
+          reviews app. Displays aggregate star metrics and verified feedback.
         </div>
         <div class="card-body">
 
@@ -1456,16 +1688,21 @@ Privacy Protected & Encrypted Checkout</div>
             </div>
             <div class="old-content-box">
               <div class="old-tag">Live Site Existing Content:</div>
-              <div class="old-text">Customer Reviews: 4.8 out of 5 based on 128 reviews<br>5 Star (92%), 4 Star (6%), 3 Star (2%)</div>
+              <div class="old-text">Customer Reviews: 4.8 out of 5 based on 128 reviews<br>5 Star (92%), 4 Star (6%), 3
+                Star (2%)</div>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="rev-stats-en">⭐️⭐️⭐️⭐️⭐️ 4.8 out of 5 Stars (Based on 138 Verified Purchases across Saudi Arabia)<br>97% would recommend to a friend • Fast 7–8 days delivery to Riyadh, Jeddah, Dammam & all Saudi cities.</div>
+              <div class="content-preview" id="rev-stats-en">⭐️⭐️⭐️⭐️⭐️ 4.8 out of 5 Stars (Based on 138 Verified
+                Purchases across Saudi Arabia)<br>97% would recommend to a friend • Fast 7–8 days delivery to Riyadh,
+                Jeddah, Dammam & all Saudi cities.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('rev-stats-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="rev-stats-ar">⭐️⭐️⭐️⭐️⭐️ 4.8 من 5 نجوم (استناداً إلى 138 تقييم موثق لعملاء داخل المملكة العربية السعودية)<br>97% يوصون بالخلاط لأصدقائهم • توصيل سريع وموثوق خلال 7–8 أيام للرياض، جدة، الدمام وكافة المدن.</div>
+              <div class="content-preview arabic" id="rev-stats-ar">⭐️⭐️⭐️⭐️⭐️ 4.8 من 5 نجوم (استناداً إلى 138 تقييم
+                موثق لعملاء داخل المملكة العربية السعودية)<br>97% يوصون بالخلاط لأصدقائهم • توصيل سريع وموثوق خلال 7–8
+                أيام للرياض، جدة، الدمام وكافة المدن.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('rev-stats-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -1487,7 +1724,8 @@ Privacy Protected & Encrypted Checkout</div>
           <span class="section-admin-path">FatherShops: Design > Sections > Product Recommendations</span>
         </div>
         <div class="card-admin-tip">
-          💡 <strong>Where to update in FatherShops:</strong> Under <strong>Design > Sections > Related Products</strong>. Recommends complementary smart accessories for an elevated checkout cart value.
+          💡 <strong>Where to update in FatherShops:</strong> Under <strong>Design > Sections > Related
+            Products</strong>. Recommends complementary smart accessories for an elevated checkout cart value.
         </div>
         <div class="card-body">
 
@@ -1505,13 +1743,15 @@ Privacy Protected & Encrypted Checkout</div>
               <div class="old-text">MORE TO EXPLORE<br>You May Also Like</div>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="rel-head-en">MORE TO EXPLORE<br>You May Also Like<br>Thoughtfully selected essentials for your everyday comfort and convenience.</div>
+              <div class="content-preview" id="rel-head-en">MORE TO EXPLORE<br>You May Also Like<br>Thoughtfully
+                selected essentials for your everyday comfort and convenience.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('rel-head-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="rel-head-ar">المزيد لتستكشفه<br>منتجات مختارة قد تنال إعجابك<br>ابتكارات وإكسسوارات مختارة بعناية لراحتك وسهولة استخدامك كل يوم.</div>
+              <div class="content-preview arabic" id="rel-head-ar">المزيد لتستكشفه<br>منتجات مختارة قد تنال
+                إعجابك<br>ابتكارات وإكسسوارات مختارة بعناية لراحتك وسهولة استخدامك كل يوم.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('rel-head-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -1533,7 +1773,9 @@ Privacy Protected & Encrypted Checkout</div>
           <span class="section-admin-path">FatherShops: Catalog > Products > Edit Product > SEO Tab</span>
         </div>
         <div class="card-admin-tip">
-          💡 <strong>Where to update in FatherShops:</strong> Under <strong>Catalog > Products > Edit > SEO Tab</strong>. Controls Google search listings, social previews, and organic search discoverability in Saudi Arabia.
+          💡 <strong>Where to update in FatherShops:</strong> Under <strong>Catalog > Products > Edit > SEO
+            Tab</strong>. Controls Google search listings, social previews, and organic search discoverability in Saudi
+          Arabia.
         </div>
         <div class="card-body">
 
@@ -1551,13 +1793,15 @@ Privacy Protected & Encrypted Checkout</div>
               <div class="old-text">3-in-1 Fast Charging Dock - Zelmiqo</div>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="seo-title-en">DuoCup Portable Double-Cup Blender & Travel Smoothie Maker | Zelmiqo KSA</div>
+              <div class="content-preview" id="seo-title-en">DuoCup Portable Double-Cup Blender & Travel Smoothie Maker
+                | Zelmiqo KSA</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('seo-title-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="seo-title-ar">خلاط العصائر المحمول بنظام الكوبين المزدوجين DuoCup والشحن السريع | Zelmiqo السعودية</div>
+              <div class="content-preview arabic" id="seo-title-ar">خلاط العصائر المحمول بنظام الكوبين المزدوجين DuoCup
+                والشحن السريع | Zelmiqo السعودية</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('seo-title-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -1578,13 +1822,17 @@ Privacy Protected & Encrypted Checkout</div>
               <div class="old-text">Default product description text.</div>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="seo-desc-en">Dual-cup portable rechargeable smoothie blender with two detachable Tritan bottles, 6 stainless blades, and 4,000mAh battery. Fast 7–8 days delivery across Saudi Arabia.</div>
+              <div class="content-preview" id="seo-desc-en">Dual-cup portable rechargeable smoothie blender with two
+                detachable Tritan bottles, 6 stainless blades, and 4,000mAh battery. Fast 7–8 days delivery across Saudi
+                Arabia.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('seo-desc-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="seo-desc-ar">خلاط محمول بنظام الكوبين الرياضيين المزدوجين من التريتان مع 6 شفرات لسحق الثلج وشحن سريع تايب سي. توصيل سريع خلال 7–8 أيام لكافة مدن المملكة مع دفع آمن عبر مدى وأبل باي.</div>
+              <div class="content-preview arabic" id="seo-desc-ar">خلاط محمول بنظام الكوبين الرياضيين المزدوجين من
+                التريتان مع 6 شفرات لسحق الثلج وشحن سريع تايب سي. توصيل سريع خلال 7–8 أيام لكافة مدن المملكة مع دفع آمن
+                عبر مدى وأبل باي.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('seo-desc-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -1605,13 +1853,15 @@ Privacy Protected & Encrypted Checkout</div>
               <div class="old-text">None / empty</div>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="seo-keywords-en">double cup portable blender saudi arabia, 2 bottle smoothie maker ksa, dual bottle travel juicer, rechargeable usb blender 7-8 days delivery, juicers</div>
+              <div class="content-preview" id="seo-keywords-en">double cup portable blender saudi arabia, 2 bottle
+                smoothie maker ksa, dual bottle travel juicer, rechargeable usb blender 7-8 days delivery, juicers</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('seo-keywords-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="seo-keywords-ar">خلاط كوبين متنقل السعودية, خلاط سموذي كاسين, خلاط فواكه محمول شحن, خلاط رياضي تريتان, متجر Zelmiqo توصيل 7-8 ايام</div>
+              <div class="content-preview arabic" id="seo-keywords-ar">خلاط كوبين متنقل السعودية, خلاط سموذي كاسين, خلاط
+                فواكه محمول شحن, خلاط رياضي تريتان, متجر Zelmiqo توصيل 7-8 ايام</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('seo-keywords-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -1621,10 +1871,10 @@ Privacy Protected & Encrypted Checkout</div>
         </div>
       </div>
 
-        </div>
-      </div>
-
     </div>
+  </div>
+
+  </div>
 
   <!-- Toast Notification -->
   <div class="toast" id="toastMsg">✓ Copied to clipboard!</div>
@@ -1828,4 +2078,5 @@ Privacy Protected & Encrypted Checkout</div>
     });
   </script>
 </body>
+
 </html>

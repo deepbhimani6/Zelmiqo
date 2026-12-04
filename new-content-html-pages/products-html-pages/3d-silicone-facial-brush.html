@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -19,14 +20,20 @@
       --red-accent: #e61919;
       --green: #10b981;
     }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
       background: #f1f5f9;
       color: var(--text-main);
       line-height: 1.5;
     }
-    
+
     /* Top Header Bar */
     header.top-header {
       background: var(--primary);
@@ -39,19 +46,22 @@
       top: 0;
       z-index: 100;
       border-bottom: 2px solid var(--gold);
-      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
     }
+
     .brand-title {
       display: flex;
       align-items: center;
       gap: 12px;
     }
+
     .brand-title h1 {
       font-size: 20px;
       font-weight: 700;
       color: #fff;
       letter-spacing: 0.5px;
     }
+
     .brand-title .badge {
       background: var(--gold);
       color: var(--primary);
@@ -62,11 +72,13 @@
       text-transform: uppercase;
       letter-spacing: 0.5px;
     }
+
     .header-actions {
       display: flex;
       align-items: center;
       gap: 12px;
     }
+
     .hub-link-btn {
       background: #1e293b;
       color: var(--gold);
@@ -81,10 +93,12 @@
       gap: 6px;
       transition: all 0.2s;
     }
+
     .hub-link-btn:hover {
       background: var(--gold);
       color: var(--primary);
     }
+
     .header-tip {
       color: #94a3b8;
       font-size: 13px;
@@ -106,6 +120,7 @@
       flex-direction: column;
       overflow: hidden;
     }
+
     .visual-toolbar {
       background: #111e2e;
       padding: 10px 14px;
@@ -115,6 +130,7 @@
       border-bottom: 1px solid var(--border-dark);
       z-index: 10;
     }
+
     .visual-toolbar button {
       background: #0f172a;
       color: #94a3b8;
@@ -128,13 +144,15 @@
       outline: none;
       transition: all 0.2s;
     }
+
     .visual-toolbar button.active {
       background: var(--gold);
       color: var(--primary);
       border-color: var(--gold);
       font-weight: 800;
-      box-shadow: 0 0 10px rgba(212,175,55,0.4);
+      box-shadow: 0 0 10px rgba(212, 175, 55, 0.4);
     }
+
     .visual-content {
       flex: 1;
       overflow-y: auto;
@@ -143,22 +161,25 @@
       flex-direction: column;
       align-items: center;
     }
+
     .image-wrapper {
       position: relative;
       width: 100%;
       max-width: 900px;
-      box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
       border-radius: 8px;
       overflow: hidden;
       background: #000;
       margin-bottom: 16px;
     }
+
     .image-wrapper img {
       width: 100%;
       height: auto;
       display: block;
       border-radius: 8px;
     }
+
     .slider-hint-box {
       width: 100%;
       max-width: 900px;
@@ -169,7 +190,7 @@
       color: #cbd5e1;
       font-size: 13px;
       margin-top: 4px;
-      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
     }
 
     /* RIGHT PANE: Workstation Copy Cards */
@@ -194,6 +215,7 @@
       z-index: 50;
       border-bottom: 1px solid var(--border);
     }
+
     .section-nav-pills a {
       background: #fff;
       border: 1px solid #cbd5e1;
@@ -209,6 +231,7 @@
       outline: none;
       transition: all 0.2s;
     }
+
     .section-nav-pills a.active {
       background: var(--gold);
       color: var(--primary);
@@ -224,16 +247,19 @@
       border: 1px solid var(--border);
       border-radius: 10px;
       margin-bottom: 24px;
-      box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
       transition: all 0.3s ease;
     }
+
     .content-card.highlight {
       border: 2px solid var(--gold);
       box-shadow: 0 0 22px rgba(212, 175, 55, 0.35);
     }
+
     .content-card:hover {
-      box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
     }
+
     .card-header {
       background: #f1f5f9;
       padding: 12px 20px;
@@ -243,11 +269,13 @@
       justify-content: space-between;
       align-items: center;
     }
+
     .card-header-title {
       display: flex;
       align-items: center;
       gap: 10px;
     }
+
     .card-main-badge {
       background: var(--red-accent);
       color: #fff;
@@ -256,11 +284,13 @@
       padding: 3px 8px;
       border-radius: 4px;
     }
+
     .card-header h3 {
       font-size: 15px;
       font-weight: 700;
       color: var(--primary);
     }
+
     .section-admin-path {
       font-size: 11px;
       color: #64748b;
@@ -269,6 +299,7 @@
       border-radius: 4px;
       font-family: monospace;
     }
+
     .card-admin-tip {
       background: #f8fafc;
       border-left: 3px solid #3b82f6;
@@ -276,30 +307,36 @@
       font-size: 12px;
       color: #334155;
     }
+
     .card-body {
       padding: 16px 20px;
     }
+
     .field-row {
       margin-bottom: 18px;
       padding-bottom: 18px;
       border-bottom: 1px solid #f1f5f9;
     }
+
     .field-row:last-child {
       margin-bottom: 0;
       padding-bottom: 0;
       border-bottom: none;
     }
+
     .field-header {
       display: flex;
       justify-content: space-between;
       align-items: center;
       margin-bottom: 6px;
     }
+
     .field-title-wrap {
       display: flex;
       align-items: center;
       gap: 8px;
     }
+
     .field-callout-pill {
       background: var(--red-accent);
       color: #fff;
@@ -308,15 +345,18 @@
       padding: 2px 6px;
       border-radius: 4px;
     }
+
     .field-title-text {
       font-size: 13px;
       font-weight: 700;
       color: #0f172a;
     }
+
     .field-target-loc {
       font-size: 11px;
       color: #94a3b8;
     }
+
     .old-content-box {
       background: #fff5f5;
       border-left: 3px solid #f87171;
@@ -326,6 +366,7 @@
       margin-bottom: 8px;
       border-radius: 0 4px 4px 0;
     }
+
     .old-tag {
       font-size: 10px;
       font-weight: 800;
@@ -334,6 +375,7 @@
       margin-bottom: 2px;
       color: #b91c1c;
     }
+
     .old-text {
       font-size: 12px;
       color: #7f1d1d;
@@ -341,6 +383,7 @@
       word-break: break-word;
       line-height: 1.5;
     }
+
     .copy-box {
       background: #f8fafc;
       border: 1px solid var(--border);
@@ -349,7 +392,11 @@
       margin-bottom: 8px;
       position: relative;
     }
-    .copy-box:last-child { margin-bottom: 0; }
+
+    .copy-box:last-child {
+      margin-bottom: 0;
+    }
+
     .content-preview {
       font-size: 13px;
       color: #1e293b;
@@ -357,6 +404,7 @@
       word-break: break-word;
       line-height: 1.5;
     }
+
     .content-preview.arabic {
       direction: rtl;
       text-align: right;
@@ -369,11 +417,13 @@
       margin-top: 4px;
       border-radius: 4px;
     }
+
     .copy-btn-bar {
       display: flex;
       justify-content: flex-end;
       margin-top: 6px;
     }
+
     .copy-btn {
       background: #fff;
       color: var(--primary);
@@ -388,16 +438,19 @@
       gap: 4px;
       transition: all 0.2s;
     }
+
     .copy-btn:hover {
       background: var(--gold);
       color: var(--primary);
       border-color: var(--gold);
     }
+
     .copy-btn.copied {
       background: var(--green);
       color: #fff;
       border-color: var(--green);
     }
+
     .toast {
       position: fixed;
       bottom: 24px;
@@ -409,10 +462,11 @@
       border-radius: 6px;
       font-size: 13px;
       font-weight: 600;
-      box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
       z-index: 99999;
       display: none;
     }
+
     .default-icons-bar {
       display: flex;
       flex-wrap: wrap;
@@ -424,6 +478,7 @@
       padding: 8px 12px;
       margin-bottom: 10px;
     }
+
     .default-icons-bar .icons-bar-label {
       font-size: 10px;
       font-weight: 800;
@@ -433,6 +488,7 @@
       margin-right: 4px;
       flex-shrink: 0;
     }
+
     .icon-chip {
       display: inline-flex;
       align-items: center;
@@ -445,22 +501,26 @@
       color: #0d1c2a;
       box-shadow: 0 1px 2px rgba(13, 28, 42, 0.04);
     }
+
     .icon-chip img {
       width: 18px;
       height: 18px;
       object-fit: contain;
       flex-shrink: 0;
     }
+
     .icon-chip .icon-meta {
       display: flex;
       flex-direction: column;
       line-height: 1.2;
     }
+
     .icon-chip .icon-item-title {
       font-weight: 700;
       color: #0d1c2a;
       font-size: 11px;
     }
+
     .icon-chip .icon-search-key {
       font-size: 10px;
       color: #64748b;
@@ -468,6 +528,7 @@
     }
   </style>
 </head>
+
 <body>
 
   <!-- Top Header Bar -->
@@ -489,16 +550,22 @@
     <!-- LEFT PANE: Visual Website with Pixel-Perfect Embedded Callouts -->
     <div class="visual-pane">
       <div class="visual-toolbar">
-        <button class="active" data-key="hero" onclick="selectSection('hero', 'card-product-hero')">1. Purchase Area</button>
+        <button class="active" data-key="hero" onclick="selectSection('hero', 'card-product-hero')">1. Purchase
+          Area</button>
         <button data-key="faqs" onclick="selectSection('faqs', 'card-product-faqs')">2. FAQs Accordion</button>
         <button data-key="two_col" onclick="selectSection('two_col', 'card-product-two-col')">3. Two Col Hero</button>
-        <button data-key="center_4blocks" onclick="selectSection('center_4blocks', 'card-product-center-blocks')">4. Center Img & 4 Blocks</button>
-        <button data-key="benefits_grid" onclick="selectSection('benefits_grid', 'card-product-benefits-grid')">5. 2 Col Img 4 Block</button>
+        <button data-key="center_4blocks" onclick="selectSection('center_4blocks', 'card-product-center-blocks')">4.
+          Center Img & 4 Blocks</button>
+        <button data-key="benefits_grid" onclick="selectSection('benefits_grid', 'card-product-benefits-grid')">5. 2 Col
+          Img 4 Block</button>
         <button data-key="table" onclick="selectSection('table', 'card-product-table')">6. Comparison Table</button>
         <button data-key="marquee" onclick="selectSection('marquee', 'card-product-marquee')">7. Marquee Ribbon</button>
-        <button data-key="customers" onclick="selectSection('customers', 'card-product-customers')">8. Customers Gallery</button>
-        <button data-key="reviews" onclick="selectSection('reviews', 'card-product-reviews')">9. Customer Reviews</button>
-        <button data-key="related" onclick="selectSection('related', 'card-product-related')">10. Related Products</button>
+        <button data-key="customers" onclick="selectSection('customers', 'card-product-customers')">8. Customers
+          Gallery</button>
+        <button data-key="reviews" onclick="selectSection('reviews', 'card-product-reviews')">9. Customer
+          Reviews</button>
+        <button data-key="related" onclick="selectSection('related', 'card-product-related')">10. Related
+          Products</button>
         <button data-key="full" onclick="selectSection('full', 'card-product-seo')">11. Full Page & SEO</button>
       </div>
 
@@ -508,7 +575,8 @@
         </div>
 
         <div class="slider-hint-box" id="sliderHint">
-          <strong>⚡️ Product Purchase Area & Sidebar:</strong> Main gallery, high-converting product title, SAR pricing, trusted payment badges, and purchase CTAs.
+          <strong>⚡️ Product Purchase Area & Sidebar:</strong> Main gallery, high-converting product title, SAR pricing,
+          trusted payment badges, and purchase CTAs.
         </div>
       </div>
     </div>
@@ -518,11 +586,14 @@
 
       <!-- Sticky Navigation Bar for Cards (ScrollSpy Active) -->
       <div class="section-nav-pills" id="sectionNavPills">
-        <a href="javascript:void(0)" class="active" onclick="selectSection('hero', 'card-product-hero')">1. Purchase Area</a>
+        <a href="javascript:void(0)" class="active" onclick="selectSection('hero', 'card-product-hero')">1. Purchase
+          Area</a>
         <a href="javascript:void(0)" onclick="selectSection('faqs', 'card-product-faqs')">2. FAQs</a>
         <a href="javascript:void(0)" onclick="selectSection('two_col', 'card-product-two-col')">3. Two Col Hero</a>
-        <a href="javascript:void(0)" onclick="selectSection('center_4blocks', 'card-product-center-blocks')">4. Center & 4 Blocks</a>
-        <a href="javascript:void(0)" onclick="selectSection('benefits_grid', 'card-product-benefits-grid')">5. Benefits Grid</a>
+        <a href="javascript:void(0)" onclick="selectSection('center_4blocks', 'card-product-center-blocks')">4. Center &
+          4 Blocks</a>
+        <a href="javascript:void(0)" onclick="selectSection('benefits_grid', 'card-product-benefits-grid')">5. Benefits
+          Grid</a>
         <a href="javascript:void(0)" onclick="selectSection('table', 'card-product-table')">6. Comparison Table</a>
         <a href="javascript:void(0)" onclick="selectSection('marquee', 'card-product-marquee')">7. Marquee</a>
         <a href="javascript:void(0)" onclick="selectSection('customers', 'card-product-customers')">8. Customers</a>
@@ -534,7 +605,7 @@
       <!-- ============================================================== -->
       <!-- SECTION 1: FIRST IMAGE & SIDEBAR CONTENT (PURCHASE AREA)       -->
       <!-- ============================================================== -->
-            <!-- ============================================================== -->
+      <!-- ============================================================== -->
       <!-- SECTION 1: FIRST IMAGE & SIDEBAR CONTENT (PURCHASE AREA)       -->
       <!-- ============================================================== -->
       <div class="content-card" id="card-product-hero">
@@ -546,7 +617,9 @@
           <span class="section-admin-path">FatherShops: Catalog > Products > Edit Product (PRD-01)</span>
         </div>
         <div class="card-admin-tip">
-          💡 <strong>Where to update in FatherShops:</strong> Under <strong>Catalog > Products > General & Data Tabs</strong>. Governs product title, subtitle story, hero image badge, and high-converting purchase bullet points.
+          💡 <strong>Where to update in FatherShops:</strong> Under <strong>Catalog > Products > General & Data
+            Tabs</strong>. Governs product title, subtitle story, hero image badge, and high-converting purchase bullet
+          points.
         </div>
         <div class="card-body">
 
@@ -570,7 +643,8 @@
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="hero-title-ar">فرشاة تنظيف الوجه السيليكونية ثلاثية الأبعاد 3D للمسام والمساج</div>
+              <div class="content-preview arabic" id="hero-title-ar">فرشاة تنظيف الوجه السيليكونية ثلاثية الأبعاد 3D
+                للمسام والمساج</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('hero-title-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -588,16 +662,21 @@
             </div>
             <div class="old-content-box">
               <div class="old-tag">Live Site Existing Content:</div>
-              <div class="old-text">Deep Pore Cleansing & Gentle Massage<br>Ultra-soft food-grade silicone removes makeup and daily impurities.</div>
+              <div class="old-text">Deep Pore Cleansing & Gentle Massage<br>Ultra-soft food-grade silicone removes
+                makeup and daily impurities.</div>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="hero-subtitle-en">Deep Pore Cleansing & Gentle Daily Massage<br>Ultra-soft food-grade silicone removes makeup, oil, and dead skin effortlessly. Fast 7–8 days delivery across Saudi Arabia.</div>
+              <div class="content-preview" id="hero-subtitle-en">Deep Pore Cleansing & Gentle Daily
+                Massage<br>Ultra-soft food-grade silicone removes makeup, oil, and dead skin effortlessly. Fast 7–8 days
+                delivery across Saudi Arabia.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('hero-subtitle-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="hero-subtitle-ar">تنظيف عميق للمسام ومساج لطيف للبشرة<br>شعيرات سيليكون فائقة النعومة تزيل المكياج والدهون المتراكمة بنعومة تامة، مع توصيل سريع خلال 7–8 أيام لكافة مدن المملكة.</div>
+              <div class="content-preview arabic" id="hero-subtitle-ar">تنظيف عميق للمسام ومساج لطيف للبشرة<br>شعيرات
+                سيليكون فائقة النعومة تزيل المكياج والدهون المتراكمة بنعومة تامة، مع توصيل سريع خلال 7–8 أيام لكافة مدن
+                المملكة.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('hero-subtitle-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -616,28 +695,42 @@
             <div class="old-content-box">
               <div class="old-tag">Live Site Existing Content:</div>
               <div class="old-text">• Ultra-Soft Medical Silicone Bristles
-• Dual-Action Deep Pore & Massage Sides
-• 100% Waterproof & Battery-Free Build
-• Gentle on Sensitive & Acne-Prone Skin</div>
+                • Dual-Action Deep Pore & Massage Sides
+                • 100% Waterproof & Battery-Free Build
+                • Gentle on Sensitive & Acne-Prone Skin</div>
             </div>
             <div class="default-icons-bar">
               <span class="icons-bar-label">Icons (default-icons):</span>
-              <span class="icon-chip" title="default-icons/image (53).png -&gt; ri-brush-3-line"><img src="../assets/default-icons/brush.png" alt="ri-brush-3-line"><span class="icon-meta"><span class="icon-item-title">Ultra-Soft Food-Grade Silicone Bristles</span><span class="icon-search-key">ri-brush-3-line</span></span></span><span class="icon-chip" title="default-icons/image (30).png -&gt; ri-sparkling-line"><img src="../assets/default-icons/sparkles.png" alt="ri-sparkling-line"><span class="icon-meta"><span class="icon-item-title">Dual-Action Deep Pore &amp; Massage Sides</span><span class="icon-search-key">ri-sparkling-line</span></span></span><span class="icon-chip" title="default-icons/image (54).png -&gt; ri-drop-line"><img src="../assets/default-icons/drop.png" alt="ri-drop-line"><span class="icon-meta"><span class="icon-item-title">100% Waterproof &amp; Battery-Free Manual Grip</span><span class="icon-search-key">ri-drop-line</span></span></span><span class="icon-chip" title="default-icons/image (55).png -&gt; ri-magic-line"><img src="../assets/default-icons/magic_wand.png" alt="ri-magic-line"><span class="icon-meta"><span class="icon-item-title">Gentle on Sensitive &amp; Acne-Prone Skin</span><span class="icon-search-key">ri-magic-line</span></span></span>
+              <span class="icon-chip" title="default-icons/image (53).png -&gt; ri-brush-3-line"><img
+                  src="../assets/default-icons/brush.png" alt="ri-brush-3-line"><span class="icon-meta"><span
+                    class="icon-item-title">Ultra-Soft Food-Grade Silicone Bristles</span><span
+                    class="icon-search-key">ri-brush-3-line</span></span></span><span class="icon-chip"
+                title="default-icons/image (30).png -&gt; ri-sparkling-line"><img
+                  src="../assets/default-icons/sparkles.png" alt="ri-sparkling-line"><span class="icon-meta"><span
+                    class="icon-item-title">Dual-Action Deep Pore & Massage Sides</span><span
+                    class="icon-search-key">ri-sparkling-line</span></span></span><span class="icon-chip"
+                title="default-icons/image (54).png -&gt; ri-drop-line"><img src="../assets/default-icons/drop.png"
+                  alt="ri-drop-line"><span class="icon-meta"><span class="icon-item-title">100% Waterproof &
+                    Battery-Free Manual Grip</span><span class="icon-search-key">ri-drop-line</span></span></span><span
+                class="icon-chip" title="default-icons/image (55).png -&gt; ri-magic-line"><img
+                  src="../assets/default-icons/magic_wand.png" alt="ri-magic-line"><span class="icon-meta"><span
+                    class="icon-item-title">Gentle on Sensitive & Acne-Prone Skin</span><span
+                    class="icon-search-key">ri-magic-line</span></span></span>
             </div>
             <div class="copy-box">
               <div class="content-preview" id="hero-bullets-en">Ultra-Soft Food-Grade Silicone Bristles
-Dual-Action Deep Pore & Massage Sides
-100% Waterproof & Battery-Free Manual Grip
-Gentle on Sensitive & Acne-Prone Skin</div>
+                Dual-Action Deep Pore & Massage Sides
+                100% Waterproof & Battery-Free Manual Grip
+                Gentle on Sensitive & Acne-Prone Skin</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('hero-bullets-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
               <div class="content-preview arabic" id="hero-bullets-ar">شعيرات سيليكون طبية فائقة النعومة
-وجهان مزدوجان لتنظيف المسام وتدليك الوجه
-مقاومة للماء 100% وتعمل يدوياً بلا بطاريات
-لطيفة تماماً على البشرة الحساسة والمعرضة للحبوب</div>
+                وجهان مزدوجان لتنظيف المسام وتدليك الوجه
+                مقاومة للماء 100% وتعمل يدوياً بلا بطاريات
+                لطيفة تماماً على البشرة الحساسة والمعرضة للحبوب</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('hero-bullets-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -659,7 +752,8 @@ Gentle on Sensitive & Acne-Prone Skin</div>
           <span class="section-admin-path">FatherShops: Design > Modules > Product FAQs / Accordion</span>
         </div>
         <div class="card-admin-tip">
-          💡 <strong>Where to update in FatherShops:</strong> Under <strong>Design > Modules > FAQs</strong> or product custom tabs. Directly answers buyer questions on compatibility, case thickness, and heating safety.
+          💡 <strong>Where to update in FatherShops:</strong> Under <strong>Design > Modules > FAQs</strong> or product
+          custom tabs. Directly answers buyer questions on compatibility, case thickness, and heating safety.
         </div>
         <div class="card-body">
 
@@ -674,16 +768,21 @@ Gentle on Sensitive & Acne-Prone Skin</div>
             </div>
             <div class="old-content-box">
               <div class="old-tag">Live Site Existing Content:</div>
-              <div class="old-text">ONE DOCK. ZERO CLUTTER.<br>Three devices, one charging spot<br>Phone, AirPods, and Apple Watch powered together on a single dock — no scattered cables, no low-battery mornings</div>
+              <div class="old-text">ONE DOCK. ZERO CLUTTER.<br>Three devices, one charging spot<br>Phone, AirPods, and
+                Apple Watch powered together on a single dock — no scattered cables, no low-battery mornings</div>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="faq-head-en">SKINCARE BEAUTY ANSWERS<br>Frequently Asked Questions<br>Everything you need to know about sensitive skin safety, hygiene, and fast 7–8 days delivery across Saudi Arabia.</div>
+              <div class="content-preview" id="faq-head-en">SKINCARE BEAUTY ANSWERS<br>Frequently Asked
+                Questions<br>Everything you need to know about sensitive skin safety, hygiene, and fast 7–8 days
+                delivery across Saudi Arabia.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('faq-head-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="faq-head-ar">إجابات العناية بالبشرة<br>الأسئلة الأكثر شيوعاً وإجاباتها<br>كل ما تود معرفته عن ملاءمتها للبشرة الحساسة، النظافة، والتوصيل السريع خلال 7–8 أيام لكافة مدن المملكة.</div>
+              <div class="content-preview arabic" id="faq-head-ar">إجابات العناية بالبشرة<br>الأسئلة الأكثر شيوعاً
+                وإجاباتها<br>كل ما تود معرفته عن ملاءمتها للبشرة الحساسة، النظافة، والتوصيل السريع خلال 7–8 أيام لكافة
+                مدن المملكة.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('faq-head-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -701,16 +800,22 @@ Gentle on Sensitive & Acne-Prone Skin</div>
             </div>
             <div class="old-content-box">
               <div class="old-tag">Live Site Existing Content:</div>
-              <div class="old-text">Charges Your Phone, AirPods, And Apple Watch Together<br>A dedicated phone stand, an AirPods charging slot, and a built-in Apple Watch stand let you power three devices from one compact dock instead of using separate chargers.</div>
+              <div class="old-text">Charges Your Phone, AirPods, And Apple Watch Together<br>A dedicated phone stand, an
+                AirPods charging slot, and a built-in Apple Watch stand let you power three devices from one compact
+                dock instead of using separate chargers.</div>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="faq-1-en">Is it safe for very sensitive skin or active acne?<br>Yes, ultra-soft hypoallergenic medical-grade silicone bristles gently purify congested pores without causing abrasive micro-tears or skin irritation.</div>
+              <div class="content-preview" id="faq-1-en">Is it safe for very sensitive skin or active acne?<br>Yes,
+                ultra-soft hypoallergenic medical-grade silicone bristles gently purify congested pores without causing
+                abrasive micro-tears or skin irritation.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('faq-1-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="faq-1-ar">هل هي آمنة للبشرة الحساسة جداً أو المعرضة لحب الشباب؟<br>نعم بكل تأكيد، رؤوس السيليكون الطبي الدائرية تنظف المسام بنعومة ولطف فائق دون التسبب بأي خدوش دقيقة مثل الفرش التقليدية الخشنة.</div>
+              <div class="content-preview arabic" id="faq-1-ar">هل هي آمنة للبشرة الحساسة جداً أو المعرضة لحب
+                الشباب؟<br>نعم بكل تأكيد، رؤوس السيليكون الطبي الدائرية تنظف المسام بنعومة ولطف فائق دون التسبب بأي خدوش
+                دقيقة مثل الفرش التقليدية الخشنة.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('faq-1-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -728,16 +833,22 @@ Gentle on Sensitive & Acne-Prone Skin</div>
             </div>
             <div class="old-content-box">
               <div class="old-tag">Live Site Existing Content:</div>
-              <div class="old-text">Designed For iPhone And Samsung Phones<br>The charging stand works with both iPhone and Samsung devices, so you can keep your phone upright and visible while it charges regardless of the brand you use.</div>
+              <div class="old-text">Designed For iPhone And Samsung Phones<br>The charging stand works with both iPhone
+                and Samsung devices, so you can keep your phone upright and visible while it charges regardless of the
+                brand you use.</div>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="faq-2-en">How do the two different sides work?<br>The fine-bristled front side foams facial cleanser deep into pores, while the wavy textured back massages facial muscles to boost natural radiance.</div>
+              <div class="content-preview" id="faq-2-en">How do the two different sides work?<br>The fine-bristled front
+                side foams facial cleanser deep into pores, while the wavy textured back massages facial muscles to
+                boost natural radiance.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('faq-2-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="faq-2-ar">كيف يعمل الوجهان المزدوجان للفرشاة؟<br>الجانب الأمامي بالشعيرات الدقيقة يرغي الغسول ويتغلغل في المسام، والجانب الخلفي المموج يدلك عضلات الوجه لتنشيط الدورة الدموية والنضارة.</div>
+              <div class="content-preview arabic" id="faq-2-ar">كيف يعمل الوجهان المزدوجان للفرشاة؟<br>الجانب الأمامي
+                بالشعيرات الدقيقة يرغي الغسول ويتغلغل في المسام، والجانب الخلفي المموج يدلك عضلات الوجه لتنشيط الدورة
+                الدموية والنضارة.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('faq-2-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -755,16 +866,22 @@ Gentle on Sensitive & Acne-Prone Skin</div>
             </div>
             <div class="old-content-box">
               <div class="old-tag">Live Site Existing Content:</div>
-              <div class="old-text">Upright Stand Keeps Your Screen Visible<br>The vertical phone stand lets you check notifications, watch videos, take video calls, and set alarms while your device stays in view and charges.</div>
+              <div class="old-text">Upright Stand Keeps Your Screen Visible<br>The vertical phone stand lets you check
+                notifications, watch videos, take video calls, and set alarms while your device stays in view and
+                charges.</div>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="faq-3-en">Does it require batteries or charging cables?<br>No batteries or cables required. This 100% waterproof manual brush features a hygienic standing handle that air-dries fast on any vanity counter.</div>
+              <div class="content-preview" id="faq-3-en">Does it require batteries or charging cables?<br>No batteries
+                or cables required. This 100% waterproof manual brush features a hygienic standing handle that air-dries
+                fast on any vanity counter.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('faq-3-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="faq-3-ar">هل تحتاج الفرشاة إلى بطاريات أو شحن كهربائي؟<br>لا، تعمل يدوياً بالكامل بدون بطاريات، وتأتي بمقبض مريح وقاعدة ثابتة توقفها رأسياً لتجف بسرعة وتبقى صحية ونظيفة دائماً على طاولتك.</div>
+              <div class="content-preview arabic" id="faq-3-ar">هل تحتاج الفرشاة إلى بطاريات أو شحن كهربائي؟<br>لا، تعمل
+                يدوياً بالكامل بدون بطاريات، وتأتي بمقبض مريح وقاعدة ثابتة توقفها رأسياً لتجف بسرعة وتبقى صحية ونظيفة
+                دائماً على طاولتك.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('faq-3-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -782,16 +899,22 @@ Gentle on Sensitive & Acne-Prone Skin</div>
             </div>
             <div class="old-content-box">
               <div class="old-tag">Live Site Existing Content:</div>
-              <div class="old-text">Built-In Watch Stand Reduces Desk Clutter<br>The integrated Apple Watch stand keeps your watch elevated and organized, helping reduce cable mess and giving your setup a clean, modern look.</div>
+              <div class="old-text">Built-In Watch Stand Reduces Desk Clutter<br>The integrated Apple Watch stand keeps
+                your watch elevated and organized, helping reduce cable mess and giving your setup a clean, modern look.
+              </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="faq-4-en">How do I keep the silicone brush clean and germ-free?<br>Non-porous medical silicone resists bacteria buildup naturally; simply rinse with warm water and gentle soap after each use and stand upright.</div>
+              <div class="content-preview" id="faq-4-en">How do I keep the silicone brush clean and
+                germ-free?<br>Non-porous medical silicone resists bacteria buildup naturally; simply rinse with warm
+                water and gentle soap after each use and stand upright.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('faq-4-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="faq-4-ar">كيف أحافظ على نظافة الفرشاة وخلوها من البكتيريا؟<br>مادة السيليكون غير مسامية ومقاومة للبكتيريا بشكل طبيعي؛ فقط اشطفها بالماء الدافئ والصابون بعد كل استخدام واتركها لتجف ذاتياً.</div>
+              <div class="content-preview arabic" id="faq-4-ar">كيف أحافظ على نظافة الفرشاة وخلوها من البكتيريا؟<br>مادة
+                السيليكون غير مسامية ومقاومة للبكتيريا بشكل طبيعي؛ فقط اشطفها بالماء الدافئ والصابون بعد كل استخدام
+                واتركها لتجف ذاتياً.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('faq-4-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -813,7 +936,8 @@ Gentle on Sensitive & Acne-Prone Skin</div>
           <span class="section-admin-path">FatherShops: Design > Sections > 2-Column Banner</span>
         </div>
         <div class="card-admin-tip">
-          💡 <strong>Where to update in FatherShops:</strong> Under <strong>Design > Sections > 2-Column Promo</strong>. Features the primary lifestyle heading, value story, and 3 certified domestic trust badges.
+          💡 <strong>Where to update in FatherShops:</strong> Under <strong>Design > Sections > 2-Column Promo</strong>.
+          Features the primary lifestyle heading, value story, and 3 certified domestic trust badges.
         </div>
         <div class="card-body">
 
@@ -828,16 +952,22 @@ Gentle on Sensitive & Acne-Prone Skin</div>
             </div>
             <div class="old-content-box">
               <div class="old-tag">Live Site Existing Content:</div>
-              <div class="old-text">ONE DOCK • THREE ESSENTIALS.<br>One dock charges your phone, earbuds, and watch together<br>Built-in stand keeps your phone upright so notifications stay visible while it powers up.</div>
+              <div class="old-text">ONE DOCK • THREE ESSENTIALS.<br>One dock charges your phone, earbuds, and watch
+                together<br>Built-in stand keeps your phone upright so notifications stay visible while it powers up.
+              </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="twocol-head-en">REVEAL RADIANT, GLOWING SKIN<br>Effortless Daily Cleansing Ritual at Home<br>Cleanse away daily makeup and desert dust buildup gently without harsh scrubbing. Fast 7–8 days delivery directly to your door.</div>
+              <div class="content-preview" id="twocol-head-en">REVEAL RADIANT, GLOWING SKIN<br>Effortless Daily
+                Cleansing Ritual at Home<br>Cleanse away daily makeup and desert dust buildup gently without harsh
+                scrubbing. Fast 7–8 days delivery directly to your door.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('twocol-head-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="twocol-head-ar">استعيدي إشراقة ونضارة بشرتك<br>روتين تنظيف يومي ممتع وسهل في منزلك<br>تخلصي من بقايا المكياج والغبار الصيفي والزيوت المتراكمة بنعومة وانتعاش، مع توصيل سريع خلال 7–8 أيام لباب منزلك.</div>
+              <div class="content-preview arabic" id="twocol-head-ar">استعيدي إشراقة ونضارة بشرتك<br>روتين تنظيف يومي
+                ممتع وسهل في منزلك<br>تخلصي من بقايا المكياج والغبار الصيفي والزيوت المتراكمة بنعومة وانتعاش، مع توصيل
+                سريع خلال 7–8 أيام لباب منزلك.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('twocol-head-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -859,20 +989,31 @@ Gentle on Sensitive & Acne-Prone Skin</div>
             </div>
             <div class="default-icons-bar">
               <span class="icons-bar-label">Icons (default-icons):</span>
-              <span class="icon-chip" title="default-icons/image (24).png -&gt; ri-truck-line"><img src="../assets/default-icons/truck.png" alt="ri-truck-line"><span class="icon-meta"><span class="icon-item-title">Fast 7–8 Days Delivery</span><span class="icon-search-key">ri-truck-line</span></span></span><span class="icon-chip" title="default-icons/image (40).png -&gt; ri-shield-check-line"><img src="../assets/default-icons/shield_check.png" alt="ri-shield-check-line"><span class="icon-meta"><span class="icon-item-title">7-Day Golden Guarantee</span><span class="icon-search-key">ri-shield-check-line</span></span></span><span class="icon-chip" title="default-icons/image (20).png -&gt; ri-bank-card-line"><img src="../assets/default-icons/bank_card.png" alt="ri-bank-card-line"><span class="icon-meta"><span class="icon-item-title">Secure Mada &amp; Apple Pay</span><span class="icon-search-key">ri-bank-card-line</span></span></span>
+              <span class="icon-chip" title="default-icons/image (24).png -&gt; ri-truck-line"><img
+                  src="../assets/default-icons/truck.png" alt="ri-truck-line"><span class="icon-meta"><span
+                    class="icon-item-title">Fast 7–8 Days Delivery</span><span
+                    class="icon-search-key">ri-truck-line</span></span></span><span class="icon-chip"
+                title="default-icons/image (40).png -&gt; ri-shield-check-line"><img
+                  src="../assets/default-icons/shield_check.png" alt="ri-shield-check-line"><span
+                  class="icon-meta"><span class="icon-item-title">7-Day Golden Guarantee</span><span
+                    class="icon-search-key">ri-shield-check-line</span></span></span><span class="icon-chip"
+                title="default-icons/image (20).png -&gt; ri-bank-card-line"><img
+                  src="../assets/default-icons/bank_card.png" alt="ri-bank-card-line"><span class="icon-meta"><span
+                    class="icon-item-title">Secure Mada & Apple Pay</span><span
+                    class="icon-search-key">ri-bank-card-line</span></span></span>
             </div>
             <div class="copy-box">
               <div class="content-preview" id="twocol-cards-en">Fast 7–8 Days Delivery
-7-Day Golden Guarantee
-Secure Mada & Apple Pay</div>
+                7-Day Golden Guarantee
+                Secure Mada & Apple Pay</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('twocol-cards-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
               <div class="content-preview arabic" id="twocol-cards-ar">توصيل سريع خلال 7–8 أيام
-الضمان الذهبي 7 أيام
-دفع آمن بمدى وأبل باي</div>
+                الضمان الذهبي 7 أيام
+                دفع آمن بمدى وأبل باي</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('twocol-cards-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -894,7 +1035,8 @@ Secure Mada & Apple Pay</div>
           <span class="section-admin-path">FatherShops: Design > Sections > 4-Block Product Focus</span>
         </div>
         <div class="card-admin-tip">
-          💡 <strong>Where to update in FatherShops:</strong> Under <strong>Design > Sections > Circular / 4-Block Showcase</strong>. Emphasizes 360-degree device ergonomics around the central product cutout.
+          💡 <strong>Where to update in FatherShops:</strong> Under <strong>Design > Sections > Circular / 4-Block
+            Showcase</strong>. Emphasizes 360-degree device ergonomics around the central product cutout.
         </div>
         <div class="card-body">
 
@@ -909,16 +1051,21 @@ Secure Mada & Apple Pay</div>
             </div>
             <div class="old-content-box">
               <div class="old-tag">Live Site Existing Content:</div>
-              <div class="old-text">BUILT FOR EVERYDAY CHARGING<br>Charge your phone upright and keep it in view<br>The vertical stand holds your device steady while you check notifications, take calls, or watch a video</div>
+              <div class="old-text">BUILT FOR EVERYDAY CHARGING<br>Charge your phone upright and keep it in view<br>The
+                vertical stand holds your device steady while you check notifications, take calls, or watch a video
+              </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="center-head-en">3D ERGONOMIC CLEANSING DESIGN<br>Two Specialized Textures for Complete Facial Care<br>Experience deeply purified pores and relaxed facial contours in just two minutes a day.</div>
+              <div class="content-preview" id="center-head-en">3D ERGONOMIC CLEANSING DESIGN<br>Two Specialized Textures
+                for Complete Facial Care<br>Experience deeply purified pores and relaxed facial contours in just two
+                minutes a day.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('center-head-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="center-head-ar">تصميم تنظيف 3D مريح ومدروس<br>وجهان متخصصان لعناية متكاملة بجمال بشرتك<br>تمتعي بمسام نظيفة ونقية وعضلات وجه مسترخية في دقيقتين فقط يومياً.</div>
+              <div class="content-preview arabic" id="center-head-ar">تصميم تنظيف 3D مريح ومدروس<br>وجهان متخصصان لعناية
+                متكاملة بجمال بشرتك<br>تمتعي بمسام نظيفة ونقية وعضلات وجه مسترخية في دقيقتين فقط يومياً.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('center-head-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -936,20 +1083,26 @@ Secure Mada & Apple Pay</div>
             </div>
             <div class="old-content-box">
               <div class="old-tag">Live Site Existing Content:</div>
-              <div class="old-text">Micro-Fine Cleansing Bristles<br>Phone, AirPods and Apple Watch together in one dock</div>
+              <div class="old-text">Micro-Fine Cleansing Bristles<br>Phone, AirPods and Apple Watch together in one dock
+              </div>
             </div>
             <div class="default-icons-bar">
               <span class="icons-bar-label">Icon (default-icons):</span>
-              <span class="icon-chip" title="default-icons/image (53).png -&gt; ri-brush-3-line"><img src="../assets/default-icons/brush.png" alt="ri-brush-3-line"><span class="icon-meta"><span class="icon-item-title">Micro-Fine Cleansing Bristles</span><span class="icon-search-key">ri-brush-3-line</span></span></span>
+              <span class="icon-chip" title="default-icons/image (53).png -&gt; ri-brush-3-line"><img
+                  src="../assets/default-icons/brush.png" alt="ri-brush-3-line"><span class="icon-meta"><span
+                    class="icon-item-title">Micro-Fine Cleansing Bristles</span><span
+                    class="icon-search-key">ri-brush-3-line</span></span></span>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="center-b1-en">Micro-Fine Cleansing Bristles<br>Dense soft silicone tips dislodge deep sebum, dirt, and stubborn foundation.</div>
+              <div class="content-preview" id="center-b1-en">Micro-Fine Cleansing Bristles<br>Dense soft silicone tips
+                dislodge deep sebum, dirt, and stubborn foundation.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('center-b1-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="center-b1-ar">شعيرات دقيقة لتنقية المسام<br>رؤوس سيليكون كثيفة وناعمة تزيل الدهون العميقة وبقايا كريم الأساس المقاوم للماء.</div>
+              <div class="content-preview arabic" id="center-b1-ar">شعيرات دقيقة لتنقية المسام<br>رؤوس سيليكون كثيفة
+                وناعمة تزيل الدهون العميقة وبقايا كريم الأساس المقاوم للماء.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('center-b1-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -971,16 +1124,21 @@ Secure Mada & Apple Pay</div>
             </div>
             <div class="default-icons-bar">
               <span class="icons-bar-label">Icon (default-icons):</span>
-              <span class="icon-chip" title="default-icons/image (28).png -&gt; ri-heart-pulse-line"><img src="../assets/default-icons/heart_pulse.png" alt="ri-heart-pulse-line"><span class="icon-meta"><span class="icon-item-title">Wavy Facial Massage Ridge</span><span class="icon-search-key">ri-heart-pulse-line</span></span></span>
+              <span class="icon-chip" title="default-icons/image (28).png -&gt; ri-heart-pulse-line"><img
+                  src="../assets/default-icons/heart_pulse.png" alt="ri-heart-pulse-line"><span class="icon-meta"><span
+                    class="icon-item-title">Wavy Facial Massage Ridge</span><span
+                    class="icon-search-key">ri-heart-pulse-line</span></span></span>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="center-b2-en">Wavy Facial Massage Ridge<br>Stimulates blood flow and promotes better absorption of serums and oils.</div>
+              <div class="content-preview" id="center-b2-en">Wavy Facial Massage Ridge<br>Stimulates blood flow and
+                promotes better absorption of serums and oils.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('center-b2-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="center-b2-ar">وجه مموج لتدليك ونضارة البشرة<br>ينشط الدورة الدموية ويساعد على امتصاص السيروم والزيوت المغذية بعمق.</div>
+              <div class="content-preview arabic" id="center-b2-ar">وجه مموج لتدليك ونضارة البشرة<br>ينشط الدورة الدموية
+                ويساعد على امتصاص السيروم والزيوت المغذية بعمق.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('center-b2-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -998,20 +1156,26 @@ Secure Mada & Apple Pay</div>
             </div>
             <div class="old-content-box">
               <div class="old-tag">Live Site Existing Content:</div>
-              <div class="old-text">Charges Phone Upright<br>Keep screen visible for notifications, calls, and videos.</div>
+              <div class="old-text">Charges Phone Upright<br>Keep screen visible for notifications, calls, and videos.
+              </div>
             </div>
             <div class="default-icons-bar">
               <span class="icons-bar-label">Icon (default-icons):</span>
-              <span class="icon-chip" title="default-icons/image (16).png -&gt; ri-hand"><img src="../assets/default-icons/hand.png" alt="ri-hand"><span class="icon-meta"><span class="icon-item-title">Ergonomic Standing Handle</span><span class="icon-search-key">ri-hand</span></span></span>
+              <span class="icon-chip" title="default-icons/image (16).png -&gt; ri-hand"><img
+                  src="../assets/default-icons/hand.png" alt="ri-hand"><span class="icon-meta"><span
+                    class="icon-item-title">Ergonomic Standing Handle</span><span
+                    class="icon-search-key">ri-hand</span></span></span>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="center-b3-en">Ergonomic Standing Handle<br>Sturdy base allows hygienic vertical air-drying on your vanity counter.</div>
+              <div class="content-preview" id="center-b3-en">Ergonomic Standing Handle<br>Sturdy base allows hygienic
+                vertical air-drying on your vanity counter.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('center-b3-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="center-b3-ar">مقبض مريح بقاعدة وقوف<br>يثبت الفرشاة رأسياً لتجف بسرعة وتبقى معقمة بعيداً عن أسطح الحمام الرطبة.</div>
+              <div class="content-preview arabic" id="center-b3-ar">مقبض مريح بقاعدة وقوف<br>يثبت الفرشاة رأسياً لتجف
+                بسرعة وتبقى معقمة بعيداً عن أسطح الحمام الرطبة.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('center-b3-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -1029,20 +1193,26 @@ Secure Mada & Apple Pay</div>
             </div>
             <div class="old-content-box">
               <div class="old-tag">Live Site Existing Content:</div>
-              <div class="old-text">100% Medical Grade Silicone<br>A secure charging area keeps earouds stored and ready.</div>
+              <div class="old-text">100% Medical Grade Silicone<br>A secure charging area keeps earouds stored and
+                ready.</div>
             </div>
             <div class="default-icons-bar">
               <span class="icons-bar-label">Icon (default-icons):</span>
-              <span class="icon-chip" title="default-icons/image (40).png -&gt; ri-shield-check-line"><img src="../assets/default-icons/shield_check.png" alt="ri-shield-check-line"><span class="icon-meta"><span class="icon-item-title">100% Medical Grade Silicone</span><span class="icon-search-key">ri-shield-check-line</span></span></span>
+              <span class="icon-chip" title="default-icons/image (40).png -&gt; ri-shield-check-line"><img
+                  src="../assets/default-icons/shield_check.png" alt="ri-shield-check-line"><span
+                  class="icon-meta"><span class="icon-item-title">100% Medical Grade Silicone</span><span
+                    class="icon-search-key">ri-shield-check-line</span></span></span>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="center-b4-en">100% Medical Grade Silicone<br>Resists mold and bacteria build-up unlike standard porous nylon bristles.</div>
+              <div class="content-preview" id="center-b4-en">100% Medical Grade Silicone<br>Resists mold and bacteria
+                build-up unlike standard porous nylon bristles.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('center-b4-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="center-b4-ar">سيليكون طبي 100% صحي<br>مقاوم للعفن وتجمع البكتيريا ويدوم طويلاً بعكس فرش النايلون التقليدية.</div>
+              <div class="content-preview arabic" id="center-b4-ar">سيليكون طبي 100% صحي<br>مقاوم للعفن وتجمع البكتيريا
+                ويدوم طويلاً بعكس فرش النايلون التقليدية.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('center-b4-en', this)">📋 Copy Arabic</button>
               </div>
@@ -1064,7 +1234,8 @@ Secure Mada & Apple Pay</div>
           <span class="section-admin-path">FatherShops: Design > Sections > Grid Column Benefits</span>
         </div>
         <div class="card-admin-tip">
-          💡 <strong>Where to update in FatherShops:</strong> Under <strong>Design > Sections > 4-Card Benefits Grid</strong>. Highlights the daily routine transformations reported by customers.
+          💡 <strong>Where to update in FatherShops:</strong> Under <strong>Design > Sections > 4-Card Benefits
+            Grid</strong>. Highlights the daily routine transformations reported by customers.
         </div>
         <div class="card-body">
 
@@ -1082,13 +1253,15 @@ Secure Mada & Apple Pay</div>
               <div class="old-text">CUSTOMER-FAVORITE BENEFITS<br>Everyday benefits customers notice</div>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="grid-head-en">CUSTOMER-FAVORITE BENEFITS<br>Visible Skincare Results You Notice Fast</div>
+              <div class="content-preview" id="grid-head-en">CUSTOMER-FAVORITE BENEFITS<br>Visible Skincare Results You
+                Notice Fast</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('grid-head-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="grid-head-ar">مزايا عملية يفضلها عملاؤنا<br>نتائج ملموسة تلاحظينها على بشرتك من أول أسبوع</div>
+              <div class="content-preview arabic" id="grid-head-ar">مزايا عملية يفضلها عملاؤنا<br>نتائج ملموسة تلاحظينها
+                على بشرتك من أول أسبوع</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('grid-head-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -1106,20 +1279,26 @@ Secure Mada & Apple Pay</div>
             </div>
             <div class="old-content-box">
               <div class="old-tag">Live Site Existing Content:</div>
-              <div class="old-text">Less Cable Clutter<br>One dock helps keep multiple charging cables off your desk.</div>
+              <div class="old-text">Less Cable Clutter<br>One dock helps keep multiple charging cables off your desk.
+              </div>
             </div>
             <div class="default-icons-bar">
               <span class="icons-bar-label">Icon (default-icons):</span>
-              <span class="icon-chip" title="default-icons/image (54).png -&gt; ri-eraser-line"><img src="../assets/default-icons/eraser.png" alt="ri-eraser-line"><span class="icon-meta"><span class="icon-item-title">Flawless Makeup Removal</span><span class="icon-search-key">ri-eraser-line</span></span></span>
+              <span class="icon-chip" title="default-icons/image (54).png -&gt; ri-eraser-line"><img
+                  src="../assets/default-icons/eraser.png" alt="ri-eraser-line"><span class="icon-meta"><span
+                    class="icon-item-title">Flawless Makeup Removal</span><span
+                    class="icon-search-key">ri-eraser-line</span></span></span>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="grid-b1-en">Flawless Makeup Removal<br>Gently cleanses waterproof sunscreen and heavy foundation without stripping moisture.</div>
+              <div class="content-preview" id="grid-b1-en">Flawless Makeup Removal<br>Gently cleanses waterproof
+                sunscreen and heavy foundation without stripping moisture.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('grid-b1-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="grid-b1-ar">إزالة مثالية للمكياج والواقي<br>ينظف واقي الشمس والمكياج الثابت بلطف ودون أن يجرد البشرة من رطوبتها الطبيعية.</div>
+              <div class="content-preview arabic" id="grid-b1-ar">إزالة مثالية للمكياج والواقي<br>ينظف واقي الشمس
+                والمكياج الثابت بلطف ودون أن يجرد البشرة من رطوبتها الطبيعية.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('grid-b1-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -1137,20 +1316,26 @@ Secure Mada & Apple Pay</div>
             </div>
             <div class="old-content-box">
               <div class="old-tag">Live Site Existing Content:</div>
-              <div class="old-text">Phone Stays Visible<br>Keep your screen angled toward you so incoming messages, calls, and alarms are easy to see.</div>
+              <div class="old-text">Phone Stays Visible<br>Keep your screen angled toward you so incoming messages,
+                calls, and alarms are easy to see.</div>
             </div>
             <div class="default-icons-bar">
               <span class="icons-bar-label">Icon (default-icons):</span>
-              <span class="icon-chip" title="default-icons/image (30).png -&gt; ri-sparkling-line"><img src="../assets/default-icons/sparkles.png" alt="ri-sparkling-line"><span class="icon-meta"><span class="icon-item-title">Refined Pore Appearance</span><span class="icon-search-key">ri-sparkling-line</span></span></span>
+              <span class="icon-chip" title="default-icons/image (30).png -&gt; ri-sparkling-line"><img
+                  src="../assets/default-icons/sparkles.png" alt="ri-sparkling-line"><span class="icon-meta"><span
+                    class="icon-item-title">Refined Pore Appearance</span><span
+                    class="icon-search-key">ri-sparkling-line</span></span></span>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="grid-b2-en">Refined Pore Appearance<br>Clears clogged pores to minimize blackheads and smooth skin texture.</div>
+              <div class="content-preview" id="grid-b2-en">Refined Pore Appearance<br>Clears clogged pores to minimize
+                blackheads and smooth skin texture.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('grid-b2-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="grid-b2-ar">تضييق وتنقية مظهر المسام<br>يفرغ المسام من الدهون والشوائب للحد من الرؤوس السوداء ومنح ملمس حريري.</div>
+              <div class="content-preview arabic" id="grid-b2-ar">تضييق وتنقية مظهر المسام<br>يفرغ المسام من الدهون
+                والشوائب للحد من الرؤوس السوداء ومنح ملمس حريري.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('grid-b2-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -1168,20 +1353,26 @@ Secure Mada & Apple Pay</div>
             </div>
             <div class="old-content-box">
               <div class="old-tag">Live Site Existing Content:</div>
-              <div class="old-text">Everything in One Place<br>Charge your everyday essentials in a single, dedicated location instead of spreading them around the room.</div>
+              <div class="old-text">Everything in One Place<br>Charge your everyday essentials in a single, dedicated
+                location instead of spreading them around the room.</div>
             </div>
             <div class="default-icons-bar">
               <span class="icons-bar-label">Icon (default-icons):</span>
-              <span class="icon-chip" title="default-icons/image (28).png -&gt; ri-dropper-line"><img src="../assets/default-icons/dropper.png" alt="ri-dropper-line"><span class="icon-meta"><span class="icon-item-title">Boosts Cream Absorption</span><span class="icon-search-key">ri-dropper-line</span></span></span>
+              <span class="icon-chip" title="default-icons/image (28).png -&gt; ri-dropper-line"><img
+                  src="../assets/default-icons/dropper.png" alt="ri-dropper-line"><span class="icon-meta"><span
+                    class="icon-item-title">Boosts Cream Absorption</span><span
+                    class="icon-search-key">ri-dropper-line</span></span></span>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="grid-b3-en">Boosts Cream Absorption<br>Prepares clean skin so your expensive moisturizers and serums penetrate deeper.</div>
+              <div class="content-preview" id="grid-b3-en">Boosts Cream Absorption<br>Prepares clean skin so your
+                expensive moisturizers and serums penetrate deeper.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('grid-b3-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="grid-b3-ar">امتصاص أسرع للكريمات والسيروم<br>يهيئ البشرة النظيفة لتستفيد أقصى استفادة من كريمات الترطيب والسيرومات المغذية.</div>
+              <div class="content-preview arabic" id="grid-b3-ar">امتصاص أسرع للكريمات والسيروم<br>يهيئ البشرة النظيفة
+                لتستفيد أقصى استفادة من كريمات الترطيب والسيرومات المغذية.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('grid-b3-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -1199,20 +1390,26 @@ Secure Mada & Apple Pay</div>
             </div>
             <div class="old-content-box">
               <div class="old-tag">Live Site Existing Content:</div>
-              <div class="old-text">Cleaner Bedside Setup<br>Create a neat, distraction-free charging station on your nightstand without tangled cords.</div>
+              <div class="old-text">Cleaner Bedside Setup<br>Create a neat, distraction-free charging station on your
+                nightstand without tangled cords.</div>
             </div>
             <div class="default-icons-bar">
               <span class="icons-bar-label">Icon (default-icons):</span>
-              <span class="icon-chip" title="default-icons/image (23).png -&gt; ri-suitcase-line"><img src="../assets/default-icons/suitcase.png" alt="ri-suitcase-line"><span class="icon-meta"><span class="icon-item-title">Travel-Friendly &amp; Durable</span><span class="icon-search-key">ri-suitcase-line</span></span></span>
+              <span class="icon-chip" title="default-icons/image (23).png -&gt; ri-suitcase-line"><img
+                  src="../assets/default-icons/suitcase.png" alt="ri-suitcase-line"><span class="icon-meta"><span
+                    class="icon-item-title">Travel-Friendly & Durable</span><span
+                    class="icon-search-key">ri-suitcase-line</span></span></span>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="grid-b4-en">Travel-Friendly & Durable<br>Compact and indestructible; toss it into your toiletry bag without worry.</div>
+              <div class="content-preview" id="grid-b4-en">Travel-Friendly & Durable<br>Compact and indestructible; toss
+                it into your toiletry bag without worry.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('grid-b4-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="grid-b4-ar">مثالية للسفر والشنطة اليومية<br>حجم مدمج ومتين لا ينكسر، رفيقتك المثالية في السفر وعطلات نهاية الأسبوع.</div>
+              <div class="content-preview arabic" id="grid-b4-ar">مثالية للسفر والشنطة اليومية<br>حجم مدمج ومتين لا
+                ينكسر، رفيقتك المثالية في السفر وعطلات نهاية الأسبوع.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('grid-b4-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -1234,7 +1431,8 @@ Secure Mada & Apple Pay</div>
           <span class="section-admin-path">FatherShops: Design > Sections > Comparison Table</span>
         </div>
         <div class="card-admin-tip">
-          💡 <strong>Where to update in FatherShops:</strong> Under <strong>Design > Sections > Features Table</strong>. Visually establishes Zelmiqo's superior value over cheaper alternatives.
+          💡 <strong>Where to update in FatherShops:</strong> Under <strong>Design > Sections > Features Table</strong>.
+          Visually establishes Zelmiqo's superior value over cheaper alternatives.
         </div>
         <div class="card-body">
 
@@ -1249,23 +1447,28 @@ Secure Mada & Apple Pay</div>
             </div>
             <div class="old-content-box">
               <div class="old-tag">Live Site Existing Content:</div>
-              <div class="old-text">SIMPLIFY YOUR CHARGING<br>Three devices, one power source<br>Place your phone, AirPods, and Apple Watch on a single organized dock instead of dealing with separate adapters and cords.</div>
+              <div class="old-text">SIMPLIFY YOUR CHARGING<br>Three devices, one power source<br>Place your phone,
+                AirPods, and Apple Watch on a single organized dock instead of dealing with separate adapters and cords.
+              </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="table-head-en">WHY CHOOSE ZELMIQO<br>PureSonic 3D Silicone vs Harsh Nylon Brushes<br>Compare bacterial resistance, skin gentleness, and Saudi fulfillment quality.</div>
+              <div class="content-preview" id="table-head-en">WHY CHOOSE ZELMIQO<br>PureSonic 3D Silicone vs Harsh Nylon
+                Brushes<br>Compare bacterial resistance, skin gentleness, and Saudi fulfillment quality.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('table-head-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="table-head-ar">لماذا تختارين فرشاة Zelmiqo؟<br>فرشاة السيليكون 3D مقابل الفرش التقليدية الخشنة<br>مقارنة توضح تفوق السيليكون الطبي الصحي والنعومة الفائقة على شعيرات النايلون القاسية.</div>
+              <div class="content-preview arabic" id="table-head-ar">لماذا تختارين فرشاة Zelmiqo؟<br>فرشاة السيليكون 3D
+                مقابل الفرش التقليدية الخشنة<br>مقارنة توضح تفوق السيليكون الطبي الصحي والنعومة الفائقة على شعيرات
+                النايلون القاسية.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('table-head-ar', this)">📋 Copy Arabic</button>
               </div>
             </div>
           </div>
 
-                    <!-- [Columns] Table Column Headers (Brand vs Competitors) -->
+          <!-- [Columns] Table Column Headers (Brand vs Competitors) -->
           <div class="field-row">
             <div class="field-header">
               <div class="field-title-wrap">
@@ -1292,7 +1495,7 @@ Secure Mada & Apple Pay</div>
             </div>
           </div>
 
-<!-- [2] 5-Row Comparison Matrix -->
+          <!-- [2] 5-Row Comparison Matrix -->
           <div class="field-row">
             <div class="field-header">
               <div class="field-title-wrap">
@@ -1303,24 +1506,27 @@ Secure Mada & Apple Pay</div>
             </div>
             <div class="old-content-box">
               <div class="old-tag">Live Site Existing Content:</div>
-              <div class="old-text">Row 1: Charges three devices: Zelmiqo (✓) vs Others (✕)<br>Row 2: Clean desk setup: Zelmiqo (✓) vs Others (✕)<br>Row 3: Phone upright while charging: Zelmiqo (✓) vs Others (✕)<br>Row 4: Built-in Apple Watch stand: Zelmiqo (✓) vs Others (✕)<br>Row 5: Dedicated AirPods slot: Zelmiqo (✓) vs Others (✕)</div>
+              <div class="old-text">Row 1: Charges three devices: Zelmiqo (✓) vs Others (✕)<br>Row 2: Clean desk setup:
+                Zelmiqo (✓) vs Others (✕)<br>Row 3: Phone upright while charging: Zelmiqo (✓) vs Others (✕)<br>Row 4:
+                Built-in Apple Watch stand: Zelmiqo (✓) vs Others (✕)<br>Row 5: Dedicated AirPods slot: Zelmiqo (✓) vs
+                Others (✕)</div>
             </div>
             <div class="copy-box">
               <div class="content-preview" id="table-rows-en">Medical-Grade Silicone
-Bacteria & Mold Resistant
-Dual Cleanse & Massage
-Zero Batteries Needed
-Fast KSA Delivery</div>
+                Bacteria & Mold Resistant
+                Dual Cleanse & Massage
+                Zero Batteries Needed
+                Fast KSA Delivery</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('table-rows-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
               <div class="content-preview arabic" id="table-rows-ar">سيليكون طبي فائق النعومة
-مقاومة للبكتيريا والعفن
-وجهان للتنظيف والمساج
-لا تحتاج لبطاريات أو شحن
-توصيل سريع بالمملكة</div>
+                مقاومة للبكتيريا والعفن
+                وجهان للتنظيف والمساج
+                لا تحتاج لبطاريات أو شحن
+                توصيل سريع بالمملكة</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('table-rows-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -1342,7 +1548,8 @@ Fast KSA Delivery</div>
           <span class="section-admin-path">FatherShops: Design > Sections > Marquee Trust Strip</span>
         </div>
         <div class="card-admin-tip">
-          💡 <strong>Where to update in FatherShops:</strong> Under <strong>Design > Modules > Scrolling Marquee</strong>. Instills instant customer security across all devices.
+          💡 <strong>Where to update in FatherShops:</strong> Under <strong>Design > Modules > Scrolling
+            Marquee</strong>. Instills instant customer security across all devices.
         </div>
         <div class="card-body">
 
@@ -1357,26 +1564,41 @@ Fast KSA Delivery</div>
             </div>
             <div class="old-content-box">
               <div class="old-tag">Live Site Existing Content:</div>
-              <div class="old-text">Privacy Protected | Trusted Quality Guarantee | Fast Worldwide Shipping | Secure Global Delivery</div>
+              <div class="old-text">Privacy Protected | Trusted Quality Guarantee | Fast Worldwide Shipping | Secure
+                Global Delivery</div>
             </div>
             <div class="default-icons-bar">
               <span class="icons-bar-label">Icons (default-icons):</span>
-              <span class="icon-chip" title="default-icons/image (24).png -&gt; ri-truck-line"><img src="../assets/default-icons/truck.png" alt="ri-truck-line"><span class="icon-meta"><span class="icon-item-title">Fast 7–8 Days Delivery Across Saudi Arabia</span><span class="icon-search-key">ri-truck-line</span></span></span><span class="icon-chip" title="default-icons/image (40).png -&gt; ri-shield-check-line"><img src="../assets/default-icons/shield_check.png" alt="ri-shield-check-line"><span class="icon-meta"><span class="icon-item-title">7-Day Golden Guarantee</span><span class="icon-search-key">ri-shield-check-line</span></span></span><span class="icon-chip" title="default-icons/image (20).png -&gt; ri-bank-card-line"><img src="../assets/default-icons/bank_card.png" alt="ri-bank-card-line"><span class="icon-meta"><span class="icon-item-title">Mada, Apple Pay, Visa &amp; Mastercard Accepted</span><span class="icon-search-key">ri-bank-card-line</span></span></span><span class="icon-chip" title="default-icons/image (39).png -&gt; ri-lock-line"><img src="../assets/default-icons/lock.png" alt="ri-lock-line"><span class="icon-meta"><span class="icon-item-title">Privacy Protected &amp; Encrypted Checkout</span><span class="icon-search-key">ri-lock-line</span></span></span>
+              <span class="icon-chip" title="default-icons/image (24).png -&gt; ri-truck-line"><img
+                  src="../assets/default-icons/truck.png" alt="ri-truck-line"><span class="icon-meta"><span
+                    class="icon-item-title">Fast 7–8 Days Delivery Across Saudi Arabia</span><span
+                    class="icon-search-key">ri-truck-line</span></span></span><span class="icon-chip"
+                title="default-icons/image (40).png -&gt; ri-shield-check-line"><img
+                  src="../assets/default-icons/shield_check.png" alt="ri-shield-check-line"><span
+                  class="icon-meta"><span class="icon-item-title">7-Day Golden Guarantee</span><span
+                    class="icon-search-key">ri-shield-check-line</span></span></span><span class="icon-chip"
+                title="default-icons/image (20).png -&gt; ri-bank-card-line"><img
+                  src="../assets/default-icons/bank_card.png" alt="ri-bank-card-line"><span class="icon-meta"><span
+                    class="icon-item-title">Mada, Apple Pay, Visa & Mastercard Accepted</span><span
+                    class="icon-search-key">ri-bank-card-line</span></span></span><span class="icon-chip"
+                title="default-icons/image (39).png -&gt; ri-lock-line"><img src="../assets/default-icons/lock.png"
+                  alt="ri-lock-line"><span class="icon-meta"><span class="icon-item-title">Privacy Protected & Encrypted
+                    Checkout</span><span class="icon-search-key">ri-lock-line</span></span></span>
             </div>
             <div class="copy-box">
               <div class="content-preview" id="marquee-text-en">Fast 7–8 Days Delivery Across Saudi Arabia
-7-Day Golden Guarantee
-Mada, Apple Pay, Visa & Mastercard Accepted
-Privacy Protected & Encrypted Checkout</div>
+                7-Day Golden Guarantee
+                Mada, Apple Pay, Visa & Mastercard Accepted
+                Privacy Protected & Encrypted Checkout</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('marquee-text-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
               <div class="content-preview arabic" id="marquee-text-ar">توصيل سريع خلال 7–8 أيام لكافة مدن المملكة
-الضمان الذهبي 7 أيام
-نقبل مدى، أبل باي، فيزا وماستركارد
-خصوصية محمية ودفع إلكتروني مشفّر</div>
+                الضمان الذهبي 7 أيام
+                نقبل مدى، أبل باي، فيزا وماستركارد
+                خصوصية محمية ودفع إلكتروني مشفّر</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('marquee-text-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -1398,7 +1620,9 @@ Privacy Protected & Encrypted Checkout</div>
           <span class="section-admin-path">FatherShops: Design > Sections > Happy Customers Showcase</span>
         </div>
         <div class="card-admin-tip">
-          💡 <strong>Where to update in FatherShops:</strong> Under <strong>Design > Sections > Customer Testimonials</strong>. Features authentic headline and social proof from verified buyers across Saudi Arabia.
+          💡 <strong>Where to update in FatherShops:</strong> Under <strong>Design > Sections > Customer
+            Testimonials</strong>. Features authentic headline and social proof from verified buyers across Saudi
+          Arabia.
         </div>
         <div class="card-body">
 
@@ -1413,16 +1637,21 @@ Privacy Protected & Encrypted Checkout</div>
             </div>
             <div class="old-content-box">
               <div class="old-tag">Live Site Existing Content:</div>
-              <div class="old-text">Our Happy Customers<br>Nothing makes us happier than happy customers - read their stories below</div>
+              <div class="old-text">Our Happy Customers<br>Nothing makes us happier than happy customers - read their
+                stories below</div>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="cust-head-en">OUR HAPPY CUSTOMERS<br>Real Stories from Buyers Across Saudi Arabia<br>Read verified feedback from women and men who transformed their skin with PureSonic 3D.</div>
+              <div class="content-preview" id="cust-head-en">OUR HAPPY CUSTOMERS<br>Real Stories from Buyers Across
+                Saudi Arabia<br>Read verified feedback from women and men who transformed their skin with PureSonic 3D.
+              </div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('cust-head-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="cust-head-ar">تجارب عملائنا المعتمدة<br>قصص حقيقية من متسوقين بمختلف مدن المملكة<br>تقييمات موثقة لعملاء حصلوا على بشرة نقية وصافية وأكثر نعومة مع فرشاة السيليكون من Zelmiqo.</div>
+              <div class="content-preview arabic" id="cust-head-ar">تجارب عملائنا المعتمدة<br>قصص حقيقية من متسوقين
+                بمختلف مدن المملكة<br>تقييمات موثقة لعملاء حصلوا على بشرة نقية وصافية وأكثر نعومة مع فرشاة السيليكون من
+                Zelmiqo.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('cust-head-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -1444,7 +1673,8 @@ Privacy Protected & Encrypted Checkout</div>
           <span class="section-admin-path">FatherShops: Catalog > Reviews > Product Reviews</span>
         </div>
         <div class="card-admin-tip">
-          💡 <strong>Where to update in FatherShops:</strong> Under <strong>Catalog > Reviews</strong> or product reviews app. Displays aggregate star metrics and verified feedback.
+          💡 <strong>Where to update in FatherShops:</strong> Under <strong>Catalog > Reviews</strong> or product
+          reviews app. Displays aggregate star metrics and verified feedback.
         </div>
         <div class="card-body">
 
@@ -1459,16 +1689,21 @@ Privacy Protected & Encrypted Checkout</div>
             </div>
             <div class="old-content-box">
               <div class="old-tag">Live Site Existing Content:</div>
-              <div class="old-text">Customer Reviews: 4.8 out of 5 based on 128 reviews<br>5 Star (92%), 4 Star (6%), 3 Star (2%)</div>
+              <div class="old-text">Customer Reviews: 4.8 out of 5 based on 128 reviews<br>5 Star (92%), 4 Star (6%), 3
+                Star (2%)</div>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="rev-stats-en">⭐️⭐️⭐️⭐️⭐️ 4.9 out of 5 Stars (Based on 148 Verified Purchases across Saudi Arabia)<br>97% would recommend to a friend • Fast 7–8 days delivery to Riyadh, Jeddah, Dammam & all Saudi regions</div>
+              <div class="content-preview" id="rev-stats-en">⭐️⭐️⭐️⭐️⭐️ 4.9 out of 5 Stars (Based on 148 Verified
+                Purchases across Saudi Arabia)<br>97% would recommend to a friend • Fast 7–8 days delivery to Riyadh,
+                Jeddah, Dammam & all Saudi regions</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('rev-stats-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="rev-stats-ar">⭐️⭐️⭐️⭐️⭐️ 4.9 من 5 نجوم (استناداً إلى 148 تقييم موثق لعملاء داخل المملكة العربية السعودية)<br>97% يوصون بالمنتج لأصدقائهم • توصيل سريع وموثوق خلال 7–8 أيام للرياض، جدة، الدمام وكافة مدن المملكة</div>
+              <div class="content-preview arabic" id="rev-stats-ar">⭐️⭐️⭐️⭐️⭐️ 4.9 من 5 نجوم (استناداً إلى 148 تقييم
+                موثق لعملاء داخل المملكة العربية السعودية)<br>97% يوصون بالمنتج لأصدقائهم • توصيل سريع وموثوق خلال 7–8
+                أيام للرياض، جدة، الدمام وكافة مدن المملكة</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('rev-stats-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -1490,7 +1725,8 @@ Privacy Protected & Encrypted Checkout</div>
           <span class="section-admin-path">FatherShops: Design > Sections > Product Recommendations</span>
         </div>
         <div class="card-admin-tip">
-          💡 <strong>Where to update in FatherShops:</strong> Under <strong>Design > Sections > Related Products</strong>. Recommends complementary smart accessories for an elevated checkout cart value.
+          💡 <strong>Where to update in FatherShops:</strong> Under <strong>Design > Sections > Related
+            Products</strong>. Recommends complementary smart accessories for an elevated checkout cart value.
         </div>
         <div class="card-body">
 
@@ -1508,13 +1744,15 @@ Privacy Protected & Encrypted Checkout</div>
               <div class="old-text">MORE TO EXPLORE<br>You May Also Like</div>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="rel-head-en">MORE TO EXPLORE<br>You May Also Like<br>Thoughtfully selected essentials for your everyday comfort and convenience.</div>
+              <div class="content-preview" id="rel-head-en">MORE TO EXPLORE<br>You May Also Like<br>Thoughtfully
+                selected essentials for your everyday comfort and convenience.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('rel-head-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="rel-head-ar">المزيد لتستكشفه<br>منتجات مختارة قد تنال إعجابك<br>ابتكارات وإكسسوارات مختارة بعناية لراحتك وسهولة استخدامك كل يوم.</div>
+              <div class="content-preview arabic" id="rel-head-ar">المزيد لتستكشفه<br>منتجات مختارة قد تنال
+                إعجابك<br>ابتكارات وإكسسوارات مختارة بعناية لراحتك وسهولة استخدامك كل يوم.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('rel-head-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -1536,7 +1774,9 @@ Privacy Protected & Encrypted Checkout</div>
           <span class="section-admin-path">FatherShops: Catalog > Products > Edit Product > SEO Tab</span>
         </div>
         <div class="card-admin-tip">
-          💡 <strong>Where to update in FatherShops:</strong> Under <strong>Catalog > Products > Edit > SEO Tab</strong>. Controls Google search listings, social previews, and organic search discoverability in Saudi Arabia.
+          💡 <strong>Where to update in FatherShops:</strong> Under <strong>Catalog > Products > Edit > SEO
+            Tab</strong>. Controls Google search listings, social previews, and organic search discoverability in Saudi
+          Arabia.
         </div>
         <div class="card-body">
 
@@ -1554,13 +1794,15 @@ Privacy Protected & Encrypted Checkout</div>
               <div class="old-text">3D Silicone Facial Cleansing Brush - Zelmiqo</div>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="seo-title-en">3D Double-Sided Silicone Facial Cleansing Brush | Zelmiqo KSA</div>
+              <div class="content-preview" id="seo-title-en">3D Double-Sided Silicone Facial Cleansing Brush | Zelmiqo
+                KSA</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('seo-title-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="seo-title-ar">فرشاة تنظيف الوجه السيليكونية ثلاثية الأبعاد 3D للمسام والمساج | Zelmiqo السعودية</div>
+              <div class="content-preview arabic" id="seo-title-ar">فرشاة تنظيف الوجه السيليكونية ثلاثية الأبعاد 3D
+                للمسام والمساج | Zelmiqo السعودية</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('seo-title-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -1581,13 +1823,17 @@ Privacy Protected & Encrypted Checkout</div>
               <div class="old-text">Default product description text.</div>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="seo-desc-en">Purify pores gently with the 3D Silicone Facial Cleansing Brush. Double-sided soft bristles, massage texture & ergonomic standing base. Fast 7–8 days delivery across Saudi Arabia with secure Mada, Apple Pay, Visa & Mastercard checkout.</div>
+              <div class="content-preview" id="seo-desc-en">Purify pores gently with the 3D Silicone Facial Cleansing
+                Brush. Double-sided soft bristles, massage texture & ergonomic standing base. Fast 7–8 days delivery
+                across Saudi Arabia with secure Mada, Apple Pay, Visa & Mastercard checkout.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('seo-desc-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="seo-desc-ar">نظفي مسام بشرتك بلطف مع فرشاة الوجه السيليكونية 3D. وجهان للتنظيف العميق والمساج، سيليكون طبي فائق النعومة، وقاعدة وقوف صحية. توصيل سريع خلال 7–8 أيام لكافة مدن المملكة مع الدفع الآمن عبر مدى وأبل باي.</div>
+              <div class="content-preview arabic" id="seo-desc-ar">نظفي مسام بشرتك بلطف مع فرشاة الوجه السيليكونية 3D.
+                وجهان للتنظيف العميق والمساج، سيليكون طبي فائق النعومة، وقاعدة وقوف صحية. توصيل سريع خلال 7–8 أيام لكافة
+                مدن المملكة مع الدفع الآمن عبر مدى وأبل باي.</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('seo-desc-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -1608,13 +1854,16 @@ Privacy Protected & Encrypted Checkout</div>
               <div class="old-text">None / empty</div>
             </div>
             <div class="copy-box">
-              <div class="content-preview" id="seo-keywords-en">silicone facial brush ksa, 3d face cleansing brush riyadh, pore cleanser brush, soft manual face scrubber saudi arabia, beauty, silicone facial massager</div>
+              <div class="content-preview" id="seo-keywords-en">silicone facial brush ksa, 3d face cleansing brush
+                riyadh, pore cleanser brush, soft manual face scrubber saudi arabia, beauty, silicone facial massager
+              </div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('seo-keywords-en', this)">📋 Copy English</button>
               </div>
             </div>
             <div class="copy-box">
-              <div class="content-preview arabic" id="seo-keywords-ar">فرشاة تنظيف الوجه سيليكون, فرشاة مسام الوجه 3D, تنظيف البشرة الحساسة, فرشاة سيليكون يدوية الرياض, متجر Zelmiqo</div>
+              <div class="content-preview arabic" id="seo-keywords-ar">فرشاة تنظيف الوجه سيليكون, فرشاة مسام الوجه 3D,
+                تنظيف البشرة الحساسة, فرشاة سيليكون يدوية الرياض, متجر Zelmiqo</div>
               <div class="copy-btn-bar">
                 <button class="copy-btn" onclick="copyFrom('seo-keywords-ar', this)">📋 Copy Arabic</button>
               </div>
@@ -1624,10 +1873,10 @@ Privacy Protected & Encrypted Checkout</div>
         </div>
       </div>
 
-        </div>
-      </div>
-
     </div>
+  </div>
+
+  </div>
 
   <!-- Toast Notification -->
   <div class="toast" id="toastMsg">✓ Copied to clipboard!</div>
@@ -1831,4 +2080,5 @@ Privacy Protected & Encrypted Checkout</div>
     });
   </script>
 </body>
+
 </html>
