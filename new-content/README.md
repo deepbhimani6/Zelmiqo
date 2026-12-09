@@ -64,4 +64,3 @@ This content architecture strikes the ultimate sweet spot requested for Zelmiqo:
 | **17** | Smart Fascia Massage Gun | [`18_PRODUCT_SMART_FASCIA_MASSAGE_GUN.md`](file:///Users/shunyavkashminim2/Downloads/Test/new-content/18_PRODUCT_SMART_FASCIA_MASSAGE_GUN.md) | Wellness & Spa | `SAR 139.00` |
 | **18** | Ultrasonic Skin Scrubber | [`19_PRODUCT_ULTRASONIC_SKIN_SCRUBBER.md`](file:///Users/shunyavkashminim2/Downloads/Test/new-content/19_PRODUCT_ULTRASONIC_SKIN_SCRUBBER.md) | Wellness & Spa | `SAR 169.00` |
 | **19** | USB Coffee Mug Warmer | [`20_PRODUCT_USB_COFFEE_MUG_WARMER.md`](file:///Users/shunyavkashminim2/Downloads/Test/new-content/20_PRODUCT_USB_COFFEE_MUG_WARMER.md) | Power & Workspace | `SAR 184.00` |
-| **20** | Wireless Weather Station Alarm | [`21_PRODUCT_WIRELESS_WEATHER_STATION_ALARM.md`](file:///Users/shunyavkashminim2/Downloads/Test/new-content/21_PRODUCT_WIRELESS_WEATHER_STATION_ALARM.md) | Smart Home | `SAR 149.00` |

@@ -133,16 +133,6 @@ products_data = [
         "price": "SAR 184.00"
     },
     {
-        "file": "product-wireless-weather-station-alarm.html",
-        "icon": "🌈",
-        "badge": "Smart Living • 11 Sections",
-        "title_en": "MeteoTouch Wireless Color Touchscreen Weather Station & Dual Alarm",
-        "title_ar": "محطة الأرصاد الجوية المنزلية الذكية اللاسلكية بشاشة لمس ملونة ومنبه",
-        "desc": "High-precision meteorological home console with 60m remote outdoor transmitter, barometer trend forecasting, and dual alarm clock.",
-        "url": "https://zelmiqo.com/products/wireless-touchscreen-weather-station-clock",
-        "price": "SAR 149.00"
-    },
-    {
         "file": "product-foldable-car-sun-shade.html",
         "icon": "🚗",
         "badge": "Automotive Tech • 11 Sections",

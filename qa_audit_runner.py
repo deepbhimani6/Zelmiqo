@@ -51,7 +51,6 @@ REQUIRED_PAGES = [
     os.path.join('products-html-pages', 'bionic-finger-neck-massager.html'),
     os.path.join('products-html-pages', 'smart-fascia-massage-gun.html'),
     os.path.join('products-html-pages', 'usb-coffee-mug-warmer.html'),
-    os.path.join('products-html-pages', 'wireless-weather-station-alarm.html'),
     os.path.join('products-html-pages', 'foldable-car-sun-shade.html'),
     os.path.join('products-html-pages', 'portable-6-blade-juicer.html'),
     os.path.join('products-html-pages', 'portable-double-cup-juicer.html'),

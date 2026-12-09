@@ -244,79 +244,7 @@ p_mug_warmer = {
 }
 
 # -------------------------------------------------------------
-# 4. Wireless Weather Station Alarm Clock (PRD-19)
-# -------------------------------------------------------------
-p_weather = {
-    "hero-title-en": "MeteoTouch Wireless Color Touchscreen Weather Station & Dual Alarm Clock",
-    "hero-title-ar": "محطة الأرصاد الجوية المنزلية الذكية اللاسلكية بشاشة لمس ملونة ومنبه",
-    "hero-subtitle-en": "Real-Time Indoor & Outdoor Temperature, Humidity & Barometric Forecast<br>Precision wireless remote sensor tracks climate metrics, comfort levels, and moon phases. Fast 7–8 days delivery across Saudi Arabia.",
-    "hero-subtitle-ar": "متابعة دقيقة لدرجات الحرارة والرطوبة الداخلية والخارجية وتوقعات الطقس<br>حساس لاسلكي خارجي يرصد تقلبات الجو ومستويات الراحة وأطوار القمر بدقة، مع توصيل سريع خلال 7–8 أيام لكافة مدن المملكة.",
-    "hero-callout-en": "Wireless Color Weather Station with Remote Sensor",
-    "hero-callout-ar": "محطة أرصاد جوية ملونة بحساس لاسلكي خارجي",
-    "hero-bullets-en": "• 🌡️ Dual Indoor/Outdoor Temp & Humidity Sensors\n• 🌈 Vivid Full-Color Backlit Touchscreen Display\n• ☁️ Smart 12-Hour Atmospheric Barometer Forecast\n• ⏰ Dual Alarms with Gentle Snooze Function",
-    "hero-bullets-ar": "• 🌡️ قراءة فورية للحرارة والرطوبة داخل الغرفة وخارجها\n• 🌈 شاشة ملونة واضحة تعمل باللمس بإضاءة خلفية مريحة\n• ☁️ رصد ذكي للضغط الجوي وتوقعات الطقس القادمة\n• ⏰ منبه مزدوج ذكي مع خاصية الغفوة وتاريخ وتقويم",
-    
-    "faq-head-en": "PRECISE METEOROLOGICAL MONITORING FOR YOUR HOME<br>Plan Your Day with Exact Local Climate Data<br>Know whether to pack a jacket, adjust AC, or check outdoor heat before heading out in Riyadh or Jeddah. Fast 7–8 days delivery across Saudi Arabia.",
-    "faq-head-ar": "رصد دقيق لأحوال الطقس والجو داخل منزلك وخارجه<br>خطط ليومك بثقة استناداً لبيانات مناخية حية وموثوقة<br>اعرف درجات الحرارة بدقة واضبط تكييف منزلك قبل الخروج في الرياض أو جدة أو الشرقية. توصيل سريع وموثوق خلال 7–8 أيام لكافة مناطق المملكة.",
-    "faq-1-en": "How far can the outdoor sensor transmit climate data back to the base station?<br>The high-frequency 433MHz wireless transmitter sends accurate data up to 60 meters (200 feet) in open areas, easily penetrating exterior walls and courtyard doors.",
-    "faq-1-ar": "ما هو مدى الاتصال اللاسلكي بين الحساس الخارجي والشاشة؟<br>يعمل بتردد لاسلكي متطور 433 ميجاهرتز بمدى يصل إلى 60 متراً، ويخترق الجدران الخارجية ونوافذ الفناء ليرسل البيانات للشاشة بدون أي تأخير.",
-    "faq-2-en": "How does the station forecast local weather changes?<br>Equipped with an internal electronic barometer, it tracks atmospheric pressure changes over 12 hours to predict sunny, cloudy, rainy, or stormy conditions with 85%+ accuracy.",
-    "faq-2-ar": "كيف تتوقع المحطة حالة الطقس القادمة محلياً؟<br>تحتوي على بارومتر رقمي مدمج يقيس التغيرات في الضغط الجوي على مدار 12 ساعة ليتوقع الأجواء المشمسة، الغائمة، الرعدية أو الماطرة بدقة فائقة.",
-    "faq-3-en": "Can it be powered by both USB cable and batteries?<br>Yes! Plug it into any USB port for continuous screen illumination, or insert 3x AAA batteries for completely cordless bedside or wall-mounted operation.",
-    "faq-3-ar": "هل تعمل المحطة بكابل USB وبطاريات جافة معاً؟<br>نعم بالتأكيد! يمكنك توصيلها بكابل USB لإضاءة الشاشة باستمرار، أو استخدام بطاريات AAA لتشغيل لاسلكي مدمج على طاولة السرير أو تعليقها على الحائط.",
-    "faq-4-en": "Does it display indoor humidity to monitor dry AC air?<br>Yes! It displays real-time indoor relative humidity percentage and a comfort index icon (Dry/Comfort/Wet), helping you maintain healthy bedroom and nursery humidity.",
-    "faq-4-ar": "هل تقيس نسبة الرطوبة الداخلية لمعرفة جفاف هواء المكيف؟<br>نعم! تعرض نسبة الرطوبة الداخلية مع مؤشر الراحة الذكي (جاف / مريح / رطب)، لتساعدك في ضبط أجهزة الترطيب والحفاظ على هواء صحي لغرف الأطفال والنوم.",
-
-    "twocol-head-en": "SMART HOME CLIMATE MONITOR • ELEGANT TOUCH DISPLAY<br>Your Personal Meteorologist on Your Nightstand or Wall<br>Track temperature extremes, room humidity, and time at a single glance. Fast 7–8 days delivery across Saudi Arabia.",
-    "twocol-head-ar": "مراقبة ذكية لمناخ منزلك • شاشة لمس ملونة وفاخرة<br>راصدك الجوي الشخصي على طاولة سريرك أو معلقاً بجدار الصالة<br>تابع تقلبات الحرارة والرطوبة والوقت بلمحة واحدة في الصباح، مع توصيل سريع وموثوق خلال 7–8 أيام لكافة مدن المملكة.",
-    "twocol-cards-en": "Card 1: 🚚 Fast 7–8 Days Delivery\nCard 2: 🛡️ 7-Day Golden Guarantee\nCard 3: 💳 Secure Mada & Apple Pay",
-    "twocol-cards-ar": "البطاقة 1: 🚚 توصيل سريع خلال 7–8 أيام\nالبطاقة 2: 🛡️ الضمان الذهبي 7 أيام\nالبطاقة 3: 💳 دفع آمن بمدى وأبل باي",
-
-    "center-head-en": "PRECISION ATMOSPHERIC TELEMETRY<br>Vivid Color Screen with Wireless Remote Transmitter<br>Foldable kickstand and rear hanging notch allow versatile table placement or wall mounting.",
-    "center-head-ar": "أجهزة قياس جوية متطورة وفائقة الدقة<br>شاشة ملونة زاهية مع حساس خارجي لاسلكي مقاوم للعوامل الجوية<br>حامل خلفي قابل للطي وفتحة تعليق تتيح لك وضعها على الطاولة أو تثبيتها على الجدار بأناقة.",
-    "center-b1-en": "Dual Temp & Humidity Channels<br>Simultaneously monitors inside room climate and shaded outdoor patio conditions.",
-    "center-b1-ar": "قناتان للحرارة والرطوبة<br>ترصد في نفس اللحظة حرارة ورطوبة غرفتك مع حرارة الحوش أو الشرفة الخارجية بدقة.",
-    "center-b2-en": "12-Hour Weather Forecast<br>Clear visual icons (Sun, Clouds, Rain, Storm) keep you ahead of regional sandstorms and rain.",
-    "center-b2-ar": "توقعات طقس لـ 12 ساعة مقبلة<br>أيقونات رسومية واضحة (شمس، غيوم، مطر، عواصف) لتستعد مسبقاً لأي تقلبات جوية.",
-    "center-b3-en": "Touch Backlight Control<br>Gentle top touch-sensor activates illuminated screen for easy midnight reading.",
-    "center-b3-ar": "زر لمس علوي للإضاءة<br>حساس لمس علوي يضيء الشاشة فورياً بلمسة خفيفة لقراءة مريحة للعين في الظلام.",
-    "center-b4-en": "Dual Alarms & Calendar<br>Configure two independent wake-up alarms with 5-minute snooze and perpetual calendar.",
-    "center-b4-ar": "منبه مزدوج مع تقويم وتاريخ<br>اضبط موعدين للاستيقاظ لأيام الدوام والعطلات مع غفوة 5 دقائق وتقويم دائم.",
-
-    "grid-head-en": "EVERYDAY BENEFITS YOU WILL NOTICE IMMEDIATELY<br>Total Control Over Your Indoor Comfort & Routine<br>Create optimal living conditions for babies, sensitive sleepers, and family health.",
-    "grid-head-ar": "مزايا يومية تشعر بقيمتها فورياً<br>تحكم كامل في راحة منزلك وصحة عائلتك اليومية<br>اضبط البيئة المثالية لغرف نوم الأطفال وكبار السن وتنفس هواءً صحياً ومريحاً.",
-    "grid-b1-en": "Healthier Indoor Air Quality<br>Know when room air gets too dry from continuous AC cooling so you can run humidifiers.",
-    "grid-b1-ar": "جودة هواء صحية داخل الغرف<br>اعرف فوراً متى يصبح هواء الغرفة جافاً بفعل التكييف المستمر لتشغيل أجهزة الترطيب.",
-    "grid-b2-en": "Smart Outdoor Trip Prep<br>Check real patio temperatures before school drop-offs or outdoor family outings.",
-    "grid-b2-ar": "استعداد مثالي قبل الخروج<br>تحقق من الحرارة الخارجية الحقيقية قبل ذهاب الأطفال للمدرسة أو تجهيز رحلات البر.",
-    "grid-b3-en": "Sleek Modern Home Decor<br>Vibrant HD color display adds high-tech aesthetic charm to your nightstand or desk.",
-    "grid-b3-ar": "قطعة ديكور ذكية وعصرية<br>شاشة ملونة نابضة بالحياة تضفي لمسة تكنولوجية فاخرة على طاولة السرير أو المكتب.",
-    "grid-b4-en": "Moon Phase & Comfort Icons<br>Follow lunar calendar cycles and seasonal shifts with automated astronomical algorithms.",
-    "grid-b4-ar": "مؤشر أطوار القمر ومستوى الراحة<br>تابع دورات القمر والراحة الجوية اليومية بحسابات فلكية وبرمجية مؤتمتة ودقيقة.",
-
-    "table-head-en": "WHY CHOOSE ZELMIQO METEOTOUCH<br>Laboratory-Grade Precision Sensor Accuracy<br>Compare our color touchscreen, barometric forecasting, and remote sensor with basic monotone clocks.",
-    "table-head-ar": "لماذا يفضل عملاؤنا محطة أرصاد زيلميكو؟<br>دقة حساسات معتمدة وبيانات مناخية حية وموثوقة<br>قارن بين الشاشة الملونة التفاعلية وتوقعات البارومتر لدينا مقابل الساعات الرقمية البدائية.",
-    "table-rows-en": "Row 1: 🌡️ Dual In/Out Sensors | Zelmiqo (✓ Wireless 60m remote outdoor transmitter) | Monotone Clocks (✕ Indoor only, zero outdoor data)\nRow 2: 🌈 HD Color Touchscreen | Zelmiqo (✓ High-contrast vivid segmented panel) | Monotone Clocks (✕ Dull grey LCD hard to read at night)\nRow 3: ☁️ Barometric Forecast | Zelmiqo (✓ Real 12h atmospheric trend forecast) | Monotone Clocks (✕ Fixed clock with zero weather metrics)\nRow 4: ⏰ Dual Alarms + Snooze | Zelmiqo (✓ Workday & weekend alarms with touch snooze) | Monotone Clocks (✕ Single shrill alarm with no snooze)\nRow 5: 🚚 Fast KSA Delivery | Zelmiqo (✓ Fast 7–8 days across Saudi Arabia) | Generic Brands (✕ Unverified slow shipping with no guarantee)",
-    "table-rows-ar": "الصف 1: 🌡️ حساسان للداخل والخارج | محطة زيلميكو (✓ حساس خارجي لاسلكي يغطي 60 متراً) | الساعات العادية (✕ تقيس حرارة الغرفة فقط بدون حساس خارجي)\nالصف 2: 🌈 شاشة لمس ملونة زاهية | محطة زيلميكو (✓ وضوح فائق وزوايا رؤية مريحة ليلاً ونهاراً) | الساعات العادية (✕ شاشة رمادية باهتة لا تُقرأ في الظلام)\nالصف 3: ☁️ توقعات بارومترية ذكية | محطة زيلميكو (✓ رصد حقيقي لتغيرات الضغط والطقس القادم) | الساعات العادية (✕ ساعة عادية بدون أي بيانات للأرصاد)\nالصف 4: ⏰ منبه مزدوج وتقويم | محطة زيلميكو (✓ منبهان منفصلان للدوام والعطلة وغفوة لمس) | الساعات العادية (✕ منبه واحد بصوت حاد وبدون غفوة)\nالصف 5: 🚚 شحن سريع لكافة المدن | محطة زيلميكو (✓ توصيل خلال 7–8 أيام لكافة مدن المملكة) | الأجهزة العادية (✕ شحن بطيء لأسابيع دون ضمان ذهبي)",
-
-    "marquee-text-en": "🚚 Fast 7–8 Days Delivery Across Saudi Arabia • 🛡️ 7-Day Golden Guarantee • 💳 Mada, Apple Pay, Visa & Mastercard Accepted • 🔒 Privacy Protected & Encrypted Checkout",
-    "marquee-text-ar": "🚚 توصيل سريع خلال 7–8 أيام لكافة مدن المملكة • 🛡️ الضمان الذهبي 7 أيام • 💳 نقبل مدى، أبل باي، فيزا وماستركارد • 🔒 خصوصية محمية ودفع إلكتروني مشفّر",
-    "cust-head-en": "OUR HAPPY CUSTOMERS<br>Real Weather & Smart Home Experiences Across Saudi Arabia<br>Read verified reviews from homeowners in Riyadh, Jeddah, and the Eastern Province.",
-    "cust-head-ar": "تجارب عملائنا المعتمدة<br>قصص موثقة من أصحاب المنازل في مختلف مدن المملكة<br>تقييمات موثوقة لعملاء راقبوا مناخ منازلهم بدقة واستمتعوا بتوقعات طقس حية كل صباح.",
-    "rev-stats-en": "⭐️⭐️⭐️⭐️⭐️ 4.8 out of 5 Stars (Based on 118 Verified Purchases across Saudi Arabia)<br>95% would recommend to a friend • Fast 7–8 days delivery to Riyadh, Jeddah, Dammam & all Saudi cities.",
-    "rev-stats-ar": "⭐️⭐️⭐️⭐️⭐️ 4.8 من 5 نجوم (استناداً إلى 118 تقييم موثق لعملاء داخل المملكة العربية السعودية)<br>95% يوصون بالمحطة لأصدقائهم • توصيل سريع وموثوق خلال 7–8 أيام للرياض، جدة، الدمام وكافة المدن.",
-    "rel-head-en": "MORE TO EXPLORE<br>You May Also Like<br>Thoughtfully selected essentials for your everyday comfort and convenience.",
-    "rel-head-ar": "المزيد لتستكشفه<br>منتجات مختارة قد تنال إعجابك<br>ابتكارات وإكسسوارات مختارة بعناية لراحتك وسهولة استخدامك كل يوم.",
-    "seo-title-en": "MeteoTouch Wireless Color Touchscreen Weather Station | Zelmiqo® KSA",
-    "seo-title-ar": "محطة الأرصاد الجوية المنزلية الذكية اللاسلكية بشاشة لمس ملونة ومنبه | زيلميكو السعودية",
-    "seo-desc-en": "Smart wireless color touchscreen weather station with remote sensor, barometer forecast, indoor/outdoor temp & humidity, and dual alarms. Fast 7–8 days delivery across Saudi Arabia.",
-    "seo-desc-ar": "محطة أرصاد جوية منزلية لاسلكية ملونة مع حساس خارجي لقياس درجات الحرارة والرطوبة وتوقعات الطقس ومنبه. توصيل سريع خلال 7–8 أيام لكافة مدن المملكة.",
-    "seo-keywords-en": "wireless weather station saudi arabia, color touchscreen thermometer hygrometer ksa, outdoor remote climate sensor, home barometer clock 7-8 days delivery, smart living",
-    "seo-keywords-ar": "محطة ارصاد جوية منزلية السعودية, مقياس حرارة ورطوبة لاسلكي, ساعة منبه ذكية مع طقس, رصد درجات الحرارة, متجر زيلميكو توصيل 7-8 ايام"
-}
-
-# -------------------------------------------------------------
-# 5. Foldable Car Windshield Sun Shade (PRD-08)
+# 4. Foldable Car Windshield Sun Shade (PRD-08)
 # -------------------------------------------------------------
 p_sun_shade = {
     "hero-title-en": "TitaniumShield Foldable Car Windshield Sun Shade Umbrella (UPF 50+)",
@@ -391,6 +319,5 @@ p_sun_shade = {
 generate_product_page("Bionic Finger Neck Massager", p_neck_massager, {}, "product-bionic-finger-neck-massager.html")
 generate_product_page("Smart Fascia Massage Gun", p_massage_gun, {}, "product-smart-fascia-massage-gun.html")
 generate_product_page("USB Coffee Mug Warmer", p_mug_warmer, {}, "product-usb-coffee-mug-warmer.html")
-generate_product_page("Wireless Weather Station Alarm", p_weather, {}, "product-wireless-weather-station-alarm.html")
 generate_product_page("Foldable Car Sun Shade", p_sun_shade, {}, "product-foldable-car-sun-shade.html")
 print("Batch 3 generation finished successfully!")
