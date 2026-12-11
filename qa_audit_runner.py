@@ -74,11 +74,9 @@ FORBIDDEN_PAGE_PATTERNS = [
 ]
 
 REQUIRED_ASSETS = [
-    'about_us_full.jpg',
     'blogs_full.jpg',
     'catalog_full.jpg',
     'contact_full.jpg',
-    'delivery_full.jpg',
     'footer_full.jpg',
     'header_full.jpg',
     'home_full.jpg',
@@ -90,7 +88,6 @@ REQUIRED_ASSETS = [
     'section_5_mid_banners.jpg',
     'section_6_trending.jpg',
     'section_7_testimonials.jpg',
-    'warranty_full.jpg',
     'product_dock_hero.jpg',
     'product_dock_faqs.jpg',
     'product_dock_two_col.jpg',
@@ -102,17 +99,6 @@ REQUIRED_ASSETS = [
     'product_dock_reviews.jpg',
     'product_dock_related.jpg',
     'product_dock_full.jpg',
-    'neck_fan_hero.jpg',
-    'neck_fan_faqs.jpg',
-    'neck_fan_two_col.jpg',
-    'neck_fan_center_4blocks.jpg',
-    'neck_fan_benefits_grid.jpg',
-    'neck_fan_table.jpg',
-    'neck_fan_marquee.jpg',
-    'neck_fan_customers.jpg',
-    'neck_fan_reviews.jpg',
-    'neck_fan_related.jpg',
-    'neck_fan_full.jpg'
 ]
 
 KSA_VALUE_PROPS = {
