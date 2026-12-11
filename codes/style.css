@@ -55,6 +55,10 @@ textarea.form-control {
   margin-bottom: 0;
 }
 
+input[type="checkbox"] {
+  top: 0 !important;
+}
+
 div:has(> input[name="captcha"] + img) {
   gap: 7px;
 }
