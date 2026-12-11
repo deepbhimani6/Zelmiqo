@@ -14,50 +14,50 @@ PAGES_DIR = os.path.join(BASE_DIR, 'new-content-html-pages')
 ASSETS_DIR = os.path.join(PAGES_DIR, 'assets')
 
 POLICY_UI_SPECS = [
-    (os.path.join('main-html-pages', 'about-us.html'), 'page-about'),
-    (os.path.join('main-html-pages', 'delivery-information.html'), 'page-delivery'),
-    (os.path.join('main-html-pages', 'privacy-policy.html'), 'page-privacy'),
-    (os.path.join('main-html-pages', 'terms-and-conditions.html'), 'page-terms'),
-    (os.path.join('main-html-pages', 'warranty-policy.html'), 'page-warranty'),
-    (os.path.join('main-html-pages', 'return-and-refund-policy.html'), 'page-return-refund'),
+    (os.path.join('main', 'about-us.html'), 'page-about'),
+    (os.path.join('main', 'delivery-information.html'), 'page-delivery'),
+    (os.path.join('main', 'privacy-policy.html'), 'page-privacy'),
+    (os.path.join('main', 'terms-and-conditions.html'), 'page-terms'),
+    (os.path.join('main', 'warranty-policy.html'), 'page-warranty'),
+    (os.path.join('main', 'return-and-refund-policy.html'), 'page-return-refund'),
 ]
 POLICY_UI_PAGES = [p for p, _ in POLICY_UI_SPECS]
 
 REQUIRED_PAGES = [
-    os.path.join('main-html-pages', 'home.html'),
-    os.path.join('main-html-pages', 'catalog.html'),
-    os.path.join('main-html-pages', 'about-us.html'),
-    os.path.join('main-html-pages', 'delivery-information.html'),
-    os.path.join('main-html-pages', 'privacy-policy.html'),
-    os.path.join('main-html-pages', 'terms-and-conditions.html'),
-    os.path.join('main-html-pages', 'warranty-policy.html'),
-    os.path.join('main-html-pages', 'return-and-refund-policy.html'),
-    os.path.join('main-html-pages', 'contact-us.html'),
-    os.path.join('main-html-pages', 'blogs-and-articles.html'),
-    os.path.join('main-html-pages', 'header.html'),
-    os.path.join('main-html-pages', 'footer.html'),
-    os.path.join('main-html-pages', 'index.html'),
+    os.path.join('main', 'home.html'),
+    os.path.join('main', 'catalog.html'),
+    os.path.join('main', 'about-us.html'),
+    os.path.join('main', 'delivery-information.html'),
+    os.path.join('main', 'privacy-policy.html'),
+    os.path.join('main', 'terms-and-conditions.html'),
+    os.path.join('main', 'warranty-policy.html'),
+    os.path.join('main', 'return-and-refund-policy.html'),
+    os.path.join('main', 'contact-us.html'),
+    os.path.join('main', 'blogs-and-articles.html'),
+    os.path.join('main', 'header.html'),
+    os.path.join('main', 'footer.html'),
+    os.path.join('main', 'index.html'),
     'all-pages.html',
-    os.path.join('products-html-pages', '3-in-1-fast-charging-dock-for-phone-airpods-apple-watch-stand.html'),
-    os.path.join('products-html-pages', 'portable-bladeless-neck-fan-with-digital-display-rechargeable-battery.html'),
-    os.path.join('products-html-pages', '3-in-1-portable-air-cooler-fan-with-humidifier-led-night-light.html'),
-    os.path.join('products-html-pages', 'mini-usb-rechargeable-handheld-and-desktop-fan-with-3-speeds.html'),
-    os.path.join('products-html-pages', 'portable-bladeless-neck-fan-with-digital-display-and-5-speeds.html'),
-    os.path.join('products-html-pages', '3d-double-sided-silicone-facial-cleansing-brush.html'),
-    os.path.join('products-html-pages', '5-in-1-ems-skin-tightening-massager-with-led-light-therapy.html'),
-    os.path.join('products-html-pages', 'porepure-vacuum-blackhead-remover-with-led-screen-5-levels.html'),
-    os.path.join('products-html-pages', 'portable-scalp-massage-comb-with-precision-liquid-hair-oil-applicator.html'),
-    os.path.join('products-html-pages', 'dermasonic-ultrasonic-skin-scrubber-deep-pore-spatula-with-ionic-care.html'),
-    os.path.join('products-html-pages', 'bionic-finger-shiatsu-neck-shoulder-kneading-massager-with-heat.html'),
-    os.path.join('products-html-pages', 'propercuss-9-speed-deep-tissue-fascia-massage-gun-with-lcd-touchscreen.html'),
-    os.path.join('products-html-pages', 'thermodesk-smart-heated-beverage-coaster-mug-warmer-with-3-temps.html'),
-    os.path.join('products-html-pages', 'titaniumshield-foldable-car-windshield-sun-shade-umbrella-upf-50.html'),
-    os.path.join('products-html-pages', 'nutriblend-6-blade-portable-usb-smoothie-maker-fruit-juicer-cup.html'),
-    os.path.join('products-html-pages', 'duocup-portable-double-cup-blender-travel-smoothie-maker-with-2-bottles.html'),
-    os.path.join('products-html-pages', 'freshpress-wireless-automatic-citrus-juicer-orange-extractor-with-usb-charge.html'),
-    os.path.join('products-html-pages', 'turboclean-pro-cordless-handheld-car-vacuum-cleaner-9000pa-cyclone-suction.html'),
-    os.path.join('products-html-pages', 'provac-2-in-1-wireless-car-vacuum-cleaner-air-duster-brushless-motor.html'),
-    os.path.join('products-html-pages', 'r36s-retro-handheld-game-console-3-5-ips-screen-64gb-with-15000-classic-games.html')
+    os.path.join('products', '3-in-1-fast-charging-dock-for-phone-airpods-apple-watch-stand.html'),
+    os.path.join('products', 'portable-bladeless-neck-fan-with-digital-display-rechargeable-battery.html'),
+    os.path.join('products', '3-in-1-portable-air-cooler-fan-with-humidifier-led-night-light.html'),
+    os.path.join('products', 'mini-usb-rechargeable-handheld-and-desktop-fan-with-3-speeds.html'),
+    os.path.join('products', 'portable-bladeless-neck-fan-with-digital-display-and-5-speeds.html'),
+    os.path.join('products', '3d-double-sided-silicone-facial-cleansing-brush.html'),
+    os.path.join('products', '5-in-1-ems-skin-tightening-massager-with-led-light-therapy.html'),
+    os.path.join('products', 'porepure-vacuum-blackhead-remover-with-led-screen-5-levels.html'),
+    os.path.join('products', 'portable-scalp-massage-comb-with-precision-liquid-hair-oil-applicator.html'),
+    os.path.join('products', 'dermasonic-ultrasonic-skin-scrubber-deep-pore-spatula-with-ionic-care.html'),
+    os.path.join('products', 'bionic-finger-shiatsu-neck-shoulder-kneading-massager-with-heat.html'),
+    os.path.join('products', 'propercuss-9-speed-deep-tissue-fascia-massage-gun-with-lcd-touchscreen.html'),
+    os.path.join('products', 'thermodesk-smart-heated-beverage-coaster-mug-warmer-with-3-temps.html'),
+    os.path.join('products', 'titaniumshield-foldable-car-windshield-sun-shade-umbrella-upf-50.html'),
+    os.path.join('products', 'nutriblend-6-blade-portable-usb-smoothie-maker-fruit-juicer-cup.html'),
+    os.path.join('products', 'duocup-portable-double-cup-blender-travel-smoothie-maker-with-2-bottles.html'),
+    os.path.join('products', 'freshpress-wireless-automatic-citrus-juicer-orange-extractor-with-usb-charge.html'),
+    os.path.join('products', 'turboclean-pro-cordless-handheld-car-vacuum-cleaner-9000pa-cyclone-suction.html'),
+    os.path.join('products', 'provac-2-in-1-wireless-car-vacuum-cleaner-air-duster-brushless-motor.html'),
+    os.path.join('products', 'r36s-retro-handheld-game-console-3-5-ips-screen-64gb-with-15000-classic-games.html')
 ]
 
 FORBIDDEN_PAGE_PATTERNS = [
@@ -216,12 +216,12 @@ def test_4_number_alignment_and_callout_matching():
     res = TestResult("4. Red Box Numbers vs HTML Workstation Cards 1:1 Matching")
     
     pages_to_check = [
-        (os.path.join('main-html-pages', 'home.html'), 9, ['Hero 1', 'Hero 2', 'Trust Pillars', 'Categories', 'New Arrivals', 'Mid Banners', 'Trending', 'Testimonials', 'SEO']),
-        (os.path.join('main-html-pages', 'catalog.html'), 6, ['[1]', '[2]', '[3]', '[4]', '[5]', '[SEO]']),
-        (os.path.join('main-html-pages', 'contact-us.html'), 7, ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[SEO]']),
-        (os.path.join('main-html-pages', 'blogs-and-articles.html'), 6, ['[1]', '[2]', '[3]', '[4]', '[5]', '[SEO]']),
-        (os.path.join('main-html-pages', 'header.html'), 6, ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]']),
-        (os.path.join('main-html-pages', 'footer.html'), 6, ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]'])
+        (os.path.join('main', 'home.html'), 9, ['Hero 1', 'Hero 2', 'Trust Pillars', 'Categories', 'New Arrivals', 'Mid Banners', 'Trending', 'Testimonials', 'SEO']),
+        (os.path.join('main', 'catalog.html'), 6, ['[1]', '[2]', '[3]', '[4]', '[5]', '[SEO]']),
+        (os.path.join('main', 'contact-us.html'), 7, ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[SEO]']),
+        (os.path.join('main', 'blogs-and-articles.html'), 6, ['[1]', '[2]', '[3]', '[4]', '[5]', '[SEO]']),
+        (os.path.join('main', 'header.html'), 6, ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]']),
+        (os.path.join('main', 'footer.html'), 6, ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]'])
     ]
 
     for filename, expected_cards_count, expected_badges in pages_to_check:
@@ -255,7 +255,7 @@ def test_4_number_alignment_and_callout_matching():
     return res
 
 def get_workstation_pages():
-    index_rel = os.path.join('main-html-pages', 'index.html')
+    index_rel = os.path.join('main', 'index.html')
     excluded = {index_rel, 'all-pages.html'} | set(POLICY_UI_PAGES)
     return [p for p in REQUIRED_PAGES if p not in excluded]
 
@@ -343,11 +343,11 @@ def test_6_copywriting_and_saudi_value_props():
 
 def test_7_hub_and_inter_page_navigation():
     res = TestResult("7. Hub & Inter-Page Navigation Symmetry + All Pages Links")
-    index_rel = os.path.join('main-html-pages', 'index.html')
+    index_rel = os.path.join('main', 'index.html')
     index_path = os.path.join(PAGES_DIR, index_rel)
     all_pages_path = os.path.join(PAGES_DIR, 'all-pages.html')
     if not os.path.isfile(index_path):
-        res.fail("main-html-pages/index.html not found")
+        res.fail("main/index.html not found")
         return res
     if not os.path.isfile(all_pages_path):
         res.fail("all-pages.html not found")
@@ -359,30 +359,30 @@ def test_7_hub_and_inter_page_navigation():
         all_pages_html = f.read()
 
     if 'href="../all-pages.html"' not in index_html:
-        res.fail("main-html-pages/index.html missing All Pages button (href=\"../all-pages.html\")")
+        res.fail("main/index.html missing All Pages button (href=\"../all-pages.html\")")
     else:
-        res.pass_msg("main-html-pages/index.html has All Pages button (../all-pages.html)")
+        res.pass_msg("main/index.html has All Pages button (../all-pages.html)")
 
-    if 'href="main-html-pages/index.html"' not in all_pages_html:
-        res.fail("all-pages.html missing link back to main-html-pages/index.html")
+    if 'href="main/index.html"' not in all_pages_html:
+        res.fail("all-pages.html missing link back to main/index.html")
     else:
-        res.pass_msg("all-pages.html has link to main-html-pages/index.html")
+        res.pass_msg("all-pages.html has link to main/index.html")
 
     for p in get_workstation_pages() + POLICY_UI_PAGES:
         p_posix = p.replace(os.sep, '/')
-        if p_posix.startswith('main-html-pages/'):
-            expected_href_in_index = p_posix.replace('main-html-pages/', '', 1)
+        if p_posix.startswith('main/'):
+            expected_href_in_index = p_posix.replace('main/', '', 1)
             expected_back_link = 'index.html'
         else:
             expected_href_in_index = '../' + p_posix
-            expected_back_link = '../main-html-pages/index.html'
+            expected_back_link = '../main/index.html'
 
         wp_path = os.path.join(PAGES_DIR, p)
         with open(wp_path, 'r', encoding='utf-8') as f:
             wp_html = f.read()
 
         if f'href="{expected_href_in_index}"' not in index_html:
-            res.fail(f"main-html-pages/index.html does not link to {expected_href_in_index}")
+            res.fail(f"main/index.html does not link to {expected_href_in_index}")
         elif f'href="{expected_back_link}"' not in wp_html:
             res.fail(f"{p_posix} missing back link to {expected_back_link}")
         elif 'href="../all-pages.html"' not in wp_html:
