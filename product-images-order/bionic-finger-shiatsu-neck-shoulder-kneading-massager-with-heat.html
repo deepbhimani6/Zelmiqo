@@ -24,59 +24,72 @@
       color: var(--text);
       line-height: 1.5;
     }
-    header {
+    header.top-header {
       background: var(--navy);
       color: #fff;
-      padding: 18px 28px;
-      border-bottom: 3px solid var(--gold);
+      padding: 14px 24px;
       display: flex;
-      flex-wrap: wrap;
       justify-content: space-between;
       align-items: center;
-      gap: 16px;
       position: sticky;
       top: 0;
-      z-index: 50;
-      box-shadow: 0 4px 14px rgba(0,0,0,0.15);
+      z-index: 100;
+      border-bottom: 2px solid var(--gold);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+      gap: 16px;
+      flex-wrap: wrap;
     }
-    .header-left h1 {
+    .brand-title {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .brand-title h1 {
       font-size: 20px;
-      font-weight: 800;
+      font-weight: 700;
       color: #fff;
+      letter-spacing: 0.4px;
     }
-    .header-left .subtitle {
-      font-size: 13px;
-      color: var(--gold);
-      margin-top: 3px;
-      font-weight: 600;
+    .brand-title .badge {
+      background: var(--gold);
+      color: var(--navy);
+      font-size: 11px;
+      font-weight: 800;
+      padding: 3px 10px;
+      border-radius: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
     }
     .header-actions {
       display: flex;
+      align-items: center;
       gap: 10px;
       flex-wrap: wrap;
-      align-items: center;
     }
-    .btn-gold {
-      background: var(--gold);
-      color: var(--navy);
-      padding: 8px 16px;
+    .hub-link-btn {
+      background: #1e293b;
+      color: var(--gold);
+      border: 1px solid var(--gold);
+      padding: 6px 14px;
       border-radius: 6px;
-      font-size: 13px;
-      font-weight: 800;
+      font-size: 12px;
+      font-weight: 700;
       text-decoration: none;
       display: inline-flex;
       align-items: center;
       gap: 6px;
+      transition: all 0.2s;
+      white-space: nowrap;
     }
-    .btn-outline {
-      background: rgba(255,255,255,0.08);
-      color: #fff;
-      border: 1px solid rgba(255,255,255,0.25);
-      padding: 8px 14px;
-      border-radius: 6px;
-      font-size: 12px;
-      font-weight: 600;
-      text-decoration: none;
+    .hub-link-btn:hover,
+    .hub-link-btn.live-btn {
+      background: var(--gold);
+      color: var(--navy);
+    }
+    .hub-link-btn.live-btn:hover {
+      background: #e0bd52;
+      border-color: #e0bd52;
     }
     .container {
       max-width: 1280px;
@@ -286,15 +299,16 @@
   </style>
 </head>
 <body>
-  <header>
-    <div class="header-left">
+  <header class="top-header">
+    <div class="brand-title">
       <h1>Bionic Finger Shiatsu Neck &amp; Shoulder Kneading Massager with Heat</h1>
-      <div class="subtitle">Live Site Image Order List &amp; Product Detail Red-Box Section Placement</div>
+      <span class="badge">Live Image Order &amp; Section Placement</span>
     </div>
     <div class="header-actions">
-      <a href="index.html" class="btn-outline">← All 20 Products</a>
-      <a href="../new-content-html-pages/products/bionic-finger-shiatsu-neck-shoulder-kneading-massager-with-heat.html" class="btn-outline">Content Edit Page →</a>
-      <a href="https://zelmiqo.com/products/bionic-finger-shiatsu-neck-shoulder-kneading-massager-with-heat" target="_blank" rel="noopener noreferrer" class="btn-gold">Live Site Page ↗</a>
+      <a href="../new-content-html-pages/all-pages.html" class="hub-link-btn">🔗 All Pages</a>
+      <a href="../new-content-html-pages/main/index.html" class="hub-link-btn">← Back to Master Hub</a>
+      <a href="../new-content-html-pages/products/bionic-finger-shiatsu-neck-shoulder-kneading-massager-with-heat.html" class="hub-link-btn">Content Edit Page →</a>
+      <a href="https://zelmiqo.com/products/bionic-finger-shiatsu-neck-shoulder-kneading-massager-with-heat" target="_blank" rel="noopener noreferrer" class="hub-link-btn live-btn">Live Site Page ↗</a>
     </div>
   </header>
 
