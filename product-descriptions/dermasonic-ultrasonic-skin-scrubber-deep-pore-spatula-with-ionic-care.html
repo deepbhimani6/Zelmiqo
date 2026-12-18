@@ -168,27 +168,34 @@
       padding: 22px;
     }
     .preview-pane h2 {
-      font-size: 20px;
+      font-size: 19px;
       color: var(--navy);
-      margin-bottom: 10px;
-    }
-    .preview-pane h3 {
-      font-size: 16px;
-      color: var(--navy);
-      margin: 22px 0 8px;
+      margin: 22px 0 10px;
       padding-top: 14px;
       border-top: 1px solid var(--border);
+    }
+    .preview-pane .block-content > h2:first-child {
+      margin-top: 0;
+      padding-top: 0;
+      border-top: none;
+    }
+    .preview-pane h3 {
+      font-size: 15px;
+      color: var(--navy);
+      margin: 14px 0 6px;
     }
     .preview-pane p {
       font-size: 14px;
       color: var(--text);
       margin-bottom: 10px;
     }
-    .preview-pane ul {
+    .preview-pane ul,
+    .preview-pane ol {
       margin: 8px 0 14px 20px;
       font-size: 14px;
     }
-    .preview-pane [dir="rtl"] ul {
+    .preview-pane [dir="rtl"] ul,
+    .preview-pane [dir="rtl"] ol {
       margin: 8px 20px 14px 0;
     }
     .preview-pane li {
@@ -197,8 +204,10 @@
     .preview-pane img {
       display: block;
       max-width: 100%;
+      height: auto;
       border: 1px solid var(--border);
       border-radius: 10px;
+      margin: 12px 0;
       box-shadow: 0 2px 8px rgba(0,0,0,0.06);
     }
     details.raw-html-box {
@@ -243,8 +252,8 @@
 
   <div class="container">
     <div class="meta-strip">
-      <div><strong>Pasteable HTML Format:</strong> Ready for FatherShops Product Description (English LTR &amp; Arabic RTL)</div>
-      <div><strong>Description Images Embedded:</strong> 4 images mapped to exact headings</div>
+      <div><strong>Pasteable HTML Format:</strong> <code>&lt;div class="block-content"&gt;</code> (FatherShops Ready • English LTR &amp; Arabic RTL)</div>
+      <div><strong>Description Images Embedded:</strong> 0 images (CDN URLs in Copy HTML)</div>
       <div><strong>Store Standards:</strong> 7–8 Days Delivery • Mada / Apple Pay / Visa / Mastercard • 7-Day Golden Guarantee</div>
     </div>
 
@@ -255,32 +264,102 @@
           <button class="copy-html-btn" onclick="copyCode('raw-en', this)">📋 Copy English HTML</button>
         </div>
         <div class="preview-pane">
-<div class="zelmiqo-product-description" dir="ltr">
-<h2>Salon-Level Ultrasonic Pore Cleansing &amp; Serum Absorption at Home</h2><p>Blackheads, clogged pores, and dull skin texture don’t require expensive clinic visits. The <strong>Zelmiqo Dermasonic Ultrasonic Skin Scrubber</strong> uses high-frequency ultrasonic vibrations and ionic technology to gently lift impurities out of pores and help your serums absorb deeper.</p>
-  <h3>4 Smart Skincare Modes in One Sleek Spatula</h3>
-  <p>One handheld device guides your entire facial routine from deep exfoliation to firming care.</p><ul><li><strong>Ultrasonic Cleansing:</strong> High-frequency micro-vibrations atomize water on damp skin to loosen blackheads, whiteheads, and excess oil.</li><li><strong>Ion+ Deep Export:</strong> Draws out stubborn impurities and makeup buildup trapped deep inside pores.</li><li><strong>Ion− Nutrient Infusion:</strong> Helps serums, vitamin C, and sheet-mask essence penetrate more effectively.</li><li><strong>EMS Gentle Lifting:</strong> Micro-current pulses tone facial contours for a fresher, firmer look.</li></ul>
-  <h3>Medical-Grade Stainless Steel Blade — Gentle on Skin</h3>
-  <p>Precision-curved to follow the bridge of your nose, chin, and cheeks without tugging or bruising.</p><ul><li><strong>3D Curved Spatula Tip:</strong> Adapts smoothly to hard-to-reach T-zone crevices where blackheads gather.</li><li><strong>Hypoallergenic Stainless Steel:</strong> Rust-resistant, easy to sanitize with alcohol or warm water after every session.</li><li><strong>Pain-Free Extraction:</strong> Replaces harsh squeezing with gentle ultrasonic water-mist exfoliation.</li></ul>
-  <h3>Cordless, Lightweight &amp; USB-Rechargeable</h3>
-  <p>Built for effortless 5-minute sessions at your vanity or while traveling.</p><ul><li><strong>One-Button Mode Switching:</strong> Clear LED mode indicators show your active setting at a glance.</li><li><strong>Protective Dust Cap:</strong> Keeps the stainless steel blade clean inside your drawer or travel pouch.</li><li><strong>Long-Lasting Rechargeable Battery:</strong> Charges quickly via USB so it’s always ready for weekly spa nights.</li></ul>
-  <h3>How to Get Best Results in 3 Minutes</h3>
-  <p>Remember the golden rule of ultrasonic spatulas: always keep your skin wet during cleansing mode.</p><ul><li><strong>Step 1 — Keep Skin Damp:</strong> Wash with warm water or apply toner/steam so ultrasonic waves glide smoothly.</li><li><strong>Step 2 — Glide at 45°:</strong> Hold the spatula angled downward and glide slowly across nose, chin, and forehead (2–3 times weekly).</li><li><strong>Step 3 — Lock In Hydration:</strong> Flip the blade flat, apply your serum, and switch to Ion− mode for deeper absorption.</li></ul>
-<p><strong>Reveal clearer, smoother skin from home with Zelmiqo.</strong> Enjoy <strong>7–8 days</strong> delivery across Saudi Arabia, pay securely using <strong>Mada, Apple Pay, Visa, or Mastercard</strong>, and stay protected with our <strong>7-Day Golden Guarantee</strong> and <strong>1-Year Hardware Warranty</strong>. Need support? Email <a href="mailto:zelmiqo@gmail.com">zelmiqo@gmail.com</a> or reach us at <strong>+916359268709</strong>.</p>
+<div class="block-content">
+  <h2>✨ Salon-Level Ultrasonic Pore Cleansing &amp; Serum Absorption at Home</h2>
+  <p>Blackheads, clogged pores, and dull skin texture don’t require expensive clinic visits. The <strong>Zelmiqo Dermasonic Ultrasonic Skin Scrubber</strong> uses high-frequency ultrasonic vibrations and ionic technology to gently lift impurities out of pores and help your favorite serums absorb deeper—right from your vanity.</p>
+
+  <h2>💆 Multi-Mode Facial Care in One Sleek Spatula</h2>
+  <p>One handheld device guides your entire facial routine from deep exfoliation to firming care:</p>
+  <ul>
+    <li><strong>✔ Ultrasonic Cleansing Mode:</strong> High-frequency micro-vibrations atomize water on damp skin to loosen blackheads, whiteheads, and excess sebum without squeezing.</li>
+    <li><strong>✔ Ion+ Deep Extraction:</strong> Positive ions attract trapped dirt, oil, and makeup residue from deep inside pores.</li>
+    <li><strong>✔ Ion- Nutrient Infusion:</strong> Negative ions help push vitamin C, hyaluronic acid, and moisturizers deeper into the skin barrier.</li>
+    <li><strong>✔ EMS Lifting Pulse:</strong> Gentle micro-currents stimulate facial contours for a firmer, refreshed morning glow.</li>
+  </ul>
+
+  <h3>🎯 3D Curved Stainless Steel Blade</h3>
+  <p>Precision-curved to follow the bridge of your nose, chin, and cheeks without tugging or bruising. The hypoallergenic medical-grade stainless steel tip glides smoothly over hard-to-reach T-zone crevices and wipes clean in seconds.</p>
+
+  <h2>💡 Why You'll Love It</h2>
+  <ul>
+    <li><strong>✨ Visible Glow in 5 Minutes:</strong> Leaves skin noticeably smoother and cleaner after a single session.</li>
+    <li><strong>💧 Gentle &amp; Non-Irritating:</strong> Replaces harsh physical scrubs and painful pore strips.</li>
+    <li><strong>👜 Travel-Ready Slim Body:</strong> Ultra-lightweight cordless design with a protective dust cap for your vanity or handbag.</li>
+    <li><strong>🔘 One-Button Control:</strong> Clear LED mode indicators let you switch settings effortlessly.</li>
+  </ul>
+
+  <h2>🔋 Product Specifications</h2>
+  <ul>
+    <li><strong>Technology:</strong> High-frequency ultrasonic vibration + Ion+ / Ion- + EMS micro-current</li>
+    <li><strong>Spatula Material:</strong> Hypoallergenic medical-grade stainless steel</li>
+    <li><strong>Power Supply:</strong> Built-in USB rechargeable lithium battery</li>
+    <li><strong>Control:</strong> Single-button cycle with LED mode indicators</li>
+    <li><strong>Design:</strong> Ergonomic slim handheld body with protective blade cap</li>
+  </ul>
+
+  <h2>📦 What's Included</h2>
+  <ul>
+    <li>1 × Zelmiqo Dermasonic Ultrasonic Skin Scrubber</li>
+    <li>1 × Protective Spatula Dust Cap</li>
+    <li>1 × USB Charging Cable</li>
+    <li>1 × User Manual</li>
+  </ul>
+
+  <h2>⚠️ Important Usage Information</h2>
+  <p>Always keep your skin wet with warm water, facial mist, or toner during Ultrasonic Cleansing mode so the waves atomize smoothly—never glide the blade over dry skin. Use 2–3 times per week for 5 minutes per session, and wipe the stainless steel tip with a soft damp cloth after use.</p>
+
+  <h2>✨ Elevate Your Daily Skincare Routine with Zelmiqo</h2>
+  <p>Order today with fast <strong>7–8 days</strong> delivery across Saudi Arabia. Pay securely using <strong>Mada, Apple Pay, Visa, or Mastercard</strong>. Every order is backed by our <strong>7-Day Golden Guarantee</strong> and <strong>1-Year Hardware Warranty</strong>. Need assistance? Contact us anytime at <strong>zelmiqo@gmail.com</strong> or <strong>+916359268709</strong>.</p>
 </div>
         </div>
         <details class="raw-html-box">
           <summary>View / Inspect Raw Pasteable English HTML</summary>
-          <pre id="raw-en">&lt;div class=&quot;zelmiqo-product-description&quot; dir=&quot;ltr&quot;&gt;
-&lt;h2&gt;Salon-Level Ultrasonic Pore Cleansing &amp;amp; Serum Absorption at Home&lt;/h2&gt;&lt;p&gt;Blackheads, clogged pores, and dull skin texture don’t require expensive clinic visits. The &lt;strong&gt;Zelmiqo Dermasonic Ultrasonic Skin Scrubber&lt;/strong&gt; uses high-frequency ultrasonic vibrations and ionic technology to gently lift impurities out of pores and help your serums absorb deeper.&lt;/p&gt;
-  &lt;h3&gt;4 Smart Skincare Modes in One Sleek Spatula&lt;/h3&gt;
-  &lt;p&gt;One handheld device guides your entire facial routine from deep exfoliation to firming care.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Ultrasonic Cleansing:&lt;/strong&gt; High-frequency micro-vibrations atomize water on damp skin to loosen blackheads, whiteheads, and excess oil.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Ion+ Deep Export:&lt;/strong&gt; Draws out stubborn impurities and makeup buildup trapped deep inside pores.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Ion− Nutrient Infusion:&lt;/strong&gt; Helps serums, vitamin C, and sheet-mask essence penetrate more effectively.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;EMS Gentle Lifting:&lt;/strong&gt; Micro-current pulses tone facial contours for a fresher, firmer look.&lt;/li&gt;&lt;/ul&gt;
-  &lt;h3&gt;Medical-Grade Stainless Steel Blade — Gentle on Skin&lt;/h3&gt;
-  &lt;p&gt;Precision-curved to follow the bridge of your nose, chin, and cheeks without tugging or bruising.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;3D Curved Spatula Tip:&lt;/strong&gt; Adapts smoothly to hard-to-reach T-zone crevices where blackheads gather.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Hypoallergenic Stainless Steel:&lt;/strong&gt; Rust-resistant, easy to sanitize with alcohol or warm water after every session.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Pain-Free Extraction:&lt;/strong&gt; Replaces harsh squeezing with gentle ultrasonic water-mist exfoliation.&lt;/li&gt;&lt;/ul&gt;
-  &lt;h3&gt;Cordless, Lightweight &amp;amp; USB-Rechargeable&lt;/h3&gt;
-  &lt;p&gt;Built for effortless 5-minute sessions at your vanity or while traveling.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;One-Button Mode Switching:&lt;/strong&gt; Clear LED mode indicators show your active setting at a glance.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Protective Dust Cap:&lt;/strong&gt; Keeps the stainless steel blade clean inside your drawer or travel pouch.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Long-Lasting Rechargeable Battery:&lt;/strong&gt; Charges quickly via USB so it’s always ready for weekly spa nights.&lt;/li&gt;&lt;/ul&gt;
-  &lt;h3&gt;How to Get Best Results in 3 Minutes&lt;/h3&gt;
-  &lt;p&gt;Remember the golden rule of ultrasonic spatulas: always keep your skin wet during cleansing mode.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Step 1 — Keep Skin Damp:&lt;/strong&gt; Wash with warm water or apply toner/steam so ultrasonic waves glide smoothly.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Step 2 — Glide at 45°:&lt;/strong&gt; Hold the spatula angled downward and glide slowly across nose, chin, and forehead (2–3 times weekly).&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Step 3 — Lock In Hydration:&lt;/strong&gt; Flip the blade flat, apply your serum, and switch to Ion− mode for deeper absorption.&lt;/li&gt;&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Reveal clearer, smoother skin from home with Zelmiqo.&lt;/strong&gt; Enjoy &lt;strong&gt;7–8 days&lt;/strong&gt; delivery across Saudi Arabia, pay securely using &lt;strong&gt;Mada, Apple Pay, Visa, or Mastercard&lt;/strong&gt;, and stay protected with our &lt;strong&gt;7-Day Golden Guarantee&lt;/strong&gt; and &lt;strong&gt;1-Year Hardware Warranty&lt;/strong&gt;. Need support? Email &lt;a href=&quot;mailto:zelmiqo@gmail.com&quot;&gt;zelmiqo@gmail.com&lt;/a&gt; or reach us at &lt;strong&gt;+916359268709&lt;/strong&gt;.&lt;/p&gt;
+          <pre id="raw-en">&lt;div class=&quot;block-content&quot;&gt;
+  &lt;h2&gt;✨ Salon-Level Ultrasonic Pore Cleansing &amp;amp; Serum Absorption at Home&lt;/h2&gt;
+  &lt;p&gt;Blackheads, clogged pores, and dull skin texture don’t require expensive clinic visits. The &lt;strong&gt;Zelmiqo Dermasonic Ultrasonic Skin Scrubber&lt;/strong&gt; uses high-frequency ultrasonic vibrations and ionic technology to gently lift impurities out of pores and help your favorite serums absorb deeper—right from your vanity.&lt;/p&gt;
+
+  &lt;h2&gt;💆 Multi-Mode Facial Care in One Sleek Spatula&lt;/h2&gt;
+  &lt;p&gt;One handheld device guides your entire facial routine from deep exfoliation to firming care:&lt;/p&gt;
+  &lt;ul&gt;
+    &lt;li&gt;&lt;strong&gt;✔ Ultrasonic Cleansing Mode:&lt;/strong&gt; High-frequency micro-vibrations atomize water on damp skin to loosen blackheads, whiteheads, and excess sebum without squeezing.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;✔ Ion+ Deep Extraction:&lt;/strong&gt; Positive ions attract trapped dirt, oil, and makeup residue from deep inside pores.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;✔ Ion- Nutrient Infusion:&lt;/strong&gt; Negative ions help push vitamin C, hyaluronic acid, and moisturizers deeper into the skin barrier.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;✔ EMS Lifting Pulse:&lt;/strong&gt; Gentle micro-currents stimulate facial contours for a firmer, refreshed morning glow.&lt;/li&gt;
+  &lt;/ul&gt;
+
+  &lt;h3&gt;🎯 3D Curved Stainless Steel Blade&lt;/h3&gt;
+  &lt;p&gt;Precision-curved to follow the bridge of your nose, chin, and cheeks without tugging or bruising. The hypoallergenic medical-grade stainless steel tip glides smoothly over hard-to-reach T-zone crevices and wipes clean in seconds.&lt;/p&gt;
+
+  &lt;h2&gt;💡 Why You&#x27;ll Love It&lt;/h2&gt;
+  &lt;ul&gt;
+    &lt;li&gt;&lt;strong&gt;✨ Visible Glow in 5 Minutes:&lt;/strong&gt; Leaves skin noticeably smoother and cleaner after a single session.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;💧 Gentle &amp;amp; Non-Irritating:&lt;/strong&gt; Replaces harsh physical scrubs and painful pore strips.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;👜 Travel-Ready Slim Body:&lt;/strong&gt; Ultra-lightweight cordless design with a protective dust cap for your vanity or handbag.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;🔘 One-Button Control:&lt;/strong&gt; Clear LED mode indicators let you switch settings effortlessly.&lt;/li&gt;
+  &lt;/ul&gt;
+
+  &lt;h2&gt;🔋 Product Specifications&lt;/h2&gt;
+  &lt;ul&gt;
+    &lt;li&gt;&lt;strong&gt;Technology:&lt;/strong&gt; High-frequency ultrasonic vibration + Ion+ / Ion- + EMS micro-current&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Spatula Material:&lt;/strong&gt; Hypoallergenic medical-grade stainless steel&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Power Supply:&lt;/strong&gt; Built-in USB rechargeable lithium battery&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Control:&lt;/strong&gt; Single-button cycle with LED mode indicators&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Design:&lt;/strong&gt; Ergonomic slim handheld body with protective blade cap&lt;/li&gt;
+  &lt;/ul&gt;
+
+  &lt;h2&gt;📦 What&#x27;s Included&lt;/h2&gt;
+  &lt;ul&gt;
+    &lt;li&gt;1 × Zelmiqo Dermasonic Ultrasonic Skin Scrubber&lt;/li&gt;
+    &lt;li&gt;1 × Protective Spatula Dust Cap&lt;/li&gt;
+    &lt;li&gt;1 × USB Charging Cable&lt;/li&gt;
+    &lt;li&gt;1 × User Manual&lt;/li&gt;
+  &lt;/ul&gt;
+
+  &lt;h2&gt;⚠️ Important Usage Information&lt;/h2&gt;
+  &lt;p&gt;Always keep your skin wet with warm water, facial mist, or toner during Ultrasonic Cleansing mode so the waves atomize smoothly—never glide the blade over dry skin. Use 2–3 times per week for 5 minutes per session, and wipe the stainless steel tip with a soft damp cloth after use.&lt;/p&gt;
+
+  &lt;h2&gt;✨ Elevate Your Daily Skincare Routine with Zelmiqo&lt;/h2&gt;
+  &lt;p&gt;Order today with fast &lt;strong&gt;7–8 days&lt;/strong&gt; delivery across Saudi Arabia. Pay securely using &lt;strong&gt;Mada, Apple Pay, Visa, or Mastercard&lt;/strong&gt;. Every order is backed by our &lt;strong&gt;7-Day Golden Guarantee&lt;/strong&gt; and &lt;strong&gt;1-Year Hardware Warranty&lt;/strong&gt;. Need assistance? Contact us anytime at &lt;strong&gt;zelmiqo@gmail.com&lt;/strong&gt; or &lt;strong&gt;+916359268709&lt;/strong&gt;.&lt;/p&gt;
 &lt;/div&gt;</pre>
         </details>
       </div>
@@ -291,32 +370,102 @@
           <button class="copy-html-btn" onclick="copyCode('raw-ar', this)">📋 Copy Arabic HTML</button>
         </div>
         <div class="preview-pane">
-<div class="zelmiqo-product-description" dir="rtl" style="text-align:right;">
-<h2>تنظيف المسام بالموجات فوق الصوتية وامتصاص أعمق للسيروم في منزلك</h2><p>تخلص من الرؤوس السوداء، وانسداد المسام، وبهتان البشرة بدون تكاليف العيادات المتكررة. <strong>جهاز تنظيف البشرة بالموجات فوق الصوتية والأيونات من Zelmiqo</strong> يستخدم اهتزازات عالية التردد وتقنية الأيونات لإزالة الشوائب بلطف ومساعدة بشرتك على امتصاص السيروم والكريمات بفعالية مضاعفة.</p>
-  <h3>4 أوضاع ذكية للعناية المتكاملة بالبشرة في جهاز واحد</h3>
-  <p>جهاز واحد متكامل يغطي كل خطوات روتين بشرتك من التقشير العميق وحتى الشد والترطيب.</p><ul><li><strong>تنظيف بالموجات فوق الصوتية:</strong> اهتزازات دقيقة تفتت الدهون والرؤوس السوداء وتخرجها من المسام المبللة بلطف.</li><li><strong>وضع الأيونات الموجبة (Ion+):</strong> يسحب الشوائب العميقة وبقايا المكياج العالقة داخل المسام.</li><li><strong>وضع الأيونات السالبة (Ion−):</strong> يعزز امتصاص السيروم، وفيتامين C، وكريمات الترطيب داخل البشرة.</li><li><strong>تقنية EMS للشد اللطيف:</strong> نبضات دقيقة تساعد على تنشيط البشرة ومنحها مظهراً أكثر حيوية وتماسكاً.</li></ul>
-  <h3>شفرة ستانلس ستيل طبية آمنة ولطيفة على البشرة</h3>
-  <p>مصممة بانحناءة دقيقة تلامس محيط الأنف والذقن والوجنتين بسلاسة بدون شد أو إحمرار مزعج.</p><ul><li><strong>رأس منحني ثلاثي الأبعاد:</strong> يصل بسهولة لزوايا الأنف ومنطقة T التي تتجمع فيها الرؤوس السوداء.</li><li><strong>ستانلس ستيل مقاوم للصدأ:</strong> مضاد للحساسية وسهل التعقيم بالماء الدافئ أو الكحول بعد كل جلسة.</li><li><strong>تنظيف بدون ألم:</strong> بديل لطيف وفعّال عن الضغط اليدوي القاسي على البشرة.</li></ul>
-  <h3>لاسلكي، خفيف الوزن، وقابل للشحن عبر USB</h3>
-  <p>مصمم لجلسات سريعة ومريحة لمدة 5 دقائق أمام المرآة في البيت أو أثناء السفر.</p><ul><li><strong>تحكم بضغطة زر واحدة:</strong> مؤشرات LED واضحة تعرض الوضع النشط بوضوح تام.</li><li><strong>غطاء حماية للرأس:</strong> يحفظ الشفرة المعدنية نظيفة داخل الدرج أو شنطة السفر.</li><li><strong>بطارية قابلة للشحن:</strong> تُشحن بسهولة عبر كيبل USB لتكون جاهزة دائماً لروتينك الأسبوعي.</li></ul>
-  <h3>كيف تحصل على أفضل نتيجة خلال 3 دقائق</h3>
-  <p>القاعدة الذهبية لاستخدام جهاز الموجات فوق الصوتية هي إبقاء البشرة رطبة دائماً أثناء وضع التنظيف.</p><ul><li><strong>الخطوة 1 — ترطيب البشرة:</strong> اغسل وجهك بماء دافئ أو رش تونر لتسهيل انزلاق الموجات فوق الصوتية.</li><li><strong>الخطوة 2 — التمرير بزاوية 45 درجة:</strong> مرّر الشفرة ببطء على الأنف والذقن والجبهة (مرتين إلى ثلاث أسبوعياً).</li><li><strong>الخطوة 3 — تثبيت السيروم:</strong> ضع السيروم المفضل لديك واستخدم وضع Ion− بظهر الشفرة لامتصاص أعمق.</li></ul>
-<p><strong>اكشف عن بشرة أنقى وأكثر نضارة من منزلك مع Zelmiqo.</strong> اطلب الآن مع توصيل خلال <strong>7–8 أيام</strong> لكافة مدن المملكة، ودفع آمن عبر <strong>مدى، أبل باي، فيزا أو ماستركارد</strong>، مشمول بـ <strong>الضمان الذهبي لمدة 7 أيام</strong> و<strong>ضمان تشغيل لمدة سنة</strong>. للتواصل: <a href="mailto:zelmiqo@gmail.com">zelmiqo@gmail.com</a> أو <strong>+916359268709</strong>.</p>
+<div class="block-content" dir="rtl" style="text-align:right;">
+  <h2>✨ تنظيف عميق للمسام بالموجات فوق الصوتية وامتصاص مثالي للسيروم في منزلك</h2>
+  <p>الرؤوس السوداء والمسام المسدودة وبشرة الوجه الباهتة ما عادت تحتاج زيارات مكلفة للعيادات. جهاز <strong>Zelmiqo Dermasonic لتقشير البشرة بالموجات فوق الصوتية</strong> يجمع بين الاهتزازات عالية التردد وتقنية الأيونات لرفع الشوائب بلطف ومساعدة البشرة على امتصاص السيروم بعمق وفعالية.</p>
+
+  <h2>💆 عناية متكاملة للوجه في جهاز واحد أنيق</h2>
+  <p>جهاز يدوي واحد يغطي كامل روتين العناية ببشرتك من التقشير العميق إلى الشد والترطيب:</p>
+  <ul>
+    <li><strong>✔ وضع التنظيف بالموجات فوق الصوتية:</strong> اهتزازات دقيقة تفكك الرؤوس السوداء والبيضاء والدهون الزائدة على البشرة الرطبة بدون عصر أو إحمرار.</li>
+    <li><strong>✔ تقنية الأيونات الموجبة (Ion+):</strong> تجذب الأوساخ وبقايا المكياج العالقة في أعماق المسام.</li>
+    <li><strong>✔ تقنية الأيونات السالبة (Ion-):</strong> تعزز تغلغل سيروم فيتامين سي والهيالورونيك والمرطبات داخل البشرة.</li>
+    <li><strong>✔ نبضات EMS للشد:</strong> تيارات دقيقة لطيفة تنشط ملامح الوجه وتمنحك إشراقة مشدودة ومنتعشة.</li>
+  </ul>
+
+  <h3>🎯 شفرة منحنية ثلاثية الأبعاد من الستانلس ستيل</h3>
+  <p>مصممة بدقة لتناسب جسر الأنف والذقن والخدين بسلاسة تامة دون شد أو كدمات. رأس الستانلس ستيل الطبي مضاد للحساسية وينساب بسهولة على منطقة الـ T-Zone مع سهولة تنظيفه خلال ثوانٍ.</p>
+
+  <h2>💡 لماذا ستحبينه؟</h2>
+  <ul>
+    <li><strong>✨ نضارة فورية خلال 5 دقائق:</strong> بشرة أنعم وأصفى بشكل ملحوظ من الجلسة الأولى.</li>
+    <li><strong>💧 لطيف وآمن على البشرة:</strong> بديل مثالي للمقشرات القاسية ولصقات الأنف المؤلمة.</li>
+    <li><strong>👜 تصميم نحيف مناسب للسفر:</strong> لاسلكي وخفيف الوزن مع غطاء حماية للشفرة.</li>
+    <li><strong>🔘 تشغيل بزر واحد:</strong> مؤشرات LED واضحة للتبديل بين الأوضاع بكل سهولة.</li>
+  </ul>
+
+  <h2>🔋 مواصفات المنتج</h2>
+  <ul>
+    <li><strong>التقنية:</strong> موجات فوق صوتية عالية التردد + أيونات موجبة/سالبة + نبضات EMS</li>
+    <li><strong>مادة الشفرة:</strong> ستانلس ستيل طبي مضاد للحساسية</li>
+    <li><strong>الطاقة:</strong> بطارية ليثيوم مدمجة قابلة لإعادة الشحن عبر USB</li>
+    <li><strong>التحكم:</strong> زر واحد مع مؤشرات LED للأوضاع</li>
+    <li><strong>التصميم:</strong> هيكل يدوي مريح مع غطاء حماية للرأس</li>
+  </ul>
+
+  <h2>📦 محتويات العلبة</h2>
+  <ul>
+    <li>1 × جهاز Zelmiqo Dermasonic لتقشير البشرة بالموجات فوق الصوتية</li>
+    <li>1 × غطاء حماية للشفرة</li>
+    <li>1 × كابل شحن USB</li>
+    <li>1 × دليل الاستخدام</li>
+  </ul>
+
+  <h2>⚠️ معلومات مهمة للاستخدام</h2>
+  <p>احرصي دائماً على إبقاء بشرتك رطبة بالماء الدافئ أو التونر أثناء وضع التنظيف بالموجات فوق الصوتية، ولا تمرري الشفرة على بشرة جافة أبداً. يُنصح باستخدامه 2–3 مرات أسبوعياً لمدة 5 دقائق، ومسح الشفرة بقطعة قماش ناعمة ورطبة بعد الانتهاء.</p>
+
+  <h2>✨ ارتقي بروتين عنايتك ببشرتك مع Zelmiqo</h2>
+  <p>اطلبي الآن مع توصيل موثوق خلال <strong>7–8 أيام</strong> لكافة مدن المملكة العربية السعودية. ادفعي بأمان عبر <strong>مدى، أبل باي، فيزا، أو ماستركارد</strong>. جميع الطلبات مشمولة بـ <strong>الضمان الذهبي لمدة 7 أيام</strong> و<strong>ضمان تشغيل لمدة سنة</strong>. للاستفسار تواصلي معنا عبر <strong>zelmiqo@gmail.com</strong> أو <strong>+916359268709</strong>.</p>
 </div>
         </div>
         <details class="raw-html-box">
           <summary>View / Inspect Raw Pasteable Arabic HTML</summary>
-          <pre id="raw-ar">&lt;div class=&quot;zelmiqo-product-description&quot; dir=&quot;rtl&quot; style=&quot;text-align:right;&quot;&gt;
-&lt;h2&gt;تنظيف المسام بالموجات فوق الصوتية وامتصاص أعمق للسيروم في منزلك&lt;/h2&gt;&lt;p&gt;تخلص من الرؤوس السوداء، وانسداد المسام، وبهتان البشرة بدون تكاليف العيادات المتكررة. &lt;strong&gt;جهاز تنظيف البشرة بالموجات فوق الصوتية والأيونات من Zelmiqo&lt;/strong&gt; يستخدم اهتزازات عالية التردد وتقنية الأيونات لإزالة الشوائب بلطف ومساعدة بشرتك على امتصاص السيروم والكريمات بفعالية مضاعفة.&lt;/p&gt;
-  &lt;h3&gt;4 أوضاع ذكية للعناية المتكاملة بالبشرة في جهاز واحد&lt;/h3&gt;
-  &lt;p&gt;جهاز واحد متكامل يغطي كل خطوات روتين بشرتك من التقشير العميق وحتى الشد والترطيب.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;تنظيف بالموجات فوق الصوتية:&lt;/strong&gt; اهتزازات دقيقة تفتت الدهون والرؤوس السوداء وتخرجها من المسام المبللة بلطف.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;وضع الأيونات الموجبة (Ion+):&lt;/strong&gt; يسحب الشوائب العميقة وبقايا المكياج العالقة داخل المسام.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;وضع الأيونات السالبة (Ion−):&lt;/strong&gt; يعزز امتصاص السيروم، وفيتامين C، وكريمات الترطيب داخل البشرة.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;تقنية EMS للشد اللطيف:&lt;/strong&gt; نبضات دقيقة تساعد على تنشيط البشرة ومنحها مظهراً أكثر حيوية وتماسكاً.&lt;/li&gt;&lt;/ul&gt;
-  &lt;h3&gt;شفرة ستانلس ستيل طبية آمنة ولطيفة على البشرة&lt;/h3&gt;
-  &lt;p&gt;مصممة بانحناءة دقيقة تلامس محيط الأنف والذقن والوجنتين بسلاسة بدون شد أو إحمرار مزعج.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;رأس منحني ثلاثي الأبعاد:&lt;/strong&gt; يصل بسهولة لزوايا الأنف ومنطقة T التي تتجمع فيها الرؤوس السوداء.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;ستانلس ستيل مقاوم للصدأ:&lt;/strong&gt; مضاد للحساسية وسهل التعقيم بالماء الدافئ أو الكحول بعد كل جلسة.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;تنظيف بدون ألم:&lt;/strong&gt; بديل لطيف وفعّال عن الضغط اليدوي القاسي على البشرة.&lt;/li&gt;&lt;/ul&gt;
-  &lt;h3&gt;لاسلكي، خفيف الوزن، وقابل للشحن عبر USB&lt;/h3&gt;
-  &lt;p&gt;مصمم لجلسات سريعة ومريحة لمدة 5 دقائق أمام المرآة في البيت أو أثناء السفر.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;تحكم بضغطة زر واحدة:&lt;/strong&gt; مؤشرات LED واضحة تعرض الوضع النشط بوضوح تام.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;غطاء حماية للرأس:&lt;/strong&gt; يحفظ الشفرة المعدنية نظيفة داخل الدرج أو شنطة السفر.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;بطارية قابلة للشحن:&lt;/strong&gt; تُشحن بسهولة عبر كيبل USB لتكون جاهزة دائماً لروتينك الأسبوعي.&lt;/li&gt;&lt;/ul&gt;
-  &lt;h3&gt;كيف تحصل على أفضل نتيجة خلال 3 دقائق&lt;/h3&gt;
-  &lt;p&gt;القاعدة الذهبية لاستخدام جهاز الموجات فوق الصوتية هي إبقاء البشرة رطبة دائماً أثناء وضع التنظيف.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;الخطوة 1 — ترطيب البشرة:&lt;/strong&gt; اغسل وجهك بماء دافئ أو رش تونر لتسهيل انزلاق الموجات فوق الصوتية.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;الخطوة 2 — التمرير بزاوية 45 درجة:&lt;/strong&gt; مرّر الشفرة ببطء على الأنف والذقن والجبهة (مرتين إلى ثلاث أسبوعياً).&lt;/li&gt;&lt;li&gt;&lt;strong&gt;الخطوة 3 — تثبيت السيروم:&lt;/strong&gt; ضع السيروم المفضل لديك واستخدم وضع Ion− بظهر الشفرة لامتصاص أعمق.&lt;/li&gt;&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;اكشف عن بشرة أنقى وأكثر نضارة من منزلك مع Zelmiqo.&lt;/strong&gt; اطلب الآن مع توصيل خلال &lt;strong&gt;7–8 أيام&lt;/strong&gt; لكافة مدن المملكة، ودفع آمن عبر &lt;strong&gt;مدى، أبل باي، فيزا أو ماستركارد&lt;/strong&gt;، مشمول بـ &lt;strong&gt;الضمان الذهبي لمدة 7 أيام&lt;/strong&gt; و&lt;strong&gt;ضمان تشغيل لمدة سنة&lt;/strong&gt;. للتواصل: &lt;a href=&quot;mailto:zelmiqo@gmail.com&quot;&gt;zelmiqo@gmail.com&lt;/a&gt; أو &lt;strong&gt;+916359268709&lt;/strong&gt;.&lt;/p&gt;
+          <pre id="raw-ar">&lt;div class=&quot;block-content&quot; dir=&quot;rtl&quot; style=&quot;text-align:right;&quot;&gt;
+  &lt;h2&gt;✨ تنظيف عميق للمسام بالموجات فوق الصوتية وامتصاص مثالي للسيروم في منزلك&lt;/h2&gt;
+  &lt;p&gt;الرؤوس السوداء والمسام المسدودة وبشرة الوجه الباهتة ما عادت تحتاج زيارات مكلفة للعيادات. جهاز &lt;strong&gt;Zelmiqo Dermasonic لتقشير البشرة بالموجات فوق الصوتية&lt;/strong&gt; يجمع بين الاهتزازات عالية التردد وتقنية الأيونات لرفع الشوائب بلطف ومساعدة البشرة على امتصاص السيروم بعمق وفعالية.&lt;/p&gt;
+
+  &lt;h2&gt;💆 عناية متكاملة للوجه في جهاز واحد أنيق&lt;/h2&gt;
+  &lt;p&gt;جهاز يدوي واحد يغطي كامل روتين العناية ببشرتك من التقشير العميق إلى الشد والترطيب:&lt;/p&gt;
+  &lt;ul&gt;
+    &lt;li&gt;&lt;strong&gt;✔ وضع التنظيف بالموجات فوق الصوتية:&lt;/strong&gt; اهتزازات دقيقة تفكك الرؤوس السوداء والبيضاء والدهون الزائدة على البشرة الرطبة بدون عصر أو إحمرار.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;✔ تقنية الأيونات الموجبة (Ion+):&lt;/strong&gt; تجذب الأوساخ وبقايا المكياج العالقة في أعماق المسام.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;✔ تقنية الأيونات السالبة (Ion-):&lt;/strong&gt; تعزز تغلغل سيروم فيتامين سي والهيالورونيك والمرطبات داخل البشرة.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;✔ نبضات EMS للشد:&lt;/strong&gt; تيارات دقيقة لطيفة تنشط ملامح الوجه وتمنحك إشراقة مشدودة ومنتعشة.&lt;/li&gt;
+  &lt;/ul&gt;
+
+  &lt;h3&gt;🎯 شفرة منحنية ثلاثية الأبعاد من الستانلس ستيل&lt;/h3&gt;
+  &lt;p&gt;مصممة بدقة لتناسب جسر الأنف والذقن والخدين بسلاسة تامة دون شد أو كدمات. رأس الستانلس ستيل الطبي مضاد للحساسية وينساب بسهولة على منطقة الـ T-Zone مع سهولة تنظيفه خلال ثوانٍ.&lt;/p&gt;
+
+  &lt;h2&gt;💡 لماذا ستحبينه؟&lt;/h2&gt;
+  &lt;ul&gt;
+    &lt;li&gt;&lt;strong&gt;✨ نضارة فورية خلال 5 دقائق:&lt;/strong&gt; بشرة أنعم وأصفى بشكل ملحوظ من الجلسة الأولى.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;💧 لطيف وآمن على البشرة:&lt;/strong&gt; بديل مثالي للمقشرات القاسية ولصقات الأنف المؤلمة.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;👜 تصميم نحيف مناسب للسفر:&lt;/strong&gt; لاسلكي وخفيف الوزن مع غطاء حماية للشفرة.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;🔘 تشغيل بزر واحد:&lt;/strong&gt; مؤشرات LED واضحة للتبديل بين الأوضاع بكل سهولة.&lt;/li&gt;
+  &lt;/ul&gt;
+
+  &lt;h2&gt;🔋 مواصفات المنتج&lt;/h2&gt;
+  &lt;ul&gt;
+    &lt;li&gt;&lt;strong&gt;التقنية:&lt;/strong&gt; موجات فوق صوتية عالية التردد + أيونات موجبة/سالبة + نبضات EMS&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;مادة الشفرة:&lt;/strong&gt; ستانلس ستيل طبي مضاد للحساسية&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;الطاقة:&lt;/strong&gt; بطارية ليثيوم مدمجة قابلة لإعادة الشحن عبر USB&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;التحكم:&lt;/strong&gt; زر واحد مع مؤشرات LED للأوضاع&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;التصميم:&lt;/strong&gt; هيكل يدوي مريح مع غطاء حماية للرأس&lt;/li&gt;
+  &lt;/ul&gt;
+
+  &lt;h2&gt;📦 محتويات العلبة&lt;/h2&gt;
+  &lt;ul&gt;
+    &lt;li&gt;1 × جهاز Zelmiqo Dermasonic لتقشير البشرة بالموجات فوق الصوتية&lt;/li&gt;
+    &lt;li&gt;1 × غطاء حماية للشفرة&lt;/li&gt;
+    &lt;li&gt;1 × كابل شحن USB&lt;/li&gt;
+    &lt;li&gt;1 × دليل الاستخدام&lt;/li&gt;
+  &lt;/ul&gt;
+
+  &lt;h2&gt;⚠️ معلومات مهمة للاستخدام&lt;/h2&gt;
+  &lt;p&gt;احرصي دائماً على إبقاء بشرتك رطبة بالماء الدافئ أو التونر أثناء وضع التنظيف بالموجات فوق الصوتية، ولا تمرري الشفرة على بشرة جافة أبداً. يُنصح باستخدامه 2–3 مرات أسبوعياً لمدة 5 دقائق، ومسح الشفرة بقطعة قماش ناعمة ورطبة بعد الانتهاء.&lt;/p&gt;
+
+  &lt;h2&gt;✨ ارتقي بروتين عنايتك ببشرتك مع Zelmiqo&lt;/h2&gt;
+  &lt;p&gt;اطلبي الآن مع توصيل موثوق خلال &lt;strong&gt;7–8 أيام&lt;/strong&gt; لكافة مدن المملكة العربية السعودية. ادفعي بأمان عبر &lt;strong&gt;مدى، أبل باي، فيزا، أو ماستركارد&lt;/strong&gt;. جميع الطلبات مشمولة بـ &lt;strong&gt;الضمان الذهبي لمدة 7 أيام&lt;/strong&gt; و&lt;strong&gt;ضمان تشغيل لمدة سنة&lt;/strong&gt;. للاستفسار تواصلي معنا عبر &lt;strong&gt;zelmiqo@gmail.com&lt;/strong&gt; أو &lt;strong&gt;+916359268709&lt;/strong&gt;.&lt;/p&gt;
 &lt;/div&gt;</pre>
         </details>
       </div>

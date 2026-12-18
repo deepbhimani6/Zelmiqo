@@ -168,27 +168,34 @@
       padding: 22px;
     }
     .preview-pane h2 {
-      font-size: 20px;
+      font-size: 19px;
       color: var(--navy);
-      margin-bottom: 10px;
-    }
-    .preview-pane h3 {
-      font-size: 16px;
-      color: var(--navy);
-      margin: 22px 0 8px;
+      margin: 22px 0 10px;
       padding-top: 14px;
       border-top: 1px solid var(--border);
+    }
+    .preview-pane .block-content > h2:first-child {
+      margin-top: 0;
+      padding-top: 0;
+      border-top: none;
+    }
+    .preview-pane h3 {
+      font-size: 15px;
+      color: var(--navy);
+      margin: 14px 0 6px;
     }
     .preview-pane p {
       font-size: 14px;
       color: var(--text);
       margin-bottom: 10px;
     }
-    .preview-pane ul {
+    .preview-pane ul,
+    .preview-pane ol {
       margin: 8px 0 14px 20px;
       font-size: 14px;
     }
-    .preview-pane [dir="rtl"] ul {
+    .preview-pane [dir="rtl"] ul,
+    .preview-pane [dir="rtl"] ol {
       margin: 8px 20px 14px 0;
     }
     .preview-pane li {
@@ -197,8 +204,10 @@
     .preview-pane img {
       display: block;
       max-width: 100%;
+      height: auto;
       border: 1px solid var(--border);
       border-radius: 10px;
+      margin: 12px 0;
       box-shadow: 0 2px 8px rgba(0,0,0,0.06);
     }
     details.raw-html-box {
@@ -243,8 +252,8 @@
 
   <div class="container">
     <div class="meta-strip">
-      <div><strong>Pasteable HTML Format:</strong> Ready for FatherShops Product Description (English LTR &amp; Arabic RTL)</div>
-      <div><strong>Description Images Embedded:</strong> 4 images mapped to exact headings</div>
+      <div><strong>Pasteable HTML Format:</strong> <code>&lt;div class="block-content"&gt;</code> (FatherShops Ready • English LTR &amp; Arabic RTL)</div>
+      <div><strong>Description Images Embedded:</strong> 0 images (CDN URLs in Copy HTML)</div>
       <div><strong>Store Standards:</strong> 7–8 Days Delivery • Mada / Apple Pay / Visa / Mastercard • 7-Day Golden Guarantee</div>
     </div>
 
@@ -255,31 +264,87 @@
           <button class="copy-html-btn" onclick="copyCode('raw-en', this)">📋 Copy English HTML</button>
         </div>
         <div class="preview-pane">
-<div class="zelmiqo-product-description" dir="ltr">
-<h2>Relive the Golden Era of Gaming Anywhere in Saudi Arabia</h2><p>Step straight back into the magic of classic arcade halls and childhood consoles with the <strong>R36S Retro Handheld Game Console</strong> from Zelmiqo. Preloaded on a massive 64GB library with over 15,000 timeless titles, crisp 3.5-inch IPS visuals, and responsive dual analog controls, it turns every Riyadh commute, flight, or weekend majlis gathering into pure nostalgic fun—ready to play out of the box.</p>
-  <h3>15,000+ Classic Games Ready to Play Instantly</h3>
-  <p>Skip complicated downloads and emulators. Your R36S arrives pre-configured with a high-speed 64GB TF card packed with iconic retro adventures, fighting classics, racing legends, and puzzle favorites.</p><ul><li><strong>Plug-and-Play 64GB Library:</strong> Over 15,000 curated titles organized cleanly by console and genre.</li><li><strong>Save &amp; Resume Anytime:</strong> Instant save-state support lets you pause a boss fight and pick up right where you left off.</li><li><strong>Expandable Storage:</strong> Supports additional TF cards so you can grow your personal collection anytime.</li></ul>
-  <h3>Crisp 3.5-Inch IPS Display with Vibrant Colors</h3>
-  <p>Every pixel, sprite, and retro soundtrack shines on the 3.5-inch full-lamination IPS screen. Engineered for sharp clarity and wide viewing angles, it delivers rich contrast whether you are indoors or lounging in bright daylight.</p><ul><li><strong>640×480 High-Density Resolution:</strong> Razor-sharp retro scaling without blurry stretching.</li><li><strong>Anti-Glare Full Lamination:</strong> Reduces reflections and eye strain during long gaming sessions.</li><li><strong>Built-In Speaker &amp; 3.5mm Jack:</strong> Enjoy punchy arcade audio or plug in wired headphones for quiet travel play.</li></ul>
-  <h3>Precision Dual Joysticks &amp;amp; Ergonomic Arcade Controls</h3>
-  <p>Built for serious combo execution and comfortable marathon sessions, the R36S pairs a classic cross D-pad with dual 3D analog sticks and four rear shoulder triggers (L1/L2/R1/R2).</p><ul><li><strong>Dual 3D Analog Sticks:</strong> Smooth 360-degree control for 3D classics and arcade shooters.</li><li><strong>Tactile D-Pad &amp; Face Buttons:</strong> Responsive micro-switch feedback that never feels mushy.</li><li><strong>Pocket-Sized Ergonomics:</strong> Lightweight vertical shell balanced for natural two-handed grip.</li></ul>
-  <h3>Long-Lasting USB-C Battery &amp;amp; Zelmiqo Peace of Mind</h3>
-  <p>Powered by a high-capacity rechargeable battery with fast USB-C charging, the R36S keeps you entertained for hours on road trips, flights, and family weekends—backed by Zelmiqo's trusted Saudi store protections.</p><ul><li><strong>Extended Playtime:</strong> Up to 6–8 hours of continuous retro gaming per charge.</li><li><strong>Universal USB-C Charging:</strong> Top up easily using your standard phone charger or power bank.</li><li><strong>Backed by Zelmiqo:</strong> Protected by our 7-Day Golden Guarantee and 1-Year Hardware Warranty.</li></ul>
+<div class="block-content">
+<h2>🎮 Relive the Golden Era of Gaming Anywhere in Saudi Arabia</h2>
+<p>Step straight back into the magic of classic arcade halls and childhood consoles with the <strong>R36S Retro Handheld Game Console</strong> from Zelmiqo. Preloaded on a massive 64GB library with over 15,000 timeless titles, crisp 3.5-inch IPS visuals, and responsive dual analog controls, it turns every Riyadh commute, flight, or weekend majlis gathering into pure nostalgic fun—ready to play right out of the box.</p>
+
+<h2>💡 Why You'll Love It</h2>
+<h3>🕹️ 15,000+ Classic Games Ready to Play Instantly</h3>
+<p>Skip complicated downloads and emulators. Your R36S arrives pre-configured with a high-speed 64GB TF card packed with iconic retro adventures, fighting classics, racing legends, and puzzle favorites—complete with instant save &amp; resume support.</p>
+<h3>🖥️ Crisp 3.5-Inch IPS Display (640×480)</h3>
+<p>Every pixel and sprite shines on the 3.5-inch full-lamination IPS screen. Engineered for sharp clarity, rich contrast, and wide viewing angles, it reduces glare and eye strain during long gaming sessions.</p>
+<h3>🎯 Precision Dual Joysticks &amp; Ergonomic Arcade Controls</h3>
+<p>Built for serious combo execution, the R36S pairs a tactile cross D-pad with dual 3D analog sticks and four rear shoulder triggers (L1/L2/R1/R2) in a lightweight, pocket-sized vertical shell.</p>
+<h3>🔋 Long-Lasting USB-C Battery &amp; Expandable Storage</h3>
+<p>Enjoy up to 6–8 hours of continuous retro gaming per charge, top up effortlessly via universal USB-C, and expand your game collection anytime with additional TF cards.</p>
+
+<h2>🔋 Product Specifications</h2>
+<ul>
+<li><strong>Display:</strong> 3.5-inch full-lamination IPS screen, 640×480 resolution</li>
+<li><strong>Storage &amp; Library:</strong> 64GB TF card preloaded with 15,000+ classic games (expandable)</li>
+<li><strong>Controls:</strong> Tactile D-pad, dual 3D analog sticks, face buttons &amp; L1/L2/R1/R2 triggers</li>
+<li><strong>Battery &amp; Charging:</strong> Up to 6–8 hours playtime, universal USB-C charging port</li>
+<li><strong>Audio:</strong> Built-in speaker + 3.5mm headphone jack for quiet travel play</li>
+</ul>
+
+<h2>📦 What's Included</h2>
+<ul>
+<li>✔ R36S Retro Handheld Game Console</li>
+<li>✔ Preloaded 64GB TF Card (15,000+ Classic Games)</li>
+<li>✔ USB-C Charging Cable</li>
+<li>✔ Screen Protector &amp; User Manual</li>
+</ul>
+
+<h2>⚠️ Important Usage Information</h2>
+<ul>
+<li>Always shut down the console properly through the system menu before removing the TF card to protect game save data.</li>
+<li>Use a standard 5V USB-C charger or power bank rather than high-wattage laptop fast chargers.</li>
+</ul>
+
+<h2>✨ Bring Classic Arcade Joy Everywhere You Go</h2>
 <p>Order your <strong>R36S Retro Handheld Game Console</strong> from Zelmiqo today with fast <strong>7–8 days</strong> delivery across Saudi Arabia. Pay securely via <strong>Mada, Apple Pay, Visa, or Mastercard</strong>—backed by our <strong>7-Day Golden Guarantee</strong> and <strong>1-Year Hardware Warranty</strong>. Questions? Contact us at <strong>zelmiqo@gmail.com</strong> or <strong>+916359268709</strong>.</p>
 </div>
         </div>
         <details class="raw-html-box">
           <summary>View / Inspect Raw Pasteable English HTML</summary>
-          <pre id="raw-en">&lt;div class=&quot;zelmiqo-product-description&quot; dir=&quot;ltr&quot;&gt;
-&lt;h2&gt;Relive the Golden Era of Gaming Anywhere in Saudi Arabia&lt;/h2&gt;&lt;p&gt;Step straight back into the magic of classic arcade halls and childhood consoles with the &lt;strong&gt;R36S Retro Handheld Game Console&lt;/strong&gt; from Zelmiqo. Preloaded on a massive 64GB library with over 15,000 timeless titles, crisp 3.5-inch IPS visuals, and responsive dual analog controls, it turns every Riyadh commute, flight, or weekend majlis gathering into pure nostalgic fun—ready to play out of the box.&lt;/p&gt;
-  &lt;h3&gt;15,000+ Classic Games Ready to Play Instantly&lt;/h3&gt;
-  &lt;p&gt;Skip complicated downloads and emulators. Your R36S arrives pre-configured with a high-speed 64GB TF card packed with iconic retro adventures, fighting classics, racing legends, and puzzle favorites.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Plug-and-Play 64GB Library:&lt;/strong&gt; Over 15,000 curated titles organized cleanly by console and genre.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Save &amp;amp; Resume Anytime:&lt;/strong&gt; Instant save-state support lets you pause a boss fight and pick up right where you left off.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Expandable Storage:&lt;/strong&gt; Supports additional TF cards so you can grow your personal collection anytime.&lt;/li&gt;&lt;/ul&gt;
-  &lt;h3&gt;Crisp 3.5-Inch IPS Display with Vibrant Colors&lt;/h3&gt;
-  &lt;p&gt;Every pixel, sprite, and retro soundtrack shines on the 3.5-inch full-lamination IPS screen. Engineered for sharp clarity and wide viewing angles, it delivers rich contrast whether you are indoors or lounging in bright daylight.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;640×480 High-Density Resolution:&lt;/strong&gt; Razor-sharp retro scaling without blurry stretching.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Anti-Glare Full Lamination:&lt;/strong&gt; Reduces reflections and eye strain during long gaming sessions.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Built-In Speaker &amp;amp; 3.5mm Jack:&lt;/strong&gt; Enjoy punchy arcade audio or plug in wired headphones for quiet travel play.&lt;/li&gt;&lt;/ul&gt;
-  &lt;h3&gt;Precision Dual Joysticks &amp;amp;amp; Ergonomic Arcade Controls&lt;/h3&gt;
-  &lt;p&gt;Built for serious combo execution and comfortable marathon sessions, the R36S pairs a classic cross D-pad with dual 3D analog sticks and four rear shoulder triggers (L1/L2/R1/R2).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Dual 3D Analog Sticks:&lt;/strong&gt; Smooth 360-degree control for 3D classics and arcade shooters.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Tactile D-Pad &amp;amp; Face Buttons:&lt;/strong&gt; Responsive micro-switch feedback that never feels mushy.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Pocket-Sized Ergonomics:&lt;/strong&gt; Lightweight vertical shell balanced for natural two-handed grip.&lt;/li&gt;&lt;/ul&gt;
-  &lt;h3&gt;Long-Lasting USB-C Battery &amp;amp;amp; Zelmiqo Peace of Mind&lt;/h3&gt;
-  &lt;p&gt;Powered by a high-capacity rechargeable battery with fast USB-C charging, the R36S keeps you entertained for hours on road trips, flights, and family weekends—backed by Zelmiqo&#x27;s trusted Saudi store protections.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Extended Playtime:&lt;/strong&gt; Up to 6–8 hours of continuous retro gaming per charge.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Universal USB-C Charging:&lt;/strong&gt; Top up easily using your standard phone charger or power bank.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Backed by Zelmiqo:&lt;/strong&gt; Protected by our 7-Day Golden Guarantee and 1-Year Hardware Warranty.&lt;/li&gt;&lt;/ul&gt;
+          <pre id="raw-en">&lt;div class=&quot;block-content&quot;&gt;
+&lt;h2&gt;🎮 Relive the Golden Era of Gaming Anywhere in Saudi Arabia&lt;/h2&gt;
+&lt;p&gt;Step straight back into the magic of classic arcade halls and childhood consoles with the &lt;strong&gt;R36S Retro Handheld Game Console&lt;/strong&gt; from Zelmiqo. Preloaded on a massive 64GB library with over 15,000 timeless titles, crisp 3.5-inch IPS visuals, and responsive dual analog controls, it turns every Riyadh commute, flight, or weekend majlis gathering into pure nostalgic fun—ready to play right out of the box.&lt;/p&gt;
+
+&lt;h2&gt;💡 Why You&#x27;ll Love It&lt;/h2&gt;
+&lt;h3&gt;🕹️ 15,000+ Classic Games Ready to Play Instantly&lt;/h3&gt;
+&lt;p&gt;Skip complicated downloads and emulators. Your R36S arrives pre-configured with a high-speed 64GB TF card packed with iconic retro adventures, fighting classics, racing legends, and puzzle favorites—complete with instant save &amp;amp; resume support.&lt;/p&gt;
+&lt;h3&gt;🖥️ Crisp 3.5-Inch IPS Display (640×480)&lt;/h3&gt;
+&lt;p&gt;Every pixel and sprite shines on the 3.5-inch full-lamination IPS screen. Engineered for sharp clarity, rich contrast, and wide viewing angles, it reduces glare and eye strain during long gaming sessions.&lt;/p&gt;
+&lt;h3&gt;🎯 Precision Dual Joysticks &amp;amp; Ergonomic Arcade Controls&lt;/h3&gt;
+&lt;p&gt;Built for serious combo execution, the R36S pairs a tactile cross D-pad with dual 3D analog sticks and four rear shoulder triggers (L1/L2/R1/R2) in a lightweight, pocket-sized vertical shell.&lt;/p&gt;
+&lt;h3&gt;🔋 Long-Lasting USB-C Battery &amp;amp; Expandable Storage&lt;/h3&gt;
+&lt;p&gt;Enjoy up to 6–8 hours of continuous retro gaming per charge, top up effortlessly via universal USB-C, and expand your game collection anytime with additional TF cards.&lt;/p&gt;
+
+&lt;h2&gt;🔋 Product Specifications&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Display:&lt;/strong&gt; 3.5-inch full-lamination IPS screen, 640×480 resolution&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Storage &amp;amp; Library:&lt;/strong&gt; 64GB TF card preloaded with 15,000+ classic games (expandable)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Controls:&lt;/strong&gt; Tactile D-pad, dual 3D analog sticks, face buttons &amp;amp; L1/L2/R1/R2 triggers&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Battery &amp;amp; Charging:&lt;/strong&gt; Up to 6–8 hours playtime, universal USB-C charging port&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Audio:&lt;/strong&gt; Built-in speaker + 3.5mm headphone jack for quiet travel play&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2&gt;📦 What&#x27;s Included&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;✔ R36S Retro Handheld Game Console&lt;/li&gt;
+&lt;li&gt;✔ Preloaded 64GB TF Card (15,000+ Classic Games)&lt;/li&gt;
+&lt;li&gt;✔ USB-C Charging Cable&lt;/li&gt;
+&lt;li&gt;✔ Screen Protector &amp;amp; User Manual&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2&gt;⚠️ Important Usage Information&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Always shut down the console properly through the system menu before removing the TF card to protect game save data.&lt;/li&gt;
+&lt;li&gt;Use a standard 5V USB-C charger or power bank rather than high-wattage laptop fast chargers.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2&gt;✨ Bring Classic Arcade Joy Everywhere You Go&lt;/h2&gt;
 &lt;p&gt;Order your &lt;strong&gt;R36S Retro Handheld Game Console&lt;/strong&gt; from Zelmiqo today with fast &lt;strong&gt;7–8 days&lt;/strong&gt; delivery across Saudi Arabia. Pay securely via &lt;strong&gt;Mada, Apple Pay, Visa, or Mastercard&lt;/strong&gt;—backed by our &lt;strong&gt;7-Day Golden Guarantee&lt;/strong&gt; and &lt;strong&gt;1-Year Hardware Warranty&lt;/strong&gt;. Questions? Contact us at &lt;strong&gt;zelmiqo@gmail.com&lt;/strong&gt; or &lt;strong&gt;+916359268709&lt;/strong&gt;.&lt;/p&gt;
 &lt;/div&gt;</pre>
         </details>
@@ -291,32 +356,88 @@
           <button class="copy-html-btn" onclick="copyCode('raw-ar', this)">📋 Copy Arabic HTML</button>
         </div>
         <div class="preview-pane">
-<div class="zelmiqo-product-description" dir="rtl" style="text-align:right;">
-<h2>عِش متعة أيام الطيبين وألعاب الكلاسيك في أي مكان بالمملكة</h2><p>استرجع ذكريات الصالات الكلاسيكية وأجمل ألعاب الطفولة مع <strong>جهاز الألعاب المحمول R36S</strong> من متجر Zelmiqo. يأتي محمّلاً مسبقاً بمكتبة ضخمة سعة 64 جيجابايت تضم أكثر من 15,000 لعبة خالدة، مع شاشة IPS مقاس 3.5 بوصة فائقة الوضوح وأزرار تحكم احترافية لتستمتع باللعب الفوري في السفر، الاستراحات، أو أوقات الفراغ.</p>
-  <h3>أكثر من 15,000 لعبة كلاسيكية جاهزة للتشغيل الفوري</h3>
-  <p>لا حاجة للبحث أو التحميل المعقد؛ جهاز R36S يصلك مجهزاً بذاكرة 64 جيجابايت سريعة مليئة بأشهر ألعاب المغامرات، القتال، السباقات، والألغاز التي تربينا عليها.</p><ul><li><strong>مكتبة ضخمة جاهزة للعب:</strong> أكثر من 15,000 لعبة مرتبة بوضوح حسب المنصة ونوع اللعبة.</li><li><strong>حفظ التقدم في أي لحظة:</strong> ميزة الحفظ السريع تتيح لك إيقاف اللعبة والعودة لنفس المرحلة متى شئت.</li><li><strong>ذاكرة قابلة للتوسيع:</strong> يدعم بطاقات TF إضافية لإضافة المزيد من ألعابك المفضلة مستقبلاً.</li></ul>
-  <h3>شاشة IPS مقاس 3.5 بوصة بألوان حية ووضوح فائق</h3>
-  <p>استمتع بكل تفصيل في الرسومات الكلاسيكية عبر شاشة IPS عالية الجودة بزاوية رؤية واسعة وتباين غني يريح العين حتى مع ساعات اللعب الطويلة.</p><ul><li><strong>دقة 640×480 واضحة:</strong> عرض مثالي لأبعاد الألعاب الكلاسيكية بدون تشويش أو تمدد.</li><li><strong>تقنية التصفيح الكامل:</strong> تقلل الانعكاسات وتمنحك سطوعاً متوازناً داخل المنزل أو أثناء التنقل.</li><li><strong>سماعة مدمجة ومنفذ 3.5 ملم:</strong> استمتع بالمؤثرات الصوتية أو وصّل سماعاتك للعب بهدوء تام.</li></ul>
-  <h3>أزرار تحكم احترافية وعصا أنالوج مزدوجة لاستجابة فورية</h3>
-  <p>صُمم الجهاز ليمنحك تحكماً دقيقاً وراحة مثالية لليدين بفضل الدمج بين أزرار الاتجاهات الكلاسيكية وعصا الأنالوج المزدوجة وأزرار الكتف الخلفية (L1/L2/R1/R2).</p><ul><li><strong>عصا تحكم مزدوجة 360 درجة:</strong> سلاسة عالية في ألعاب الأكشن والسباقات ثلاثية الأبعاد.</li><li><strong>أزرار سريعة الاستجابة:</strong> ضغطات واضحة ومريحة تناسب المهارات السريعة واللعب المتواصل.</li><li><strong>تصميم مدمج وخفيف الوزن:</strong> يناسب الجيب والحقيبة ليكون رفيقك الدائم في كل رحلة.</li></ul>
-  <h3>بطارية تدوم طويلاً وشحن USB-C مع ضمان Zelmiqo</h3>
-  <p>بفضل البطارية عالية السعة ومنفذ الشحن الحديث USB-C، يرافقك جهاز R36S لساعات متواصلة في السفر والرحلات البرية والجمعات العائلية مع حماية كاملة من متجر Zelmiqo.</p><ul><li><strong>ساعات لعب طويلة:</strong> يصل إلى 6–8 ساعات من اللعب المستمر بالشحنة الواحدة.</li><li><strong>شحن عملي عبر USB-C:</strong> اشحنه بسهولة بنفس شاحن الجوال أو الباور بانك.</li><li><strong>ثقة وراحة بال:</strong> مشمول بالضمان الذهبي لمدة 7 أيام وضمان تشغيل لمدة سنة كاملة.</li></ul>
-<p>اطلب <strong>جهاز الألعاب المحمول R36S</strong> الآن من متجر Zelmiqo واستمتع بتوصيل سريع خلال <strong>7–8 أيام</strong> لكافة مدن المملكة العربية السعودية. ادفع بأمان عبر <strong>مدى، أبل باي، فيزا وماستركارد</strong> مع <strong>الضمان الذهبي لمدة 7 أيام</strong> و<strong>ضمان تشغيل لمدة سنة</strong>. للاستفسار تواصل معنا على <strong>zelmiqo@gmail.com</strong> أو <strong>+916359268709</strong>.</p>
+<div class="block-content" dir="rtl" style="text-align:right;">
+<h2>🎮 عِش متعة أيام الطيبين وألعاب الكلاسيك في أي مكان بالمملكة</h2>
+<p>استرجع ذكريات الصالات الكلاسيكية وأجمل ألعاب الطفولة مع <strong>جهاز الألعاب المحمول R36S</strong> من متجر Zelmiqo. يأتي محمّلاً مسبقاً بمكتبة ضخمة سعة 64 جيجابايت تضم أكثر من 15,000 لعبة خالدة، مع شاشة IPS مقاس 3.5 بوصة فائقة الوضوح وأزرار تحكم احترافية لتستمتع باللعب الفوري في السفر، الاستراحات، أو أوقات الفراغ.</p>
+
+<h2>💡 لماذا ستحبه؟</h2>
+<h3>🕹️ أكثر من 15,000 لعبة كلاسيكية جاهزة للتشغيل الفوري</h3>
+<p>لا حاجة للبحث أو التحميل المعقد؛ يصلك جهاز R36S مجهزاً بذاكرة 64 جيجابايت مليئة بأشهر ألعاب المغامرات والقتال والسباقات والألغاز، مع ميزة حفظ التقدم والعودة لنفس المرحلة في أي لحظة.</p>
+<h3>🖥️ شاشة IPS مقاس 3.5 بوصة بدقة 640×480</h3>
+<p>استمتع برسومات حية وألوان واضحة بدون تشويش بفضل تقنية التصفيح الكامل التي تقلل الانعكاسات وتريح العين حتى خلال ساعات اللعب الطويلة.</p>
+<h3>🎯 عصا أنالوج مزدوجة وأزرار تحكم احترافية</h3>
+<p>يجمع بين أزرار الاتجاهات الكلاسيكية وعصا الأنالوج المزدوجة 360 درجة وأزرار الكتف الخلفية (L1/L2/R1/R2) في هيكل مدمج وخفيف الوزن يناسب الجيب والحقيبة.</p>
+<h3>🔋 بطارية تدوم طويلاً وشحن USB-C عملي</h3>
+<p>يمنحك حتى 6–8 ساعات من اللعب المتواصل بالشحنة الواحدة، مع شحن سهل عبر منفذ USB-C ودعم لبطاقات TF الإضافية لتوسيع مكتبتك متى شئت.</p>
+
+<h2>🔋 مواصفات المنتج</h2>
+<ul>
+<li><strong>الشاشة:</strong> شاشة IPS مقاس 3.5 بوصة بتصفيح كامل ودقة 640×480</li>
+<li><strong>الذاكرة والألعاب:</strong> بطاقة TF سعة 64 جيجابايت محمّلة بأكثر من 15,000 لعبة (قابلة للتوسيع)</li>
+<li><strong>التحكم:</strong> أزرار اتجاهات دقيقة، عصا أنالوج مزدوجة، وأزرار خلفية L1/L2/R1/R2</li>
+<li><strong>البطارية والشحن:</strong> حتى 6–8 ساعات لعب، منفذ شحن USB-C</li>
+<li><strong>الصوت:</strong> سماعة مدمجة + منفذ سماعات 3.5 ملم للعب الهادئ</li>
+</ul>
+
+<h2>📦 محتويات العبوة</h2>
+<ul>
+<li>✔ جهاز الألعاب المحمول R36S</li>
+<li>✔ بطاقة ذاكرة 64 جيجابايت (أكثر من 15,000 لعبة كلاسيكية)</li>
+<li>✔ كيبل شحن USB-C</li>
+<li>✔ واقي شاشة ودليل الاستخدام</li>
+</ul>
+
+<h2>⚠️ معلومات استخدام مهمة</h2>
+<ul>
+<li>احرص على إغلاق الجهاز من قائمة النظام قبل إخراج بطاقة الذاكرة للحفاظ على ملفات حفظ الألعاب.</li>
+<li>استخدم شاحن USB-C قياسي بقوة 5 فولت أو باور بانك، وتجنب شواحن اللابتوب عالية الواط.</li>
+</ul>
+
+<h2>✨ استعد ذكريات اللعب الجميلة في كل مشوار</h2>
+<p>اطلب <strong>جهاز الألعاب المحمول R36S</strong> الآن من متجر Zelmiqo واستمتع بتوصيل سريع خلال <strong>7–8 أيام</strong> لكافة مدن المملكة العربية السعودية. ادفع بأمان عبر <strong>مدى، أبل باي، فيزا وماستركارد</strong> مع <strong>الضمان الذهبي لمدة 7 أيام</strong> و<strong>ضمان تشغيل لمدة سنة</strong>. للتواصل: <strong>zelmiqo@gmail.com</strong> أو <strong>+916359268709</strong>.</p>
 </div>
         </div>
         <details class="raw-html-box">
           <summary>View / Inspect Raw Pasteable Arabic HTML</summary>
-          <pre id="raw-ar">&lt;div class=&quot;zelmiqo-product-description&quot; dir=&quot;rtl&quot; style=&quot;text-align:right;&quot;&gt;
-&lt;h2&gt;عِش متعة أيام الطيبين وألعاب الكلاسيك في أي مكان بالمملكة&lt;/h2&gt;&lt;p&gt;استرجع ذكريات الصالات الكلاسيكية وأجمل ألعاب الطفولة مع &lt;strong&gt;جهاز الألعاب المحمول R36S&lt;/strong&gt; من متجر Zelmiqo. يأتي محمّلاً مسبقاً بمكتبة ضخمة سعة 64 جيجابايت تضم أكثر من 15,000 لعبة خالدة، مع شاشة IPS مقاس 3.5 بوصة فائقة الوضوح وأزرار تحكم احترافية لتستمتع باللعب الفوري في السفر، الاستراحات، أو أوقات الفراغ.&lt;/p&gt;
-  &lt;h3&gt;أكثر من 15,000 لعبة كلاسيكية جاهزة للتشغيل الفوري&lt;/h3&gt;
-  &lt;p&gt;لا حاجة للبحث أو التحميل المعقد؛ جهاز R36S يصلك مجهزاً بذاكرة 64 جيجابايت سريعة مليئة بأشهر ألعاب المغامرات، القتال، السباقات، والألغاز التي تربينا عليها.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;مكتبة ضخمة جاهزة للعب:&lt;/strong&gt; أكثر من 15,000 لعبة مرتبة بوضوح حسب المنصة ونوع اللعبة.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;حفظ التقدم في أي لحظة:&lt;/strong&gt; ميزة الحفظ السريع تتيح لك إيقاف اللعبة والعودة لنفس المرحلة متى شئت.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;ذاكرة قابلة للتوسيع:&lt;/strong&gt; يدعم بطاقات TF إضافية لإضافة المزيد من ألعابك المفضلة مستقبلاً.&lt;/li&gt;&lt;/ul&gt;
-  &lt;h3&gt;شاشة IPS مقاس 3.5 بوصة بألوان حية ووضوح فائق&lt;/h3&gt;
-  &lt;p&gt;استمتع بكل تفصيل في الرسومات الكلاسيكية عبر شاشة IPS عالية الجودة بزاوية رؤية واسعة وتباين غني يريح العين حتى مع ساعات اللعب الطويلة.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;دقة 640×480 واضحة:&lt;/strong&gt; عرض مثالي لأبعاد الألعاب الكلاسيكية بدون تشويش أو تمدد.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;تقنية التصفيح الكامل:&lt;/strong&gt; تقلل الانعكاسات وتمنحك سطوعاً متوازناً داخل المنزل أو أثناء التنقل.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;سماعة مدمجة ومنفذ 3.5 ملم:&lt;/strong&gt; استمتع بالمؤثرات الصوتية أو وصّل سماعاتك للعب بهدوء تام.&lt;/li&gt;&lt;/ul&gt;
-  &lt;h3&gt;أزرار تحكم احترافية وعصا أنالوج مزدوجة لاستجابة فورية&lt;/h3&gt;
-  &lt;p&gt;صُمم الجهاز ليمنحك تحكماً دقيقاً وراحة مثالية لليدين بفضل الدمج بين أزرار الاتجاهات الكلاسيكية وعصا الأنالوج المزدوجة وأزرار الكتف الخلفية (L1/L2/R1/R2).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;عصا تحكم مزدوجة 360 درجة:&lt;/strong&gt; سلاسة عالية في ألعاب الأكشن والسباقات ثلاثية الأبعاد.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;أزرار سريعة الاستجابة:&lt;/strong&gt; ضغطات واضحة ومريحة تناسب المهارات السريعة واللعب المتواصل.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;تصميم مدمج وخفيف الوزن:&lt;/strong&gt; يناسب الجيب والحقيبة ليكون رفيقك الدائم في كل رحلة.&lt;/li&gt;&lt;/ul&gt;
-  &lt;h3&gt;بطارية تدوم طويلاً وشحن USB-C مع ضمان Zelmiqo&lt;/h3&gt;
-  &lt;p&gt;بفضل البطارية عالية السعة ومنفذ الشحن الحديث USB-C، يرافقك جهاز R36S لساعات متواصلة في السفر والرحلات البرية والجمعات العائلية مع حماية كاملة من متجر Zelmiqo.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;ساعات لعب طويلة:&lt;/strong&gt; يصل إلى 6–8 ساعات من اللعب المستمر بالشحنة الواحدة.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;شحن عملي عبر USB-C:&lt;/strong&gt; اشحنه بسهولة بنفس شاحن الجوال أو الباور بانك.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;ثقة وراحة بال:&lt;/strong&gt; مشمول بالضمان الذهبي لمدة 7 أيام وضمان تشغيل لمدة سنة كاملة.&lt;/li&gt;&lt;/ul&gt;
-&lt;p&gt;اطلب &lt;strong&gt;جهاز الألعاب المحمول R36S&lt;/strong&gt; الآن من متجر Zelmiqo واستمتع بتوصيل سريع خلال &lt;strong&gt;7–8 أيام&lt;/strong&gt; لكافة مدن المملكة العربية السعودية. ادفع بأمان عبر &lt;strong&gt;مدى، أبل باي، فيزا وماستركارد&lt;/strong&gt; مع &lt;strong&gt;الضمان الذهبي لمدة 7 أيام&lt;/strong&gt; و&lt;strong&gt;ضمان تشغيل لمدة سنة&lt;/strong&gt;. للاستفسار تواصل معنا على &lt;strong&gt;zelmiqo@gmail.com&lt;/strong&gt; أو &lt;strong&gt;+916359268709&lt;/strong&gt;.&lt;/p&gt;
+          <pre id="raw-ar">&lt;div class=&quot;block-content&quot; dir=&quot;rtl&quot; style=&quot;text-align:right;&quot;&gt;
+&lt;h2&gt;🎮 عِش متعة أيام الطيبين وألعاب الكلاسيك في أي مكان بالمملكة&lt;/h2&gt;
+&lt;p&gt;استرجع ذكريات الصالات الكلاسيكية وأجمل ألعاب الطفولة مع &lt;strong&gt;جهاز الألعاب المحمول R36S&lt;/strong&gt; من متجر Zelmiqo. يأتي محمّلاً مسبقاً بمكتبة ضخمة سعة 64 جيجابايت تضم أكثر من 15,000 لعبة خالدة، مع شاشة IPS مقاس 3.5 بوصة فائقة الوضوح وأزرار تحكم احترافية لتستمتع باللعب الفوري في السفر، الاستراحات، أو أوقات الفراغ.&lt;/p&gt;
+
+&lt;h2&gt;💡 لماذا ستحبه؟&lt;/h2&gt;
+&lt;h3&gt;🕹️ أكثر من 15,000 لعبة كلاسيكية جاهزة للتشغيل الفوري&lt;/h3&gt;
+&lt;p&gt;لا حاجة للبحث أو التحميل المعقد؛ يصلك جهاز R36S مجهزاً بذاكرة 64 جيجابايت مليئة بأشهر ألعاب المغامرات والقتال والسباقات والألغاز، مع ميزة حفظ التقدم والعودة لنفس المرحلة في أي لحظة.&lt;/p&gt;
+&lt;h3&gt;🖥️ شاشة IPS مقاس 3.5 بوصة بدقة 640×480&lt;/h3&gt;
+&lt;p&gt;استمتع برسومات حية وألوان واضحة بدون تشويش بفضل تقنية التصفيح الكامل التي تقلل الانعكاسات وتريح العين حتى خلال ساعات اللعب الطويلة.&lt;/p&gt;
+&lt;h3&gt;🎯 عصا أنالوج مزدوجة وأزرار تحكم احترافية&lt;/h3&gt;
+&lt;p&gt;يجمع بين أزرار الاتجاهات الكلاسيكية وعصا الأنالوج المزدوجة 360 درجة وأزرار الكتف الخلفية (L1/L2/R1/R2) في هيكل مدمج وخفيف الوزن يناسب الجيب والحقيبة.&lt;/p&gt;
+&lt;h3&gt;🔋 بطارية تدوم طويلاً وشحن USB-C عملي&lt;/h3&gt;
+&lt;p&gt;يمنحك حتى 6–8 ساعات من اللعب المتواصل بالشحنة الواحدة، مع شحن سهل عبر منفذ USB-C ودعم لبطاقات TF الإضافية لتوسيع مكتبتك متى شئت.&lt;/p&gt;
+
+&lt;h2&gt;🔋 مواصفات المنتج&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;الشاشة:&lt;/strong&gt; شاشة IPS مقاس 3.5 بوصة بتصفيح كامل ودقة 640×480&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;الذاكرة والألعاب:&lt;/strong&gt; بطاقة TF سعة 64 جيجابايت محمّلة بأكثر من 15,000 لعبة (قابلة للتوسيع)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;التحكم:&lt;/strong&gt; أزرار اتجاهات دقيقة، عصا أنالوج مزدوجة، وأزرار خلفية L1/L2/R1/R2&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;البطارية والشحن:&lt;/strong&gt; حتى 6–8 ساعات لعب، منفذ شحن USB-C&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;الصوت:&lt;/strong&gt; سماعة مدمجة + منفذ سماعات 3.5 ملم للعب الهادئ&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2&gt;📦 محتويات العبوة&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;✔ جهاز الألعاب المحمول R36S&lt;/li&gt;
+&lt;li&gt;✔ بطاقة ذاكرة 64 جيجابايت (أكثر من 15,000 لعبة كلاسيكية)&lt;/li&gt;
+&lt;li&gt;✔ كيبل شحن USB-C&lt;/li&gt;
+&lt;li&gt;✔ واقي شاشة ودليل الاستخدام&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2&gt;⚠️ معلومات استخدام مهمة&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;احرص على إغلاق الجهاز من قائمة النظام قبل إخراج بطاقة الذاكرة للحفاظ على ملفات حفظ الألعاب.&lt;/li&gt;
+&lt;li&gt;استخدم شاحن USB-C قياسي بقوة 5 فولت أو باور بانك، وتجنب شواحن اللابتوب عالية الواط.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2&gt;✨ استعد ذكريات اللعب الجميلة في كل مشوار&lt;/h2&gt;
+&lt;p&gt;اطلب &lt;strong&gt;جهاز الألعاب المحمول R36S&lt;/strong&gt; الآن من متجر Zelmiqo واستمتع بتوصيل سريع خلال &lt;strong&gt;7–8 أيام&lt;/strong&gt; لكافة مدن المملكة العربية السعودية. ادفع بأمان عبر &lt;strong&gt;مدى، أبل باي، فيزا وماستركارد&lt;/strong&gt; مع &lt;strong&gt;الضمان الذهبي لمدة 7 أيام&lt;/strong&gt; و&lt;strong&gt;ضمان تشغيل لمدة سنة&lt;/strong&gt;. للتواصل: &lt;strong&gt;zelmiqo@gmail.com&lt;/strong&gt; أو &lt;strong&gt;+916359268709&lt;/strong&gt;.&lt;/p&gt;
 &lt;/div&gt;</pre>
         </details>
       </div>

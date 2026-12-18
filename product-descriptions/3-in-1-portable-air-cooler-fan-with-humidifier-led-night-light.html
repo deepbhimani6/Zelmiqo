@@ -168,27 +168,34 @@
       padding: 22px;
     }
     .preview-pane h2 {
-      font-size: 20px;
+      font-size: 19px;
       color: var(--navy);
-      margin-bottom: 10px;
-    }
-    .preview-pane h3 {
-      font-size: 16px;
-      color: var(--navy);
-      margin: 22px 0 8px;
+      margin: 22px 0 10px;
       padding-top: 14px;
       border-top: 1px solid var(--border);
+    }
+    .preview-pane .block-content > h2:first-child {
+      margin-top: 0;
+      padding-top: 0;
+      border-top: none;
+    }
+    .preview-pane h3 {
+      font-size: 15px;
+      color: var(--navy);
+      margin: 14px 0 6px;
     }
     .preview-pane p {
       font-size: 14px;
       color: var(--text);
       margin-bottom: 10px;
     }
-    .preview-pane ul {
+    .preview-pane ul,
+    .preview-pane ol {
       margin: 8px 0 14px 20px;
       font-size: 14px;
     }
-    .preview-pane [dir="rtl"] ul {
+    .preview-pane [dir="rtl"] ul,
+    .preview-pane [dir="rtl"] ol {
       margin: 8px 20px 14px 0;
     }
     .preview-pane li {
@@ -197,8 +204,10 @@
     .preview-pane img {
       display: block;
       max-width: 100%;
+      height: auto;
       border: 1px solid var(--border);
       border-radius: 10px;
+      margin: 12px 0;
       box-shadow: 0 2px 8px rgba(0,0,0,0.06);
     }
     details.raw-html-box {
@@ -243,8 +252,8 @@
 
   <div class="container">
     <div class="meta-strip">
-      <div><strong>Pasteable HTML Format:</strong> Ready for FatherShops Product Description (English LTR &amp; Arabic RTL)</div>
-      <div><strong>Description Images Embedded:</strong> 4 images mapped to exact headings</div>
+      <div><strong>Pasteable HTML Format:</strong> <code>&lt;div class="block-content"&gt;</code> (FatherShops Ready • English LTR &amp; Arabic RTL)</div>
+      <div><strong>Description Images Embedded:</strong> 1 images (CDN URLs in Copy HTML)</div>
       <div><strong>Store Standards:</strong> 7–8 Days Delivery • Mada / Apple Pay / Visa / Mastercard • 7-Day Golden Guarantee</div>
     </div>
 
@@ -255,34 +264,122 @@
           <button class="copy-html-btn" onclick="copyCode('raw-en', this)">📋 Copy English HTML</button>
         </div>
         <div class="preview-pane">
-<div class="zelmiqo-product-description" dir="ltr">
-<h2>Beat the Heat Anywhere with Personal Mist Cooling &amp; Ambient Light</h2><p>Designed for desks, bedrooms, majlis corners, and work-from-home setups across Saudi Arabia, the <strong>Zelmiqo 3-in-1 Portable Air Cooler Fan</strong> combines a quiet cooling fan, fine-mist humidifier, and soothing 7-color LED night light in one compact USB-C unit.</p>
-  <h3>3-in-1 Cooling Fan, Mist Humidifier &amp; Night Light</h3>
-  <p>Dry indoor AC air can leave your room stuffy and your skin parched. This compact unit refreshes your personal space in seconds.</p><ul><li><strong>3 Wind Speeds:</strong> Switch smoothly between gentle breeze, steady desk airflow, and high-output cooling.</li><li><strong>3 Mist Modes:</strong> Add water—or cold ice water—to the top tank for an instant evaporative chill and balanced humidity.</li><li><strong>7-Color Ambient LED:</strong> Set a calm bedside glow or cycle through soft colors for evening relaxation.</li></ul>
-  <h3>Whisper-Quiet Airflow &amp; 1–3 Hour Auto Timer</h3>
-  <p>Stay focused during calls and sleep undisturbed at night thanks to low-noise fan blades and smart shut-off timers.</p><ul><li><strong>Quiet Motor Operation:</strong> Engineered for office desks, study rooms, and bedside tables without distracting hum.</li><li><strong>1H / 2H / 3H Timer:</strong> Set your preferred run time before sleeping so it powers down automatically.</li><li><strong>Adjustable Louver Blades:</strong> Direct the cool mist upward or straight toward your face and keyboard.</li></ul>
-  <h3>Top-Fill Tank with Leather Carry Handle</h3>
-  <p>No awkward upside-down refilling or heavy lifting—carry it from bedroom to kitchen or majlis with one hand.</p><ul><li><strong>Easy Top-Fill Design:</strong> Pour water or drop in ice cubes straight into the top reservoir with zero spills.</li><li><strong>Premium Leather-Style Strap:</strong> Lightweight, portable handle makes moving between rooms effortless.</li><li><strong>Cleanable Water Reservoir:</strong> Smooth interior wipes dry quickly to keep mist fresh every day.</li></ul>
-  <h3>Universal USB-C Power Compatibility</h3>
-  <p><img src="../all-images/images/products/3-in-1-portable-air-cooler-fan-with-humidifier-led-night-light/portable-cooler_16.webp" alt="Universal USB-C Power Compatibility" style="max-width:100%;height:auto;border-radius:10px;margin:12px 0;" /></p>
-  <p>Power it almost anywhere—at your desk, in your living room, or outdoors—using standard USB-C power sources.</p><ul><li><strong>Laptops &amp; PCs:</strong> Plug directly into your laptop USB port while working or studying.</li><li><strong>&ge;2A Wall Adapters:</strong> Connect to any 5V/2A (or higher) USB wall adapter for maximum fan and mist output.</li><li><strong>Power Banks &amp; Power Strips:</strong> Run effortlessly off portable power banks or multi-port USB power strips during trips or outdoor evenings.</li></ul>
-<p><strong>Stay cool and refreshed with Zelmiqo.</strong> Order now for <strong>7–8 days</strong> delivery across Saudi Arabia, pay securely with <strong>Mada, Apple Pay, Visa, or Mastercard</strong>, and shop with confidence under our <strong>7-Day Golden Guarantee</strong> and <strong>1-Year Hardware Warranty</strong>. Questions? Email <a href="mailto:zelmiqo@gmail.com">zelmiqo@gmail.com</a> or call/WhatsApp <strong>+916359268709</strong>.</p>
+<div class="block-content">
+<h2>❄️ Beat the Heat Anywhere with Personal Mist Cooling &amp; Ambient Light</h2>
+<p>Built for warm afternoons, home offices, bedrooms, and majlis corners across Saudi Arabia, the <strong>Zelmiqo 3-in-1 Portable Air Cooler Fan</strong> combines crisp airflow, fine evaporative mist humidification, and a soothing 7-color LED night light in one compact desktop unit.</p>
+<p>Simply fill the top tank with cold water or ice cubes, plug into any USB-C power source, and enjoy instant personal refreshment wherever you sit.</p>
+
+<h2>🌬️ 3-in-1 Cooling, Humidifying &amp; Smart Comfort Features</h2>
+
+<h3>✔ 3 Wind Speeds &amp; 3 Cooling Mist Modes</h3>
+<p>Switch smoothly between a gentle study breeze, steady desk airflow, and high-output cooling. Activate the ultrasonic mist spray to add refreshing moisture to dry AC-cooled rooms.</p>
+
+<h3>✔ 7-Color Ambient LED Night Light</h3>
+<p>Choose your favorite calming color or let the soft LED glow cycle gently to create a relaxing bedside or evening atmosphere.</p>
+
+<h3>✔ Whisper-Quiet Operation &amp; 1–3 Hour Auto Timer</h3>
+<p>Engineered with a low-noise motor for distraction-free focus and sleep, plus a convenient 1H / 2H / 3H timer that powers the unit down automatically.</p>
+
+<h3>✔ Top-Fill Ice-Ready Tank &amp; Leather Carry Handle</h3>
+<p>Pour water or drop ice cubes directly into the easy-access top reservoir with zero spills, and carry it effortlessly from room to room using the sleek leather-style strap.</p>
+
+<h2>🔌 Universal USB-C Power Compatibility</h2>
+<p><img src="../all-images/images/products/3-in-1-portable-air-cooler-fan-with-humidifier-led-night-light/portable-cooler_16.webp" alt="3-in"></p>
+<h3>✔ Plug In Anywhere — Desk, Bedside, or Travel</h3>
+<p>Powered via universal USB-C, this cooler runs seamlessly from laptops, PCs, 5V/2A+ wall adapters, power strips, and portable power banks—making it ideal for indoor desks and outdoor evening seating alike.</p>
+
+<h2>💡 Why You'll Love It</h2>
+<ul>
+<li><strong>Instant Evaporative Chill:</strong> Add ice water to noticeably cool the air blowing toward your face and workspace.</li>
+<li><strong>Adjustable Louver Blades:</strong> Tilt airflow up or down to target your exact sitting height.</li>
+<li><strong>Compact &amp; Portable:</strong> Lightweight footprint fits neatly on nightstands, study desks, and kitchen counters.</li>
+<li><strong>Easy-Clean Reservoir:</strong> Smooth top-fill tank wipes dry in seconds to keep mist fresh.</li>
+</ul>
+
+<h2>🔋 Product Specifications</h2>
+<ul>
+<li><strong>Functions:</strong> 3-in-1 Air Cooler Fan + Mist Humidifier + 7-Color LED Night Light</li>
+<li><strong>Wind &amp; Mist Settings:</strong> 3 Fan Speeds + 3 Mist Modes</li>
+<li><strong>Auto-Off Timer:</strong> 1H / 2H / 3H Smart Timer</li>
+<li><strong>Power Input:</strong> USB Type-C (5V / 2A recommended for full mist &amp; fan power)</li>
+<li><strong>Tank Design:</strong> Top-fill water &amp; ice-cube compatible reservoir with carry strap</li>
+</ul>
+
+<h2>📦 What's Included</h2>
+<ul>
+<li>1 × Zelmiqo 3-in-1 Portable Air Cooler Fan</li>
+<li>1 × USB-C Power Cable</li>
+<li>1 × User Manual</li>
+</ul>
+
+<h2>⚠️ Important Usage Information</h2>
+<ol>
+<li>Connect to a 5V/2A (or higher) USB adapter or power bank for maximum fan speed and mist output.</li>
+<li>Empty and dry the water tank when storing the cooler for extended periods, and use clean tap or filtered water only.</li>
+</ol>
+
+<h2>✨ Stay Cool &amp; Refreshed with Zelmiqo</h2>
+<p>Order today for reliable <strong>7–8 days</strong> delivery across Saudi Arabia, secure checkout with <strong>Mada, Apple Pay, Visa, or Mastercard</strong>, and peace of mind backed by our <strong>7-Day Golden Guarantee</strong> and <strong>1-Year Hardware Warranty</strong>. Questions? Reach us at <strong>zelmiqo@gmail.com</strong> or <strong>+916359268709</strong>.</p>
 </div>
         </div>
         <details class="raw-html-box">
           <summary>View / Inspect Raw Pasteable English HTML</summary>
-          <pre id="raw-en">&lt;div class=&quot;zelmiqo-product-description&quot; dir=&quot;ltr&quot;&gt;
-&lt;h2&gt;Beat the Heat Anywhere with Personal Mist Cooling &amp;amp; Ambient Light&lt;/h2&gt;&lt;p&gt;Designed for desks, bedrooms, majlis corners, and work-from-home setups across Saudi Arabia, the &lt;strong&gt;Zelmiqo 3-in-1 Portable Air Cooler Fan&lt;/strong&gt; combines a quiet cooling fan, fine-mist humidifier, and soothing 7-color LED night light in one compact USB-C unit.&lt;/p&gt;
-  &lt;h3&gt;3-in-1 Cooling Fan, Mist Humidifier &amp;amp; Night Light&lt;/h3&gt;
-  &lt;p&gt;Dry indoor AC air can leave your room stuffy and your skin parched. This compact unit refreshes your personal space in seconds.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;3 Wind Speeds:&lt;/strong&gt; Switch smoothly between gentle breeze, steady desk airflow, and high-output cooling.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;3 Mist Modes:&lt;/strong&gt; Add water—or cold ice water—to the top tank for an instant evaporative chill and balanced humidity.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;7-Color Ambient LED:&lt;/strong&gt; Set a calm bedside glow or cycle through soft colors for evening relaxation.&lt;/li&gt;&lt;/ul&gt;
-  &lt;h3&gt;Whisper-Quiet Airflow &amp;amp; 1–3 Hour Auto Timer&lt;/h3&gt;
-  &lt;p&gt;Stay focused during calls and sleep undisturbed at night thanks to low-noise fan blades and smart shut-off timers.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Quiet Motor Operation:&lt;/strong&gt; Engineered for office desks, study rooms, and bedside tables without distracting hum.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;1H / 2H / 3H Timer:&lt;/strong&gt; Set your preferred run time before sleeping so it powers down automatically.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Adjustable Louver Blades:&lt;/strong&gt; Direct the cool mist upward or straight toward your face and keyboard.&lt;/li&gt;&lt;/ul&gt;
-  &lt;h3&gt;Top-Fill Tank with Leather Carry Handle&lt;/h3&gt;
-  &lt;p&gt;No awkward upside-down refilling or heavy lifting—carry it from bedroom to kitchen or majlis with one hand.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Easy Top-Fill Design:&lt;/strong&gt; Pour water or drop in ice cubes straight into the top reservoir with zero spills.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Premium Leather-Style Strap:&lt;/strong&gt; Lightweight, portable handle makes moving between rooms effortless.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Cleanable Water Reservoir:&lt;/strong&gt; Smooth interior wipes dry quickly to keep mist fresh every day.&lt;/li&gt;&lt;/ul&gt;
-  &lt;h3&gt;Universal USB-C Power Compatibility&lt;/h3&gt;
-  &lt;p&gt;&lt;img src=&quot;https://cdn.fathershops.com/m/60/15974/0040/image/catalog/products-new-imgs/3-in-1-portable-air-cooler-fan-with-humidifier-led-night-light/portable-cooler_16.webp&quot; alt=&quot;Universal USB-C Power Compatibility&quot; style=&quot;max-width:100%;height:auto;border-radius:10px;margin:12px 0;&quot; /&gt;&lt;/p&gt;
-  &lt;p&gt;Power it almost anywhere—at your desk, in your living room, or outdoors—using standard USB-C power sources.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Laptops &amp;amp; PCs:&lt;/strong&gt; Plug directly into your laptop USB port while working or studying.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;&amp;ge;2A Wall Adapters:&lt;/strong&gt; Connect to any 5V/2A (or higher) USB wall adapter for maximum fan and mist output.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Power Banks &amp;amp; Power Strips:&lt;/strong&gt; Run effortlessly off portable power banks or multi-port USB power strips during trips or outdoor evenings.&lt;/li&gt;&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Stay cool and refreshed with Zelmiqo.&lt;/strong&gt; Order now for &lt;strong&gt;7–8 days&lt;/strong&gt; delivery across Saudi Arabia, pay securely with &lt;strong&gt;Mada, Apple Pay, Visa, or Mastercard&lt;/strong&gt;, and shop with confidence under our &lt;strong&gt;7-Day Golden Guarantee&lt;/strong&gt; and &lt;strong&gt;1-Year Hardware Warranty&lt;/strong&gt;. Questions? Email &lt;a href=&quot;mailto:zelmiqo@gmail.com&quot;&gt;zelmiqo@gmail.com&lt;/a&gt; or call/WhatsApp &lt;strong&gt;+916359268709&lt;/strong&gt;.&lt;/p&gt;
+          <pre id="raw-en">&lt;div class=&quot;block-content&quot;&gt;
+&lt;h2&gt;❄️ Beat the Heat Anywhere with Personal Mist Cooling &amp;amp; Ambient Light&lt;/h2&gt;
+&lt;p&gt;Built for warm afternoons, home offices, bedrooms, and majlis corners across Saudi Arabia, the &lt;strong&gt;Zelmiqo 3-in-1 Portable Air Cooler Fan&lt;/strong&gt; combines crisp airflow, fine evaporative mist humidification, and a soothing 7-color LED night light in one compact desktop unit.&lt;/p&gt;
+&lt;p&gt;Simply fill the top tank with cold water or ice cubes, plug into any USB-C power source, and enjoy instant personal refreshment wherever you sit.&lt;/p&gt;
+
+&lt;h2&gt;🌬️ 3-in-1 Cooling, Humidifying &amp;amp; Smart Comfort Features&lt;/h2&gt;
+
+&lt;h3&gt;✔ 3 Wind Speeds &amp;amp; 3 Cooling Mist Modes&lt;/h3&gt;
+&lt;p&gt;Switch smoothly between a gentle study breeze, steady desk airflow, and high-output cooling. Activate the ultrasonic mist spray to add refreshing moisture to dry AC-cooled rooms.&lt;/p&gt;
+
+&lt;h3&gt;✔ 7-Color Ambient LED Night Light&lt;/h3&gt;
+&lt;p&gt;Choose your favorite calming color or let the soft LED glow cycle gently to create a relaxing bedside or evening atmosphere.&lt;/p&gt;
+
+&lt;h3&gt;✔ Whisper-Quiet Operation &amp;amp; 1–3 Hour Auto Timer&lt;/h3&gt;
+&lt;p&gt;Engineered with a low-noise motor for distraction-free focus and sleep, plus a convenient 1H / 2H / 3H timer that powers the unit down automatically.&lt;/p&gt;
+
+&lt;h3&gt;✔ Top-Fill Ice-Ready Tank &amp;amp; Leather Carry Handle&lt;/h3&gt;
+&lt;p&gt;Pour water or drop ice cubes directly into the easy-access top reservoir with zero spills, and carry it effortlessly from room to room using the sleek leather-style strap.&lt;/p&gt;
+
+&lt;h2&gt;🔌 Universal USB-C Power Compatibility&lt;/h2&gt;
+&lt;p&gt;&lt;img src=&quot;https://cdn.fathershops.com/m/60/15974/0040/image/catalog/products-new-imgs/3-in-1-portable-air-cooler-fan-with-humidifier-led-night-light/portable-cooler_16.webp&quot; alt=&quot;3-in&quot;&gt;&lt;/p&gt;
+&lt;h3&gt;✔ Plug In Anywhere — Desk, Bedside, or Travel&lt;/h3&gt;
+&lt;p&gt;Powered via universal USB-C, this cooler runs seamlessly from laptops, PCs, 5V/2A+ wall adapters, power strips, and portable power banks—making it ideal for indoor desks and outdoor evening seating alike.&lt;/p&gt;
+
+&lt;h2&gt;💡 Why You&#x27;ll Love It&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Instant Evaporative Chill:&lt;/strong&gt; Add ice water to noticeably cool the air blowing toward your face and workspace.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Adjustable Louver Blades:&lt;/strong&gt; Tilt airflow up or down to target your exact sitting height.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Compact &amp;amp; Portable:&lt;/strong&gt; Lightweight footprint fits neatly on nightstands, study desks, and kitchen counters.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Easy-Clean Reservoir:&lt;/strong&gt; Smooth top-fill tank wipes dry in seconds to keep mist fresh.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2&gt;🔋 Product Specifications&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Functions:&lt;/strong&gt; 3-in-1 Air Cooler Fan + Mist Humidifier + 7-Color LED Night Light&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Wind &amp;amp; Mist Settings:&lt;/strong&gt; 3 Fan Speeds + 3 Mist Modes&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Auto-Off Timer:&lt;/strong&gt; 1H / 2H / 3H Smart Timer&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Power Input:&lt;/strong&gt; USB Type-C (5V / 2A recommended for full mist &amp;amp; fan power)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Tank Design:&lt;/strong&gt; Top-fill water &amp;amp; ice-cube compatible reservoir with carry strap&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2&gt;📦 What&#x27;s Included&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;1 × Zelmiqo 3-in-1 Portable Air Cooler Fan&lt;/li&gt;
+&lt;li&gt;1 × USB-C Power Cable&lt;/li&gt;
+&lt;li&gt;1 × User Manual&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2&gt;⚠️ Important Usage Information&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;Connect to a 5V/2A (or higher) USB adapter or power bank for maximum fan speed and mist output.&lt;/li&gt;
+&lt;li&gt;Empty and dry the water tank when storing the cooler for extended periods, and use clean tap or filtered water only.&lt;/li&gt;
+&lt;/ol&gt;
+
+&lt;h2&gt;✨ Stay Cool &amp;amp; Refreshed with Zelmiqo&lt;/h2&gt;
+&lt;p&gt;Order today for reliable &lt;strong&gt;7–8 days&lt;/strong&gt; delivery across Saudi Arabia, secure checkout with &lt;strong&gt;Mada, Apple Pay, Visa, or Mastercard&lt;/strong&gt;, and peace of mind backed by our &lt;strong&gt;7-Day Golden Guarantee&lt;/strong&gt; and &lt;strong&gt;1-Year Hardware Warranty&lt;/strong&gt;. Questions? Reach us at &lt;strong&gt;zelmiqo@gmail.com&lt;/strong&gt; or &lt;strong&gt;+916359268709&lt;/strong&gt;.&lt;/p&gt;
 &lt;/div&gt;</pre>
         </details>
       </div>
@@ -293,34 +390,122 @@
           <button class="copy-html-btn" onclick="copyCode('raw-ar', this)">📋 Copy Arabic HTML</button>
         </div>
         <div class="preview-pane">
-<div class="zelmiqo-product-description" dir="rtl" style="text-align:right;">
-<h2>تغلّب على الحر في أي مكان مع تبريد بالرذاذ وإضاءة مريحة</h2><p>مصمم خصيصاً للمكاتب، وغرف النوم، وزوايا الجلوس في أجواء المملكة، يجمع <strong>مكيف الهواء المحمول 3 في 1 من Zelmiqo</strong> بين مروحة تبريد هادئة، ومرطب جو برذاذ لطيف، وإضاءة ليلية بـ 7 ألوان في جهاز واحد مدمج يعمل بمنفذ USB-C.</p>
-  <h3>تبريد وترطيب وإضاءة ليلية في جهاز واحد</h3>
-  <p>هواء المكيفات الجاف يسبب إرهاقاً وجفافاً للبشرة، وهذا الجهاز المدمج ينعش مساحتك الشخصية خلال ثوانٍ بهواء رطب ولطيف.</p><ul><li><strong>3 سرعات للهواء:</strong> تحكم مرن بين النسيم الهادئ، والتهوية المكتبية، والتبريد القوي.</li><li><strong>3 مستويات للرذاذ:</strong> أضف الماء العادي أو الماء المثلج في الخزان العلوي لتحصل على برودة فورية وترطيب متوازن.</li><li><strong>إضاءة ليلية بـ 7 ألوان:</strong> ألوان هادئة مثالية لطاولة السرير أو أجواء الاسترخاء المسائية.</li></ul>
-  <h3>تشغيل هادئ جداً ومؤقت إيقاف ذكي 1–3 ساعات</h3>
-  <p>حافظ على تركيزك وقت العمل ونم بهدوء تام بفضل المروحة منخفضة الضجيج ومؤقت الإيقاف التلقائي.</p><ul><li><strong>محرك هادئ:</strong> مناسب لمكاتب العمل، وغرف الدراسة، وطاولة السرير بدون صوت مزعج.</li><li><strong>مؤقت 1 / 2 / 3 ساعات:</strong> اضبط وقت التشغيل قبل النوم ليغلق الجهاز تلقائياً ويوفر الطاقة.</li><li><strong>ريش قابلة للتوجيه:</strong> وجّه تيار الهواء البارد للأعلى أو مباشرة نحوك بكل سهولة.</li></ul>
-  <h3>خزان تعبئة علوي مع مقبض جلدي أنيق للحمل</h3>
-  <p>تصميم عملي يمنع انسكاب الماء ويسهّل عليك نقل المبرد من الغرفة إلى الصالة أو المكتب بيد واحدة.</p><ul><li><strong>تعبئة علوية مريحة:</strong> أضف الماء أو مكعبات الثلج مباشرة من الأعلى بدون فك أجزاء معقدة.</li><li><strong>مقبض حمل جلدي مرن:</strong> خفيف الوزن وسهل التنقل به في أي ركن بالبيت أو المكتب.</li><li><strong>سهل التنظيف:</strong> خزان داخلي أملس يسهل مسحه وتجفيفه للحفاظ على نقاء الرذاذ يومياً.</li></ul>
-  <h3>توافق شامل للطاقة عبر منفذ USB-C</h3>
-  <p><img src="../all-images/images/products/3-in-1-portable-air-cooler-fan-with-humidifier-led-night-light/portable-cooler_16.webp" alt="توافق شامل للطاقة عبر منفذ USB-C" style="max-width:100%;height:auto;border-radius:10px;margin:12px 0;" /></p>
-  <p>شغّله في أي مكان بسهولة سواء على مكتبك أو في الصالة أو أثناء الرحلات باستخدام مصادر طاقة USB-C المعتادة.</p><ul><li><strong>اللابتوب والكمبيوتر:</strong> وصّله مباشرة بمنفذ اللابتوب أثناء العمل أو الدراسة.</li><li><strong>أفياش الجدار بقوة 2A فأعلى:</strong> يعمل بأقصى كفاءة مع أي محول جداري 5V/2A أو أعلى.</li><li><strong>الباور بانك ومشتركات الطاقة:</strong> مثالي للتشغيل عبر الشواحن المتنقلة أو مشتركات الكهرباء المزودة بمنافذ USB.</li></ul>
-<p><strong>استمتع بهواء منعش طوال اليوم مع Zelmiqo.</strong> اطلبه الآن مع توصيل خلال <strong>7–8 أيام</strong> لكافة مدن المملكة، ودفع إلكتروني آمن عبر <strong>مدى، أبل باي، فيزا أو ماستركارد</strong>، مشمول بـ <strong>الضمان الذهبي لمدة 7 أيام</strong> و<strong>ضمان تشغيل لمدة سنة</strong>. للتواصل والدعم: <a href="mailto:zelmiqo@gmail.com">zelmiqo@gmail.com</a> أو <strong>+916359268709</strong>.</p>
+<div class="block-content" dir="rtl" style="text-align:right;">
+<h2>❄️ تبرّد في أي مكان مع مروحة التبريد بالرذاذ 3 في 1 وإضاءة ليلية</h2>
+<p>صُممت <strong>مروحة التبريد المحمولة 3 في 1 من Zelmiqo</strong> لتناسب المكاتب المنزلية وغرف النوم وزوايا المجالس في السعودية، حيث تجمع بين هواء منعش، وترطيب بالرذاذ البارد، وإضاءة ليلية هادئة بـ 7 ألوان في جهاز مكتبي مدمج.</p>
+<p>كل ما عليك هو تعبئة الخزان العلوي بالماء البارد أو مكعبات الثلج وتوصيلها بمنفذ USB-C للاستمتاع بانتعاش فوري في مكانك.</p>
+
+<h2>🌬️ تبريد بالرذاذ وترطيب ذكي لراحة يومية</h2>
+
+<h3>✔ 3 سرعات للهواء و3 مستويات للرذاذ</h3>
+<p>تنقّل بسهولة بين نسيم هادئ للدراسة أو تدفق هواء قوي للتبريد، مع تشغيل الرذاذ البارد لتخفيف جفاف الهواء داخل الغرف المكيفة.</p>
+
+<h3>✔ إضاءة ليلية LED بـ 7 ألوان هادئة</h3>
+<p>اختر اللون المفضل لديك أو شغّل التدرج اللوني اللطيف لإضفاء أجواء مريحة بجانب السرير أو على طاولة العمل ليلاً.</p>
+
+<h3>✔ تشغيل هادئ ومؤقت تلقائي 1–3 ساعات</h3>
+<p>محرك منخفض الضوضاء يناسب النوم والتركيز دون إزعاج، مع مؤقت إيقاف تلقائي (ساعة / ساعتين / 3 ساعات) لراحة بالك.</p>
+
+<h3>✔ تعبئة علوية سهلة ومقبض حمل أنيق</h3>
+<p>أضف الماء أو مكعبات الثلج مباشرة من الأعلى دون انسكاب، وانقل المروحة بسهولة بين الغرف بفضل حزام الحمل المريح.</p>
+
+<h2>🔌 توافق شامل مع طاقة USB-C</h2>
+<p><img src="../all-images/images/products/3-in-1-portable-air-cooler-fan-with-humidifier-led-night-light/portable-cooler_16.webp" alt="3-in"></p>
+<h3>✔ شغّلها في أي مكان — المكتب، الغرفة، أو الطلعات</h3>
+<p>تعمل عبر منفذ USB-C قياسي لتوصيلها بسهولة باللابتوب، أو أفياش الجدار (5V/2A فأعلى)، أو التوصيلات الكهربائية، أو الباور بانك المحمول.</p>
+
+<h2>💡 لماذا ستحب هذا المنتج؟</h2>
+<ul>
+<li><strong>برودة إضافية بالثلج:</strong> أضف مكعبات الثلج للخزان لتشعر بهواء أبرد وأكثر انتعاشاً.</li>
+<li><strong>ريش توجيه قابلة للتعديل:</strong> وجّه الهواء للأعلى أو للأسفل حسب مستوى جلوسك.</li>
+<li><strong>حجم عملي وخفيف:</strong> لا تشغل مساحة وتناسب الكومودينو ومكتب العمل.</li>
+<li><strong>خزان سهل التنظيف:</strong> تصميم علوي مريح يسهل تجفيفه يومياً للحفاظ على نقاء الرذاذ.</li>
+</ul>
+
+<h2>🔋 مواصفات المنتج</h2>
+<ul>
+<li><strong>الوظائف:</strong> مروحة تبريد + مرطب رذاذ + إضاءة ليلية 7 ألوان</li>
+<li><strong>السرعات والرذاذ:</strong> 3 سرعات مروحة + 3 أوضاع رذاذ</li>
+<li><strong>المؤقت الذكي:</strong> إيقاف تلقائي بعد 1 / 2 / 3 ساعات</li>
+<li><strong>منفذ الطاقة:</strong> USB-C (يُنصح بمصدر 5V / 2A لأفضل أداء)</li>
+<li><strong>تصميم الخزان:</strong> تعبئة علوية تدعم الماء ومكعبات الثلج مع حزام حمل</li>
+</ul>
+
+<h2>📦 محتويات العلبة</h2>
+<ul>
+<li>1 × مروحة التبريد المحمولة 3 في 1 من Zelmiqo</li>
+<li>1 × سلك طاقة USB-C</li>
+<li>1 × دليل الاستخدام</li>
+</ul>
+
+<h2>⚠️ معلومات مهمة للاستخدام</h2>
+<ol>
+<li>للحصول على أقوى دفع هواء وكثافة رذاذ، يُنصح بتوصيل المروحة بشاحن أو باور بانك بقدرة 5V/2A أو أعلى.</li>
+<li>يُفضّل تفريغ الخزان وتجفيفه عند عدم استخدام الجهاز لفترات طويلة، واستخدام ماء نظيف فقط.</li>
+</ol>
+
+<h2>✨ انعم بالانتعاش اليومي مع Zelmiqo</h2>
+<p>اطلب الآن مع توصيل خلال <strong>7–8 أيام</strong> لكافة مدن المملكة، ودفع آمن عبر <strong>مدى، أبل باي، فيزا وماستركارد</strong>، وخدمة مضمونة بـ <strong>الضمان الذهبي لمدة 7 أيام</strong> و<strong>ضمان تشغيل لمدة سنة</strong>. للتواصل: <strong>zelmiqo@gmail.com</strong> أو <strong>+916359268709</strong>.</p>
 </div>
         </div>
         <details class="raw-html-box">
           <summary>View / Inspect Raw Pasteable Arabic HTML</summary>
-          <pre id="raw-ar">&lt;div class=&quot;zelmiqo-product-description&quot; dir=&quot;rtl&quot; style=&quot;text-align:right;&quot;&gt;
-&lt;h2&gt;تغلّب على الحر في أي مكان مع تبريد بالرذاذ وإضاءة مريحة&lt;/h2&gt;&lt;p&gt;مصمم خصيصاً للمكاتب، وغرف النوم، وزوايا الجلوس في أجواء المملكة، يجمع &lt;strong&gt;مكيف الهواء المحمول 3 في 1 من Zelmiqo&lt;/strong&gt; بين مروحة تبريد هادئة، ومرطب جو برذاذ لطيف، وإضاءة ليلية بـ 7 ألوان في جهاز واحد مدمج يعمل بمنفذ USB-C.&lt;/p&gt;
-  &lt;h3&gt;تبريد وترطيب وإضاءة ليلية في جهاز واحد&lt;/h3&gt;
-  &lt;p&gt;هواء المكيفات الجاف يسبب إرهاقاً وجفافاً للبشرة، وهذا الجهاز المدمج ينعش مساحتك الشخصية خلال ثوانٍ بهواء رطب ولطيف.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;3 سرعات للهواء:&lt;/strong&gt; تحكم مرن بين النسيم الهادئ، والتهوية المكتبية، والتبريد القوي.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;3 مستويات للرذاذ:&lt;/strong&gt; أضف الماء العادي أو الماء المثلج في الخزان العلوي لتحصل على برودة فورية وترطيب متوازن.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;إضاءة ليلية بـ 7 ألوان:&lt;/strong&gt; ألوان هادئة مثالية لطاولة السرير أو أجواء الاسترخاء المسائية.&lt;/li&gt;&lt;/ul&gt;
-  &lt;h3&gt;تشغيل هادئ جداً ومؤقت إيقاف ذكي 1–3 ساعات&lt;/h3&gt;
-  &lt;p&gt;حافظ على تركيزك وقت العمل ونم بهدوء تام بفضل المروحة منخفضة الضجيج ومؤقت الإيقاف التلقائي.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;محرك هادئ:&lt;/strong&gt; مناسب لمكاتب العمل، وغرف الدراسة، وطاولة السرير بدون صوت مزعج.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;مؤقت 1 / 2 / 3 ساعات:&lt;/strong&gt; اضبط وقت التشغيل قبل النوم ليغلق الجهاز تلقائياً ويوفر الطاقة.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;ريش قابلة للتوجيه:&lt;/strong&gt; وجّه تيار الهواء البارد للأعلى أو مباشرة نحوك بكل سهولة.&lt;/li&gt;&lt;/ul&gt;
-  &lt;h3&gt;خزان تعبئة علوي مع مقبض جلدي أنيق للحمل&lt;/h3&gt;
-  &lt;p&gt;تصميم عملي يمنع انسكاب الماء ويسهّل عليك نقل المبرد من الغرفة إلى الصالة أو المكتب بيد واحدة.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;تعبئة علوية مريحة:&lt;/strong&gt; أضف الماء أو مكعبات الثلج مباشرة من الأعلى بدون فك أجزاء معقدة.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;مقبض حمل جلدي مرن:&lt;/strong&gt; خفيف الوزن وسهل التنقل به في أي ركن بالبيت أو المكتب.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;سهل التنظيف:&lt;/strong&gt; خزان داخلي أملس يسهل مسحه وتجفيفه للحفاظ على نقاء الرذاذ يومياً.&lt;/li&gt;&lt;/ul&gt;
-  &lt;h3&gt;توافق شامل للطاقة عبر منفذ USB-C&lt;/h3&gt;
-  &lt;p&gt;&lt;img src=&quot;https://cdn.fathershops.com/m/60/15974/0040/image/catalog/products-new-imgs/3-in-1-portable-air-cooler-fan-with-humidifier-led-night-light/portable-cooler_16.webp&quot; alt=&quot;توافق شامل للطاقة عبر منفذ USB-C&quot; style=&quot;max-width:100%;height:auto;border-radius:10px;margin:12px 0;&quot; /&gt;&lt;/p&gt;
-  &lt;p&gt;شغّله في أي مكان بسهولة سواء على مكتبك أو في الصالة أو أثناء الرحلات باستخدام مصادر طاقة USB-C المعتادة.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;اللابتوب والكمبيوتر:&lt;/strong&gt; وصّله مباشرة بمنفذ اللابتوب أثناء العمل أو الدراسة.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;أفياش الجدار بقوة 2A فأعلى:&lt;/strong&gt; يعمل بأقصى كفاءة مع أي محول جداري 5V/2A أو أعلى.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;الباور بانك ومشتركات الطاقة:&lt;/strong&gt; مثالي للتشغيل عبر الشواحن المتنقلة أو مشتركات الكهرباء المزودة بمنافذ USB.&lt;/li&gt;&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;استمتع بهواء منعش طوال اليوم مع Zelmiqo.&lt;/strong&gt; اطلبه الآن مع توصيل خلال &lt;strong&gt;7–8 أيام&lt;/strong&gt; لكافة مدن المملكة، ودفع إلكتروني آمن عبر &lt;strong&gt;مدى، أبل باي، فيزا أو ماستركارد&lt;/strong&gt;، مشمول بـ &lt;strong&gt;الضمان الذهبي لمدة 7 أيام&lt;/strong&gt; و&lt;strong&gt;ضمان تشغيل لمدة سنة&lt;/strong&gt;. للتواصل والدعم: &lt;a href=&quot;mailto:zelmiqo@gmail.com&quot;&gt;zelmiqo@gmail.com&lt;/a&gt; أو &lt;strong&gt;+916359268709&lt;/strong&gt;.&lt;/p&gt;
+          <pre id="raw-ar">&lt;div class=&quot;block-content&quot; dir=&quot;rtl&quot; style=&quot;text-align:right;&quot;&gt;
+&lt;h2&gt;❄️ تبرّد في أي مكان مع مروحة التبريد بالرذاذ 3 في 1 وإضاءة ليلية&lt;/h2&gt;
+&lt;p&gt;صُممت &lt;strong&gt;مروحة التبريد المحمولة 3 في 1 من Zelmiqo&lt;/strong&gt; لتناسب المكاتب المنزلية وغرف النوم وزوايا المجالس في السعودية، حيث تجمع بين هواء منعش، وترطيب بالرذاذ البارد، وإضاءة ليلية هادئة بـ 7 ألوان في جهاز مكتبي مدمج.&lt;/p&gt;
+&lt;p&gt;كل ما عليك هو تعبئة الخزان العلوي بالماء البارد أو مكعبات الثلج وتوصيلها بمنفذ USB-C للاستمتاع بانتعاش فوري في مكانك.&lt;/p&gt;
+
+&lt;h2&gt;🌬️ تبريد بالرذاذ وترطيب ذكي لراحة يومية&lt;/h2&gt;
+
+&lt;h3&gt;✔ 3 سرعات للهواء و3 مستويات للرذاذ&lt;/h3&gt;
+&lt;p&gt;تنقّل بسهولة بين نسيم هادئ للدراسة أو تدفق هواء قوي للتبريد، مع تشغيل الرذاذ البارد لتخفيف جفاف الهواء داخل الغرف المكيفة.&lt;/p&gt;
+
+&lt;h3&gt;✔ إضاءة ليلية LED بـ 7 ألوان هادئة&lt;/h3&gt;
+&lt;p&gt;اختر اللون المفضل لديك أو شغّل التدرج اللوني اللطيف لإضفاء أجواء مريحة بجانب السرير أو على طاولة العمل ليلاً.&lt;/p&gt;
+
+&lt;h3&gt;✔ تشغيل هادئ ومؤقت تلقائي 1–3 ساعات&lt;/h3&gt;
+&lt;p&gt;محرك منخفض الضوضاء يناسب النوم والتركيز دون إزعاج، مع مؤقت إيقاف تلقائي (ساعة / ساعتين / 3 ساعات) لراحة بالك.&lt;/p&gt;
+
+&lt;h3&gt;✔ تعبئة علوية سهلة ومقبض حمل أنيق&lt;/h3&gt;
+&lt;p&gt;أضف الماء أو مكعبات الثلج مباشرة من الأعلى دون انسكاب، وانقل المروحة بسهولة بين الغرف بفضل حزام الحمل المريح.&lt;/p&gt;
+
+&lt;h2&gt;🔌 توافق شامل مع طاقة USB-C&lt;/h2&gt;
+&lt;p&gt;&lt;img src=&quot;https://cdn.fathershops.com/m/60/15974/0040/image/catalog/products-new-imgs/3-in-1-portable-air-cooler-fan-with-humidifier-led-night-light/portable-cooler_16.webp&quot; alt=&quot;3-in&quot;&gt;&lt;/p&gt;
+&lt;h3&gt;✔ شغّلها في أي مكان — المكتب، الغرفة، أو الطلعات&lt;/h3&gt;
+&lt;p&gt;تعمل عبر منفذ USB-C قياسي لتوصيلها بسهولة باللابتوب، أو أفياش الجدار (5V/2A فأعلى)، أو التوصيلات الكهربائية، أو الباور بانك المحمول.&lt;/p&gt;
+
+&lt;h2&gt;💡 لماذا ستحب هذا المنتج؟&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;برودة إضافية بالثلج:&lt;/strong&gt; أضف مكعبات الثلج للخزان لتشعر بهواء أبرد وأكثر انتعاشاً.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;ريش توجيه قابلة للتعديل:&lt;/strong&gt; وجّه الهواء للأعلى أو للأسفل حسب مستوى جلوسك.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;حجم عملي وخفيف:&lt;/strong&gt; لا تشغل مساحة وتناسب الكومودينو ومكتب العمل.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;خزان سهل التنظيف:&lt;/strong&gt; تصميم علوي مريح يسهل تجفيفه يومياً للحفاظ على نقاء الرذاذ.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2&gt;🔋 مواصفات المنتج&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;الوظائف:&lt;/strong&gt; مروحة تبريد + مرطب رذاذ + إضاءة ليلية 7 ألوان&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;السرعات والرذاذ:&lt;/strong&gt; 3 سرعات مروحة + 3 أوضاع رذاذ&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;المؤقت الذكي:&lt;/strong&gt; إيقاف تلقائي بعد 1 / 2 / 3 ساعات&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;منفذ الطاقة:&lt;/strong&gt; USB-C (يُنصح بمصدر 5V / 2A لأفضل أداء)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;تصميم الخزان:&lt;/strong&gt; تعبئة علوية تدعم الماء ومكعبات الثلج مع حزام حمل&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2&gt;📦 محتويات العلبة&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;1 × مروحة التبريد المحمولة 3 في 1 من Zelmiqo&lt;/li&gt;
+&lt;li&gt;1 × سلك طاقة USB-C&lt;/li&gt;
+&lt;li&gt;1 × دليل الاستخدام&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2&gt;⚠️ معلومات مهمة للاستخدام&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;للحصول على أقوى دفع هواء وكثافة رذاذ، يُنصح بتوصيل المروحة بشاحن أو باور بانك بقدرة 5V/2A أو أعلى.&lt;/li&gt;
+&lt;li&gt;يُفضّل تفريغ الخزان وتجفيفه عند عدم استخدام الجهاز لفترات طويلة، واستخدام ماء نظيف فقط.&lt;/li&gt;
+&lt;/ol&gt;
+
+&lt;h2&gt;✨ انعم بالانتعاش اليومي مع Zelmiqo&lt;/h2&gt;
+&lt;p&gt;اطلب الآن مع توصيل خلال &lt;strong&gt;7–8 أيام&lt;/strong&gt; لكافة مدن المملكة، ودفع آمن عبر &lt;strong&gt;مدى، أبل باي، فيزا وماستركارد&lt;/strong&gt;، وخدمة مضمونة بـ &lt;strong&gt;الضمان الذهبي لمدة 7 أيام&lt;/strong&gt; و&lt;strong&gt;ضمان تشغيل لمدة سنة&lt;/strong&gt;. للتواصل: &lt;strong&gt;zelmiqo@gmail.com&lt;/strong&gt; أو &lt;strong&gt;+916359268709&lt;/strong&gt;.&lt;/p&gt;
 &lt;/div&gt;</pre>
         </details>
       </div>

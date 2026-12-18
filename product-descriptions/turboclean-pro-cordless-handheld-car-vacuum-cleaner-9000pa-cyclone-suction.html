@@ -168,27 +168,34 @@
       padding: 22px;
     }
     .preview-pane h2 {
-      font-size: 20px;
+      font-size: 19px;
       color: var(--navy);
-      margin-bottom: 10px;
-    }
-    .preview-pane h3 {
-      font-size: 16px;
-      color: var(--navy);
-      margin: 22px 0 8px;
+      margin: 22px 0 10px;
       padding-top: 14px;
       border-top: 1px solid var(--border);
+    }
+    .preview-pane .block-content > h2:first-child {
+      margin-top: 0;
+      padding-top: 0;
+      border-top: none;
+    }
+    .preview-pane h3 {
+      font-size: 15px;
+      color: var(--navy);
+      margin: 14px 0 6px;
     }
     .preview-pane p {
       font-size: 14px;
       color: var(--text);
       margin-bottom: 10px;
     }
-    .preview-pane ul {
+    .preview-pane ul,
+    .preview-pane ol {
       margin: 8px 0 14px 20px;
       font-size: 14px;
     }
-    .preview-pane [dir="rtl"] ul {
+    .preview-pane [dir="rtl"] ul,
+    .preview-pane [dir="rtl"] ol {
       margin: 8px 20px 14px 0;
     }
     .preview-pane li {
@@ -197,8 +204,10 @@
     .preview-pane img {
       display: block;
       max-width: 100%;
+      height: auto;
       border: 1px solid var(--border);
       border-radius: 10px;
+      margin: 12px 0;
       box-shadow: 0 2px 8px rgba(0,0,0,0.06);
     }
     details.raw-html-box {
@@ -243,8 +252,8 @@
 
   <div class="container">
     <div class="meta-strip">
-      <div><strong>Pasteable HTML Format:</strong> Ready for FatherShops Product Description (English LTR &amp; Arabic RTL)</div>
-      <div><strong>Description Images Embedded:</strong> 4 images mapped to exact headings</div>
+      <div><strong>Pasteable HTML Format:</strong> <code>&lt;div class="block-content"&gt;</code> (FatherShops Ready • English LTR &amp; Arabic RTL)</div>
+      <div><strong>Description Images Embedded:</strong> 0 images (CDN URLs in Copy HTML)</div>
       <div><strong>Store Standards:</strong> 7–8 Days Delivery • Mada / Apple Pay / Visa / Mastercard • 7-Day Golden Guarantee</div>
     </div>
 
@@ -255,32 +264,92 @@
           <button class="copy-html-btn" onclick="copyCode('raw-en', this)">📋 Copy English HTML</button>
         </div>
         <div class="preview-pane">
-<div class="zelmiqo-product-description" dir="ltr">
-<h2>Keep Your Car &amp; Majlis Spotless in Minutes—No Cords Attached</h2><p>Fine desert dust, sand, snack crumbs, and pet hair never stand a chance against the <strong>TurboClean Pro Cordless Handheld Car Vacuum Cleaner</strong> from Zelmiqo. Packing an impressive 9000Pa cyclone suction motor into a lightweight, cordless body with USB-C charging, it reaches deep between car seats, console crevices, and home sofas effortlessly.</p>
-  <h3>9000Pa High-Speed Cyclone Suction Power</h3>
-  <p>Driven by a high-RPM brushless motor, TurboClean Pro generates 9000Pa of concentrated cyclone suction to lift stubborn dirt in a single pass.</p><ul><li><strong>Clears Desert Sand &amp; Dust:</strong> Pulls fine grit out of floor mats, cup holders, and seat rails.</li><li><strong>Handles Crumbs &amp; Debris:</strong> Effortlessly vacuums coffee grounds, dry snacks, and daily clutter.</li><li><strong>Consistent Airflow Design:</strong> Cyclone separation keeps suction strong as the dust bin fills.</li></ul>
-  <h3>Cordless Freedom with Convenient USB-C Charging</h3>
-  <p>Stop dragging heavy extension cords to your driveway or relying on weak 12V cigarette-lighter plugs. TurboClean Pro gives you total wireless mobility anywhere.</p><ul><li><strong>True Cordless Convenience:</strong> Move freely around your SUV, trunk, garage, or living room.</li><li><strong>Universal USB-C Fast Recharge:</strong> Charge in your car, at your desk, or with a power bank.</li><li><strong>Compact Glove-Box Size:</strong> Stores neatly in your door pocket or trunk organizer so it is always ready.</li></ul>
-  <h3>Multi-Nozzle Precision Kit for Every Tight Corner</h3>
-  <p>Every surface demands the right tool. TurboClean Pro includes dedicated snap-on attachments to tackle tight gaps, upholstery, and delicate vents alike.</p><ul><li><strong>Extended Crevice Nozzle:</strong> Reaches deep between seats, door pockets, and window tracks.</li><li><strong>Soft Dusting Brush:</strong> Gently lifts dust from AC vents, dashboard screens, and keyboards.</li><li><strong>One-Click Dust Cup Empty:</strong> Hygienic quick-release bin empties cleanly without messy hands.</li></ul>
-  <h3>Washable HEPA Filter &amp;amp; Zelmiqo Store Guarantee</h3>
-  <p>Built to save you money on replacement bags and keep exhaust air clean, TurboClean Pro features a reusable high-efficiency HEPA filter—backed by Zelmiqo's full Saudi customer protection.</p><ul><li><strong>Washable HEPA Filtration:</strong> Traps fine dust particles; simply rinse, air-dry, and reuse.</li><li><strong>Lightweight Ergonomic Grip:</strong> Comfortable one-handed control without wrist fatigue.</li><li><strong>Protected by Zelmiqo:</strong> Includes our 7-Day Golden Guarantee and 1-Year Hardware Warranty.</li></ul>
-<p>Keep your ride showroom-fresh with the <strong>TurboClean Pro Cordless Handheld Car Vacuum Cleaner</strong> from Zelmiqo—shipped across Saudi Arabia in <strong>7–8 days</strong>. Pay securely with <strong>Mada, Apple Pay, Visa, or Mastercard</strong>, backed by our <strong>7-Day Golden Guarantee</strong> and <strong>1-Year Hardware Warranty</strong>. Questions? Email <strong>zelmiqo@gmail.com</strong> or call <strong>+916359268709</strong>.</p>
+<div class="block-content">
+<h2>🚗 Keep Your Car &amp; Majlis Spotless in Minutes—No Cords Attached</h2>
+<p>Fine desert dust, sand, snack crumbs, and pet hair never stand a chance against the <strong>TurboClean Pro Cordless Handheld Car Vacuum Cleaner</strong> from Zelmiqo. Packing an impressive 9000Pa cyclone suction motor into a lightweight, cordless body with USB-C charging, it reaches deep between car seats, console crevices, and home sofas effortlessly.</p>
+
+<h2>💡 Why You'll Love It</h2>
+<h3>🌪️ 9000Pa High-Speed Cyclone Suction Power</h3>
+<p>Driven by a high-RPM motor, TurboClean Pro generates 9000Pa of concentrated cyclone suction to lift stubborn desert sand, fine grit, coffee grounds, and crumbs from floor mats and seat rails in a single pass.</p>
+<h3>🔋 Cordless Freedom with Universal USB-C Charging</h3>
+<p>Stop dragging heavy extension cords to your driveway or relying on weak 12V plugs. Move freely around your SUV, trunk, or living room, and recharge conveniently via USB-C in your car or with a power bank.</p>
+<h3>🧰 Multi-Nozzle Precision Kit for Every Tight Corner</h3>
+<p>Includes an extended crevice nozzle for deep seat gaps and window tracks, plus a soft dusting brush for AC vents, dashboard screens, and keyboards—with a one-click dust cup for hygienic emptying.</p>
+<h3>🧼 Washable HEPA Filter for Clean Exhaust Air</h3>
+<p>Traps microscopic dust particles and rinses clean under water so you save money on replacement bags while keeping suction strong.</p>
+
+<h2>🔋 Product Specifications</h2>
+<ul>
+<li><strong>Suction Power:</strong> 9000Pa high-speed cyclone suction</li>
+<li><strong>Filtration:</strong> Reusable washable HEPA filter</li>
+<li><strong>Power &amp; Charging:</strong> Cordless rechargeable battery with USB-C charging</li>
+<li><strong>Dust Bin:</strong> Quick-release one-click empty dust cup</li>
+<li><strong>Form Factor:</strong> Compact, glove-box friendly lightweight handheld body</li>
+</ul>
+
+<h2>📦 What's Included</h2>
+<ul>
+<li>✔ TurboClean Pro Cordless Handheld Car Vacuum Cleaner</li>
+<li>✔ Extended Crevice Nozzle</li>
+<li>✔ Soft Dusting Brush Head</li>
+<li>✔ Washable HEPA Filter</li>
+<li>✔ USB-C Charging Cable</li>
+</ul>
+
+<h2>⚠️ Important Usage Information</h2>
+<ul>
+<li>Ensure the washable HEPA filter is completely dry before placing it back inside the vacuum.</li>
+<li>Built for dry debris, sand, dust, and crumbs—do not use to vacuum water or wet spills.</li>
+<li>Empty the dust cup and tap out the filter regularly to maintain full 9000Pa cyclone airflow.</li>
+</ul>
+
+<h2>✨ Keep Your Ride Showroom-Clean Without Effort</h2>
+<p>Order the <strong>TurboClean Pro Cordless Handheld Car Vacuum Cleaner</strong> from Zelmiqo today with fast <strong>7–8 days</strong> delivery across Saudi Arabia. Pay securely via <strong>Mada, Apple Pay, Visa, or Mastercard</strong>—backed by our <strong>7-Day Golden Guarantee</strong> and <strong>1-Year Hardware Warranty</strong>. Questions? Contact us at <strong>zelmiqo@gmail.com</strong> or <strong>+916359268709</strong>.</p>
 </div>
         </div>
         <details class="raw-html-box">
           <summary>View / Inspect Raw Pasteable English HTML</summary>
-          <pre id="raw-en">&lt;div class=&quot;zelmiqo-product-description&quot; dir=&quot;ltr&quot;&gt;
-&lt;h2&gt;Keep Your Car &amp;amp; Majlis Spotless in Minutes—No Cords Attached&lt;/h2&gt;&lt;p&gt;Fine desert dust, sand, snack crumbs, and pet hair never stand a chance against the &lt;strong&gt;TurboClean Pro Cordless Handheld Car Vacuum Cleaner&lt;/strong&gt; from Zelmiqo. Packing an impressive 9000Pa cyclone suction motor into a lightweight, cordless body with USB-C charging, it reaches deep between car seats, console crevices, and home sofas effortlessly.&lt;/p&gt;
-  &lt;h3&gt;9000Pa High-Speed Cyclone Suction Power&lt;/h3&gt;
-  &lt;p&gt;Driven by a high-RPM brushless motor, TurboClean Pro generates 9000Pa of concentrated cyclone suction to lift stubborn dirt in a single pass.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Clears Desert Sand &amp;amp; Dust:&lt;/strong&gt; Pulls fine grit out of floor mats, cup holders, and seat rails.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Handles Crumbs &amp;amp; Debris:&lt;/strong&gt; Effortlessly vacuums coffee grounds, dry snacks, and daily clutter.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Consistent Airflow Design:&lt;/strong&gt; Cyclone separation keeps suction strong as the dust bin fills.&lt;/li&gt;&lt;/ul&gt;
-  &lt;h3&gt;Cordless Freedom with Convenient USB-C Charging&lt;/h3&gt;
-  &lt;p&gt;Stop dragging heavy extension cords to your driveway or relying on weak 12V cigarette-lighter plugs. TurboClean Pro gives you total wireless mobility anywhere.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;True Cordless Convenience:&lt;/strong&gt; Move freely around your SUV, trunk, garage, or living room.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Universal USB-C Fast Recharge:&lt;/strong&gt; Charge in your car, at your desk, or with a power bank.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Compact Glove-Box Size:&lt;/strong&gt; Stores neatly in your door pocket or trunk organizer so it is always ready.&lt;/li&gt;&lt;/ul&gt;
-  &lt;h3&gt;Multi-Nozzle Precision Kit for Every Tight Corner&lt;/h3&gt;
-  &lt;p&gt;Every surface demands the right tool. TurboClean Pro includes dedicated snap-on attachments to tackle tight gaps, upholstery, and delicate vents alike.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Extended Crevice Nozzle:&lt;/strong&gt; Reaches deep between seats, door pockets, and window tracks.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Soft Dusting Brush:&lt;/strong&gt; Gently lifts dust from AC vents, dashboard screens, and keyboards.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;One-Click Dust Cup Empty:&lt;/strong&gt; Hygienic quick-release bin empties cleanly without messy hands.&lt;/li&gt;&lt;/ul&gt;
-  &lt;h3&gt;Washable HEPA Filter &amp;amp;amp; Zelmiqo Store Guarantee&lt;/h3&gt;
-  &lt;p&gt;Built to save you money on replacement bags and keep exhaust air clean, TurboClean Pro features a reusable high-efficiency HEPA filter—backed by Zelmiqo&#x27;s full Saudi customer protection.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Washable HEPA Filtration:&lt;/strong&gt; Traps fine dust particles; simply rinse, air-dry, and reuse.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Lightweight Ergonomic Grip:&lt;/strong&gt; Comfortable one-handed control without wrist fatigue.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Protected by Zelmiqo:&lt;/strong&gt; Includes our 7-Day Golden Guarantee and 1-Year Hardware Warranty.&lt;/li&gt;&lt;/ul&gt;
-&lt;p&gt;Keep your ride showroom-fresh with the &lt;strong&gt;TurboClean Pro Cordless Handheld Car Vacuum Cleaner&lt;/strong&gt; from Zelmiqo—shipped across Saudi Arabia in &lt;strong&gt;7–8 days&lt;/strong&gt;. Pay securely with &lt;strong&gt;Mada, Apple Pay, Visa, or Mastercard&lt;/strong&gt;, backed by our &lt;strong&gt;7-Day Golden Guarantee&lt;/strong&gt; and &lt;strong&gt;1-Year Hardware Warranty&lt;/strong&gt;. Questions? Email &lt;strong&gt;zelmiqo@gmail.com&lt;/strong&gt; or call &lt;strong&gt;+916359268709&lt;/strong&gt;.&lt;/p&gt;
+          <pre id="raw-en">&lt;div class=&quot;block-content&quot;&gt;
+&lt;h2&gt;🚗 Keep Your Car &amp;amp; Majlis Spotless in Minutes—No Cords Attached&lt;/h2&gt;
+&lt;p&gt;Fine desert dust, sand, snack crumbs, and pet hair never stand a chance against the &lt;strong&gt;TurboClean Pro Cordless Handheld Car Vacuum Cleaner&lt;/strong&gt; from Zelmiqo. Packing an impressive 9000Pa cyclone suction motor into a lightweight, cordless body with USB-C charging, it reaches deep between car seats, console crevices, and home sofas effortlessly.&lt;/p&gt;
+
+&lt;h2&gt;💡 Why You&#x27;ll Love It&lt;/h2&gt;
+&lt;h3&gt;🌪️ 9000Pa High-Speed Cyclone Suction Power&lt;/h3&gt;
+&lt;p&gt;Driven by a high-RPM motor, TurboClean Pro generates 9000Pa of concentrated cyclone suction to lift stubborn desert sand, fine grit, coffee grounds, and crumbs from floor mats and seat rails in a single pass.&lt;/p&gt;
+&lt;h3&gt;🔋 Cordless Freedom with Universal USB-C Charging&lt;/h3&gt;
+&lt;p&gt;Stop dragging heavy extension cords to your driveway or relying on weak 12V plugs. Move freely around your SUV, trunk, or living room, and recharge conveniently via USB-C in your car or with a power bank.&lt;/p&gt;
+&lt;h3&gt;🧰 Multi-Nozzle Precision Kit for Every Tight Corner&lt;/h3&gt;
+&lt;p&gt;Includes an extended crevice nozzle for deep seat gaps and window tracks, plus a soft dusting brush for AC vents, dashboard screens, and keyboards—with a one-click dust cup for hygienic emptying.&lt;/p&gt;
+&lt;h3&gt;🧼 Washable HEPA Filter for Clean Exhaust Air&lt;/h3&gt;
+&lt;p&gt;Traps microscopic dust particles and rinses clean under water so you save money on replacement bags while keeping suction strong.&lt;/p&gt;
+
+&lt;h2&gt;🔋 Product Specifications&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Suction Power:&lt;/strong&gt; 9000Pa high-speed cyclone suction&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Filtration:&lt;/strong&gt; Reusable washable HEPA filter&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Power &amp;amp; Charging:&lt;/strong&gt; Cordless rechargeable battery with USB-C charging&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Dust Bin:&lt;/strong&gt; Quick-release one-click empty dust cup&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Form Factor:&lt;/strong&gt; Compact, glove-box friendly lightweight handheld body&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2&gt;📦 What&#x27;s Included&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;✔ TurboClean Pro Cordless Handheld Car Vacuum Cleaner&lt;/li&gt;
+&lt;li&gt;✔ Extended Crevice Nozzle&lt;/li&gt;
+&lt;li&gt;✔ Soft Dusting Brush Head&lt;/li&gt;
+&lt;li&gt;✔ Washable HEPA Filter&lt;/li&gt;
+&lt;li&gt;✔ USB-C Charging Cable&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2&gt;⚠️ Important Usage Information&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Ensure the washable HEPA filter is completely dry before placing it back inside the vacuum.&lt;/li&gt;
+&lt;li&gt;Built for dry debris, sand, dust, and crumbs—do not use to vacuum water or wet spills.&lt;/li&gt;
+&lt;li&gt;Empty the dust cup and tap out the filter regularly to maintain full 9000Pa cyclone airflow.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2&gt;✨ Keep Your Ride Showroom-Clean Without Effort&lt;/h2&gt;
+&lt;p&gt;Order the &lt;strong&gt;TurboClean Pro Cordless Handheld Car Vacuum Cleaner&lt;/strong&gt; from Zelmiqo today with fast &lt;strong&gt;7–8 days&lt;/strong&gt; delivery across Saudi Arabia. Pay securely via &lt;strong&gt;Mada, Apple Pay, Visa, or Mastercard&lt;/strong&gt;—backed by our &lt;strong&gt;7-Day Golden Guarantee&lt;/strong&gt; and &lt;strong&gt;1-Year Hardware Warranty&lt;/strong&gt;. Questions? Contact us at &lt;strong&gt;zelmiqo@gmail.com&lt;/strong&gt; or &lt;strong&gt;+916359268709&lt;/strong&gt;.&lt;/p&gt;
 &lt;/div&gt;</pre>
         </details>
       </div>
@@ -291,32 +360,92 @@
           <button class="copy-html-btn" onclick="copyCode('raw-ar', this)">📋 Copy Arabic HTML</button>
         </div>
         <div class="preview-pane">
-<div class="zelmiqo-product-description" dir="rtl" style="text-align:right;">
-<h2>نظافة فائقة لسيارتك ومجلسك في دقائق بدون أي أسلاك</h2><p>الغبار الناعم، رمل الصحراء، فتات الطعام، وشعر الحيوانات الأليفة لم تعد مشكلة مع <strong>مكنسة السيارة اللاسلكية TurboClean Pro</strong> من Zelmiqo. تجمع بين قوة شفط إعصارية تصل إلى 9000 باسكال وتصميم خفيف الوزن بدون أسلاك مع شحن USB-C لتصل إلى أضيق زوايا السيارة والكنب بكل سهولة.</p>
-  <h3>قوة شفط إعصارية 9000 باسكال لأداء فوري</h3>
-  <p>مزودة بمحرك عالي السرعة يولّد قوة شفط إعصارية مركزة تصل إلى 9000 باسكال لالتقاط الأوساخ العنيدة من المرة الأولى.</p><ul><li><strong>تزيل الرمل والغبار الناعم:</strong> تسحب الأتربة العالقة في دعاسات السيارة وحاملات الأكواب وسكك المقاعد.</li><li><strong>فعّالة للفتات والشوائب:</strong> تنظف بقايا القهوة والمأكولات الجافة بسرعة فائقة.</li><li><strong>تدفق هواء مستقر:</strong> تقنية الإعصار تحافظ على ثبات قوة الشفط أثناء التنظيف.</li></ul>
-  <h3>حرية لاسلكية كاملة مع شحن USB-C عملي</h3>
-  <p>تخلّص من الأسلاك الطويلة أو الاعتماد على منفذ ولاعة السيارة الضعيف؛ تمنحك TurboClean Pro حرية الحركة الكاملة في أي مكان.</p><ul><li><strong>استخدام لاسلكي مريح:</strong> نظّف مقاعد السيارة، الصندوق الخلفي، أو أرائك المنزل بدون قيود.</li><li><strong>شحن سريع عبر USB-C:</strong> اشحنها بسهولة داخل السيارة أو عبر الباور بانك أو شاحن الجوال.</li><li><strong>حجم مدمج للتخزين:</strong> تناسب درج السيارة أو جيب الباب لتكون جاهزة في أي لحظة.</li></ul>
-  <h3>ملحقات متعددة للوصول إلى أضيق الزوايا والفتحات</h3>
-  <p>تأتي المكنسة مع رؤوس مخصصة تسهل عليك تنظيف الأماكن الضيقة والأسطح الحساسة بكل دقة وأمان.</p><ul><li><strong>فوهة الزوايا الطويلة:</strong> تصل بعمق بين المقاعد وجيوب الأبواب ومجاري النوافذ.</li><li><strong>فرشاة تنظيف ناعمة:</strong> تزيل الغبار بلطف عن فتحات المكيف، الشاشات، ولوحات المفاتيح.</li><li><strong>تفريغ سريع بضغطة زر:</strong> علبة غبار سهلة الفك والتفريغ دون ملامسة الأوساخ.</li></ul>
-  <h3>فلتر HEPA قابل للغسل مع ضمان Zelmiqo الموثوق</h3>
-  <p>تتميز بفلتر HEPA عالي الكفاءة قابل للغسل وإعادة الاستخدام لتوفير التكاليف والحفاظ على نقاء الهواء الخارج، مع ضمان متجر Zelmiqo الكامل.</p><ul><li><strong>فلتر HEPA قابل للغسل:</strong> يحجز أدق ذرات الغبار؛ فقط اغسله وجففه وأعد استخدامه.</li><li><strong>مقبض مريح وخفيف الوزن:</strong> تحكم سهل بيد واحدة دون إجهاد.</li><li><strong>ثقة متجر Zelmiqo:</strong> مشمولة بالضمان الذهبي لمدة 7 أيام وضمان تشغيل لمدة سنة كاملة.</li></ul>
-<p>حافظ على نظافة سيارتك يومياً مع <strong>مكنسة السيارة اللاسلكية TurboClean Pro</strong> من Zelmiqo بتوصيل خلال <strong>7–8 أيام</strong> لكافة مدن المملكة. ادفع بأمان عبر <strong>مدى، أبل باي، فيزا وماستركارد</strong> مع <strong>الضمان الذهبي لمدة 7 أيام</strong> و<strong>ضمان تشغيل لمدة سنة</strong>. للتواصل: <strong>zelmiqo@gmail.com</strong> أو <strong>+916359268709</strong>.</p>
+<div class="block-content" dir="rtl" style="text-align:right;">
+<h2>🚗 نظافة فائقة لسيارتك ومجلسك في دقائق بدون أي أسلاك</h2>
+<p>الغبار الناعم، رمل الصحراء، فتات الطعام، وشعر الحيوانات الأليفة لم تعد مشكلة مع <strong>مكنسة السيارة اللاسلكية TurboClean Pro</strong> من Zelmiqo. تجمع بين قوة شفط إعصارية تصل إلى 9000 باسكال وتصميم خفيف الوزن بدون أسلاك مع شحن USB-C لتصل إلى أضيق زوايا السيارة والكنب بكل سهولة.</p>
+
+<h2>💡 لماذا ستحبها؟</h2>
+<h3>🌪️ قوة شفط إعصارية 9000 باسكال لأداء فوري</h3>
+<p>تولّد قوة شفط إعصارية مركزة تصل إلى 9000 باسكال لتسحب الرمل والغبار الناعم وبقايا الطعام من دعاسات السيارة وحاملات الأكواب وسكك المقاعد من المرة الأولى.</p>
+<h3>🔋 حرية لاسلكية كاملة مع شحن USB-C عملي</h3>
+<p>تخلّص من الأسلاك الطويلة أو منفذ الولاعة الضعيف؛ نظّف مقاعد سيارتك والشنطة أو أرائك المنزل بحرية تامة، واشحنها بسهولة عبر USB-C داخل السيارة أو بالباور بانك.</p>
+<h3>🧰 ملحقات متعددة للوصول إلى أضيق الزوايا</h3>
+<p>تأتي مع فوهة طويلة للزوايا بين المقاعد ومجاري النوافذ، وفرشاة ناعمة لفتحات المكيف والشاشات ولوحات المفاتيح، مع تفريغ سريع لعلبة الغبار بضغطة زر.</p>
+<h3>🧼 فلتر HEPA قابل للغسل لنقاء الهواء</h3>
+<p>يحجز أدق ذرات الغبار ويمكن غسله بالماء وإعادة استخدامه لتوفير تكلفة الفلاتر البديلة مع الحفاظ على ثبات قوة الشفط.</p>
+
+<h2>🔋 مواصفات المنتج</h2>
+<ul>
+<li><strong>قوة الشفط:</strong> 9000 باسكال بتقنية الشفط الإعصاري السريع</li>
+<li><strong>الفلترة:</strong> فلتر HEPA عالي الكفاءة قابل للغسل وإعادة الاستخدام</li>
+<li><strong>الطاقة والشحن:</strong> بطارية لاسلكية قابلة للشحن عبر منفذ USB-C</li>
+<li><strong>التفريغ:</strong> علبة غبار سريعة الفك والتفريغ بضغطة واحدة</li>
+<li><strong>الحجم:</strong> تصميم مدمج وخفيف يتناسب مع درج السيارة</li>
+</ul>
+
+<h2>📦 محتويات العبوة</h2>
+<ul>
+<li>✔ مكنسة السيارة اللاسلكية TurboClean Pro</li>
+<li>✔ فوهة طويلة للزوايا والأماكن الضيقة</li>
+<li>✔ رأس فرشاة ناعمة للتنظيف</li>
+<li>✔ فلتر HEPA قابل للغسل</li>
+<li>✔ كيبل شحن USB-C</li>
+</ul>
+
+<h2>⚠️ معلومات استخدام مهمة</h2>
+<ul>
+<li>احرص على تجفيف فلتر HEPA تماماً بعد الغسل قبل إعادة تركيبه داخل المكنسة.</li>
+<li>مخصصة للأتربة والرمال والشوائب الجافة فقط — لا تستخدمها لشفط الماء أو السوائل.</li>
+<li>أفرغ حاوية الغبار ونظّف الفلتر بانتظام للحفاظ على قوة الشفط الكاملة 9000 باسكال.</li>
+</ul>
+
+<h2>✨ حافظ على نظافة سيارتك يومياً بكل راحة</h2>
+<p>اطلب <strong>مكنسة السيارة اللاسلكية TurboClean Pro</strong> الآن من متجر Zelmiqo مع توصيل خلال <strong>7–8 أيام</strong> لكافة مدن المملكة العربية السعودية. ادفع بأمان عبر <strong>مدى، أبل باي، فيزا وماستركارد</strong>، واستمتع بـ<strong>الضمان الذهبي لمدة 7 أيام</strong> و<strong>ضمان تشغيل لمدة سنة</strong>. للاستفسار: <strong>zelmiqo@gmail.com</strong> أو <strong>+916359268709</strong>.</p>
 </div>
         </div>
         <details class="raw-html-box">
           <summary>View / Inspect Raw Pasteable Arabic HTML</summary>
-          <pre id="raw-ar">&lt;div class=&quot;zelmiqo-product-description&quot; dir=&quot;rtl&quot; style=&quot;text-align:right;&quot;&gt;
-&lt;h2&gt;نظافة فائقة لسيارتك ومجلسك في دقائق بدون أي أسلاك&lt;/h2&gt;&lt;p&gt;الغبار الناعم، رمل الصحراء، فتات الطعام، وشعر الحيوانات الأليفة لم تعد مشكلة مع &lt;strong&gt;مكنسة السيارة اللاسلكية TurboClean Pro&lt;/strong&gt; من Zelmiqo. تجمع بين قوة شفط إعصارية تصل إلى 9000 باسكال وتصميم خفيف الوزن بدون أسلاك مع شحن USB-C لتصل إلى أضيق زوايا السيارة والكنب بكل سهولة.&lt;/p&gt;
-  &lt;h3&gt;قوة شفط إعصارية 9000 باسكال لأداء فوري&lt;/h3&gt;
-  &lt;p&gt;مزودة بمحرك عالي السرعة يولّد قوة شفط إعصارية مركزة تصل إلى 9000 باسكال لالتقاط الأوساخ العنيدة من المرة الأولى.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;تزيل الرمل والغبار الناعم:&lt;/strong&gt; تسحب الأتربة العالقة في دعاسات السيارة وحاملات الأكواب وسكك المقاعد.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;فعّالة للفتات والشوائب:&lt;/strong&gt; تنظف بقايا القهوة والمأكولات الجافة بسرعة فائقة.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;تدفق هواء مستقر:&lt;/strong&gt; تقنية الإعصار تحافظ على ثبات قوة الشفط أثناء التنظيف.&lt;/li&gt;&lt;/ul&gt;
-  &lt;h3&gt;حرية لاسلكية كاملة مع شحن USB-C عملي&lt;/h3&gt;
-  &lt;p&gt;تخلّص من الأسلاك الطويلة أو الاعتماد على منفذ ولاعة السيارة الضعيف؛ تمنحك TurboClean Pro حرية الحركة الكاملة في أي مكان.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;استخدام لاسلكي مريح:&lt;/strong&gt; نظّف مقاعد السيارة، الصندوق الخلفي، أو أرائك المنزل بدون قيود.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;شحن سريع عبر USB-C:&lt;/strong&gt; اشحنها بسهولة داخل السيارة أو عبر الباور بانك أو شاحن الجوال.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;حجم مدمج للتخزين:&lt;/strong&gt; تناسب درج السيارة أو جيب الباب لتكون جاهزة في أي لحظة.&lt;/li&gt;&lt;/ul&gt;
-  &lt;h3&gt;ملحقات متعددة للوصول إلى أضيق الزوايا والفتحات&lt;/h3&gt;
-  &lt;p&gt;تأتي المكنسة مع رؤوس مخصصة تسهل عليك تنظيف الأماكن الضيقة والأسطح الحساسة بكل دقة وأمان.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;فوهة الزوايا الطويلة:&lt;/strong&gt; تصل بعمق بين المقاعد وجيوب الأبواب ومجاري النوافذ.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;فرشاة تنظيف ناعمة:&lt;/strong&gt; تزيل الغبار بلطف عن فتحات المكيف، الشاشات، ولوحات المفاتيح.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;تفريغ سريع بضغطة زر:&lt;/strong&gt; علبة غبار سهلة الفك والتفريغ دون ملامسة الأوساخ.&lt;/li&gt;&lt;/ul&gt;
-  &lt;h3&gt;فلتر HEPA قابل للغسل مع ضمان Zelmiqo الموثوق&lt;/h3&gt;
-  &lt;p&gt;تتميز بفلتر HEPA عالي الكفاءة قابل للغسل وإعادة الاستخدام لتوفير التكاليف والحفاظ على نقاء الهواء الخارج، مع ضمان متجر Zelmiqo الكامل.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;فلتر HEPA قابل للغسل:&lt;/strong&gt; يحجز أدق ذرات الغبار؛ فقط اغسله وجففه وأعد استخدامه.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;مقبض مريح وخفيف الوزن:&lt;/strong&gt; تحكم سهل بيد واحدة دون إجهاد.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;ثقة متجر Zelmiqo:&lt;/strong&gt; مشمولة بالضمان الذهبي لمدة 7 أيام وضمان تشغيل لمدة سنة كاملة.&lt;/li&gt;&lt;/ul&gt;
-&lt;p&gt;حافظ على نظافة سيارتك يومياً مع &lt;strong&gt;مكنسة السيارة اللاسلكية TurboClean Pro&lt;/strong&gt; من Zelmiqo بتوصيل خلال &lt;strong&gt;7–8 أيام&lt;/strong&gt; لكافة مدن المملكة. ادفع بأمان عبر &lt;strong&gt;مدى، أبل باي، فيزا وماستركارد&lt;/strong&gt; مع &lt;strong&gt;الضمان الذهبي لمدة 7 أيام&lt;/strong&gt; و&lt;strong&gt;ضمان تشغيل لمدة سنة&lt;/strong&gt;. للتواصل: &lt;strong&gt;zelmiqo@gmail.com&lt;/strong&gt; أو &lt;strong&gt;+916359268709&lt;/strong&gt;.&lt;/p&gt;
+          <pre id="raw-ar">&lt;div class=&quot;block-content&quot; dir=&quot;rtl&quot; style=&quot;text-align:right;&quot;&gt;
+&lt;h2&gt;🚗 نظافة فائقة لسيارتك ومجلسك في دقائق بدون أي أسلاك&lt;/h2&gt;
+&lt;p&gt;الغبار الناعم، رمل الصحراء، فتات الطعام، وشعر الحيوانات الأليفة لم تعد مشكلة مع &lt;strong&gt;مكنسة السيارة اللاسلكية TurboClean Pro&lt;/strong&gt; من Zelmiqo. تجمع بين قوة شفط إعصارية تصل إلى 9000 باسكال وتصميم خفيف الوزن بدون أسلاك مع شحن USB-C لتصل إلى أضيق زوايا السيارة والكنب بكل سهولة.&lt;/p&gt;
+
+&lt;h2&gt;💡 لماذا ستحبها؟&lt;/h2&gt;
+&lt;h3&gt;🌪️ قوة شفط إعصارية 9000 باسكال لأداء فوري&lt;/h3&gt;
+&lt;p&gt;تولّد قوة شفط إعصارية مركزة تصل إلى 9000 باسكال لتسحب الرمل والغبار الناعم وبقايا الطعام من دعاسات السيارة وحاملات الأكواب وسكك المقاعد من المرة الأولى.&lt;/p&gt;
+&lt;h3&gt;🔋 حرية لاسلكية كاملة مع شحن USB-C عملي&lt;/h3&gt;
+&lt;p&gt;تخلّص من الأسلاك الطويلة أو منفذ الولاعة الضعيف؛ نظّف مقاعد سيارتك والشنطة أو أرائك المنزل بحرية تامة، واشحنها بسهولة عبر USB-C داخل السيارة أو بالباور بانك.&lt;/p&gt;
+&lt;h3&gt;🧰 ملحقات متعددة للوصول إلى أضيق الزوايا&lt;/h3&gt;
+&lt;p&gt;تأتي مع فوهة طويلة للزوايا بين المقاعد ومجاري النوافذ، وفرشاة ناعمة لفتحات المكيف والشاشات ولوحات المفاتيح، مع تفريغ سريع لعلبة الغبار بضغطة زر.&lt;/p&gt;
+&lt;h3&gt;🧼 فلتر HEPA قابل للغسل لنقاء الهواء&lt;/h3&gt;
+&lt;p&gt;يحجز أدق ذرات الغبار ويمكن غسله بالماء وإعادة استخدامه لتوفير تكلفة الفلاتر البديلة مع الحفاظ على ثبات قوة الشفط.&lt;/p&gt;
+
+&lt;h2&gt;🔋 مواصفات المنتج&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;قوة الشفط:&lt;/strong&gt; 9000 باسكال بتقنية الشفط الإعصاري السريع&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;الفلترة:&lt;/strong&gt; فلتر HEPA عالي الكفاءة قابل للغسل وإعادة الاستخدام&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;الطاقة والشحن:&lt;/strong&gt; بطارية لاسلكية قابلة للشحن عبر منفذ USB-C&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;التفريغ:&lt;/strong&gt; علبة غبار سريعة الفك والتفريغ بضغطة واحدة&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;الحجم:&lt;/strong&gt; تصميم مدمج وخفيف يتناسب مع درج السيارة&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2&gt;📦 محتويات العبوة&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;✔ مكنسة السيارة اللاسلكية TurboClean Pro&lt;/li&gt;
+&lt;li&gt;✔ فوهة طويلة للزوايا والأماكن الضيقة&lt;/li&gt;
+&lt;li&gt;✔ رأس فرشاة ناعمة للتنظيف&lt;/li&gt;
+&lt;li&gt;✔ فلتر HEPA قابل للغسل&lt;/li&gt;
+&lt;li&gt;✔ كيبل شحن USB-C&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2&gt;⚠️ معلومات استخدام مهمة&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;احرص على تجفيف فلتر HEPA تماماً بعد الغسل قبل إعادة تركيبه داخل المكنسة.&lt;/li&gt;
+&lt;li&gt;مخصصة للأتربة والرمال والشوائب الجافة فقط — لا تستخدمها لشفط الماء أو السوائل.&lt;/li&gt;
+&lt;li&gt;أفرغ حاوية الغبار ونظّف الفلتر بانتظام للحفاظ على قوة الشفط الكاملة 9000 باسكال.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2&gt;✨ حافظ على نظافة سيارتك يومياً بكل راحة&lt;/h2&gt;
+&lt;p&gt;اطلب &lt;strong&gt;مكنسة السيارة اللاسلكية TurboClean Pro&lt;/strong&gt; الآن من متجر Zelmiqo مع توصيل خلال &lt;strong&gt;7–8 أيام&lt;/strong&gt; لكافة مدن المملكة العربية السعودية. ادفع بأمان عبر &lt;strong&gt;مدى، أبل باي، فيزا وماستركارد&lt;/strong&gt;، واستمتع بـ&lt;strong&gt;الضمان الذهبي لمدة 7 أيام&lt;/strong&gt; و&lt;strong&gt;ضمان تشغيل لمدة سنة&lt;/strong&gt;. للاستفسار: &lt;strong&gt;zelmiqo@gmail.com&lt;/strong&gt; أو &lt;strong&gt;+916359268709&lt;/strong&gt;.&lt;/p&gt;
 &lt;/div&gt;</pre>
         </details>
       </div>

@@ -168,27 +168,34 @@
       padding: 22px;
     }
     .preview-pane h2 {
-      font-size: 20px;
+      font-size: 19px;
       color: var(--navy);
-      margin-bottom: 10px;
-    }
-    .preview-pane h3 {
-      font-size: 16px;
-      color: var(--navy);
-      margin: 22px 0 8px;
+      margin: 22px 0 10px;
       padding-top: 14px;
       border-top: 1px solid var(--border);
+    }
+    .preview-pane .block-content > h2:first-child {
+      margin-top: 0;
+      padding-top: 0;
+      border-top: none;
+    }
+    .preview-pane h3 {
+      font-size: 15px;
+      color: var(--navy);
+      margin: 14px 0 6px;
     }
     .preview-pane p {
       font-size: 14px;
       color: var(--text);
       margin-bottom: 10px;
     }
-    .preview-pane ul {
+    .preview-pane ul,
+    .preview-pane ol {
       margin: 8px 0 14px 20px;
       font-size: 14px;
     }
-    .preview-pane [dir="rtl"] ul {
+    .preview-pane [dir="rtl"] ul,
+    .preview-pane [dir="rtl"] ol {
       margin: 8px 20px 14px 0;
     }
     .preview-pane li {
@@ -197,8 +204,10 @@
     .preview-pane img {
       display: block;
       max-width: 100%;
+      height: auto;
       border: 1px solid var(--border);
       border-radius: 10px;
+      margin: 12px 0;
       box-shadow: 0 2px 8px rgba(0,0,0,0.06);
     }
     details.raw-html-box {
@@ -243,8 +252,8 @@
 
   <div class="container">
     <div class="meta-strip">
-      <div><strong>Pasteable HTML Format:</strong> Ready for FatherShops Product Description (English LTR &amp; Arabic RTL)</div>
-      <div><strong>Description Images Embedded:</strong> 4 images mapped to exact headings</div>
+      <div><strong>Pasteable HTML Format:</strong> <code>&lt;div class="block-content"&gt;</code> (FatherShops Ready • English LTR &amp; Arabic RTL)</div>
+      <div><strong>Description Images Embedded:</strong> 0 images (CDN URLs in Copy HTML)</div>
       <div><strong>Store Standards:</strong> 7–8 Days Delivery • Mada / Apple Pay / Visa / Mastercard • 7-Day Golden Guarantee</div>
     </div>
 
@@ -255,32 +264,108 @@
           <button class="copy-html-btn" onclick="copyCode('raw-en', this)">📋 Copy English HTML</button>
         </div>
         <div class="preview-pane">
-<div class="zelmiqo-product-description" dir="ltr">
-<h2>Deep Pore Cleansing &amp; Gentle Exfoliation Without Harsh Scrubbing</h2><p>Dust, sunscreen, and daily oil buildup need more than fingertips alone. The <strong>Zelmiqo 3D Double-Sided Silicone Facial Cleansing Brush</strong> pairs ultra-soft silicone bristles with a precision exfoliating pad to leave your skin noticeably clearer, smoother, and refreshed every day.</p>
-  <h3>Dual-Sided 3D Design for Total Facial Care</h3>
-  <p>Two specialized surfaces in one ergonomic tool let you customize your wash based on what your skin needs that day.</p><ul><li><strong>Ultra-Fine Silicone Bristle Side:</strong> Whip your cleanser into rich micro-foam to lift dirt, makeup residue, and excess sebum from pores.</li><li><strong>3D Massaging &amp; Exfoliating Side:</strong> Smooths flaky areas around the nose, chin, and forehead while boosting circulation.</li><li><strong>Safe for Sensitive Skin:</strong> Soft, rounded tips glide gently without scratching or stripping your natural moisture barrier.</li></ul>
-  <h3>Hygienic Food-Grade Silicone — Zero Bacteria Traps</h3>
-  <p>Unlike traditional nylon brushes or sponges that stay damp and harbor buildup, medical/food-grade silicone dries fast and stays clean.</p><ul><li><strong>Non-Porous &amp; Quick-Dry:</strong> Resists odor and moisture retention in humid Saudi bathrooms.</li><li><strong>Zero Replacement Heads Needed:</strong> Durable one-piece silicone head saves money and lasts month after month.</li><li><strong>Effortless Rinse:</strong> Washes clean under warm water in seconds after every use.</li></ul>
-  <h3>Ergonomic Stand-Up Handle for Slip-Free Grip</h3>
-  <p>Thoughtfully shaped to fit comfortably in your palm even with soapy hands.</p><ul><li><strong>Standing Base Design:</strong> Rests upright on your sink counter so the brush heads stay off wet surfaces.</li><li><strong>Balanced Grip Control:</strong> Gives you steady pressure around delicate cheeks and T-zone contours.</li><li><strong>Compact Travel Size:</strong> Slips easily into gym bags, carry-ons, and weekend pouches.</li></ul>
-  <h3>Simple 3-Step Daily Routine</h3>
-  <p>Works with any gel, foam, or cream facial cleanser you already love.</p><ul><li><strong>Step 1 — Wet &amp; Lather:</strong> Dampen your face and brush, apply cleanser, and gently massage in circular motions for 60 seconds.</li><li><strong>Step 2 — Targeted Exfoliation:</strong> Flip to the thicker silicone nodules for the T-zone, nose, and chin 2–3 times a week.</li><li><strong>Step 3 — Rinse &amp; Glow:</strong> Rinse face and brush with clean water, pat dry, and apply your favorite moisturizer or serum.</li></ul>
-<p><strong>Elevate your daily skincare ritual with Zelmiqo.</strong> Enjoy <strong>7–8 days</strong> delivery across Saudi Arabia, pay easily via <strong>Mada, Apple Pay, Visa, or Mastercard</strong>, and shop risk-free with our <strong>7-Day Golden Guarantee</strong> and <strong>1-Year Hardware Warranty</strong>. Support is always here at <a href="mailto:zelmiqo@gmail.com">zelmiqo@gmail.com</a> or <strong>+916359268709</strong>.</p>
+<div class="block-content">
+<h2>✨ Deep Pore Cleansing &amp; Gentle Exfoliation Without Harsh Scrubbing</h2>
+<p>Daily dust, sunscreen, and excess oil need more than fingertips alone. The <strong>Zelmiqo 3D Double-Sided Silicone Facial Cleansing Brush</strong> pairs ultra-soft micro-bristles with textured exfoliating nodules to leave your skin deeply cleansed, smooth, and glowing in just 60 seconds.</p>
+<p>Crafted from hygienic, food-grade silicone with a smart standing base, it delivers a spa-like cleanse every morning and night—no batteries or replacement brush heads required.</p>
+
+<h2>💆 Dual-Sided 3D Care for Clean, Balanced Skin</h2>
+
+<h3>✔ Ultra-Fine Silicone Bristle Side</h3>
+<p>Whips your favorite facial cleanser into a rich micro-foam that gently lifts dirt, makeup residue, and excess sebum from pores without irritating sensitive skin.</p>
+
+<h3>✔ 3D Massaging &amp; Exfoliating Side</h3>
+<p>Thicker, flexible silicone nodules target stubborn blackheads and rough texture around the nose, chin, and T-zone while stimulating a fresh, healthy-looking glow.</p>
+
+<h3>✔ Hygienic, Non-Porous &amp; Quick-Dry Silicone</h3>
+<p>Unlike nylon bristle brushes that trap moisture and bacteria, food-grade silicone rinses clean in seconds and dries fast—ideal for humid bathrooms.</p>
+
+<h3>✔ Ergonomic Stand-Up Handle</h3>
+<p>The flat standing base keeps both brush heads upright and off wet sink counters, while the contoured grip gives you steady control around cheeks and jawline.</p>
+
+<h2>💡 Why You'll Love It</h2>
+<ul>
+<li><strong>Zero Replacement Heads Needed:</strong> Durable one-piece silicone lasts month after month.</li>
+<li><strong>Gentle on Daily Skin:</strong> Safe for morning and evening cleansing routines.</li>
+<li><strong>Boosts Skincare Absorption:</strong> Clean, exfoliated pores help serums and moisturizers absorb better.</li>
+<li><strong>Travel-Ready &amp; Waterproof:</strong> Compact, battery-free design slips easily into gym and travel pouches.</li>
+</ul>
+
+<h2>🔋 Product Specifications</h2>
+<ul>
+<li><strong>Material:</strong> 100% Hygienic Food-Grade Silicone</li>
+<li><strong>Design:</strong> Double-Sided 3D Head (Ultra-Fine Bristles + Exfoliating Massage Nodules)</li>
+<li><strong>Base Type:</strong> Self-Standing Ergonomic Handle</li>
+<li><strong>Power:</strong> Manual (Zero charging or batteries required)</li>
+<li><strong>Waterproof Rating:</strong> Fully Washable &amp; Shower-Safe</li>
+</ul>
+
+<h2>📦 What's Included</h2>
+<ul>
+<li>1 × Zelmiqo 3D Double-Sided Silicone Facial Cleansing Brush</li>
+</ul>
+
+<h2>⚠️ Important Usage Information</h2>
+<ol>
+<li>Apply cleanser to damp skin or directly onto the bristles and massage gently in circular motions—avoid pressing too hard on delicate areas.</li>
+<li>Rinse thoroughly with warm water after every use and stand upright to air-dry.</li>
+</ol>
+
+<h2>✨ Glow Naturally Every Day with Zelmiqo</h2>
+<p>Enjoy fast <strong>7–8 days</strong> delivery across Saudi Arabia, secure payment via <strong>Mada, Apple Pay, Visa, or Mastercard</strong>, plus our <strong>7-Day Golden Guarantee</strong> and <strong>1-Year Hardware Warranty</strong>. Need assistance? Contact <strong>zelmiqo@gmail.com</strong> or <strong>+916359268709</strong>.</p>
 </div>
         </div>
         <details class="raw-html-box">
           <summary>View / Inspect Raw Pasteable English HTML</summary>
-          <pre id="raw-en">&lt;div class=&quot;zelmiqo-product-description&quot; dir=&quot;ltr&quot;&gt;
-&lt;h2&gt;Deep Pore Cleansing &amp;amp; Gentle Exfoliation Without Harsh Scrubbing&lt;/h2&gt;&lt;p&gt;Dust, sunscreen, and daily oil buildup need more than fingertips alone. The &lt;strong&gt;Zelmiqo 3D Double-Sided Silicone Facial Cleansing Brush&lt;/strong&gt; pairs ultra-soft silicone bristles with a precision exfoliating pad to leave your skin noticeably clearer, smoother, and refreshed every day.&lt;/p&gt;
-  &lt;h3&gt;Dual-Sided 3D Design for Total Facial Care&lt;/h3&gt;
-  &lt;p&gt;Two specialized surfaces in one ergonomic tool let you customize your wash based on what your skin needs that day.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Ultra-Fine Silicone Bristle Side:&lt;/strong&gt; Whip your cleanser into rich micro-foam to lift dirt, makeup residue, and excess sebum from pores.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;3D Massaging &amp;amp; Exfoliating Side:&lt;/strong&gt; Smooths flaky areas around the nose, chin, and forehead while boosting circulation.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Safe for Sensitive Skin:&lt;/strong&gt; Soft, rounded tips glide gently without scratching or stripping your natural moisture barrier.&lt;/li&gt;&lt;/ul&gt;
-  &lt;h3&gt;Hygienic Food-Grade Silicone — Zero Bacteria Traps&lt;/h3&gt;
-  &lt;p&gt;Unlike traditional nylon brushes or sponges that stay damp and harbor buildup, medical/food-grade silicone dries fast and stays clean.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Non-Porous &amp;amp; Quick-Dry:&lt;/strong&gt; Resists odor and moisture retention in humid Saudi bathrooms.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Zero Replacement Heads Needed:&lt;/strong&gt; Durable one-piece silicone head saves money and lasts month after month.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Effortless Rinse:&lt;/strong&gt; Washes clean under warm water in seconds after every use.&lt;/li&gt;&lt;/ul&gt;
-  &lt;h3&gt;Ergonomic Stand-Up Handle for Slip-Free Grip&lt;/h3&gt;
-  &lt;p&gt;Thoughtfully shaped to fit comfortably in your palm even with soapy hands.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Standing Base Design:&lt;/strong&gt; Rests upright on your sink counter so the brush heads stay off wet surfaces.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Balanced Grip Control:&lt;/strong&gt; Gives you steady pressure around delicate cheeks and T-zone contours.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Compact Travel Size:&lt;/strong&gt; Slips easily into gym bags, carry-ons, and weekend pouches.&lt;/li&gt;&lt;/ul&gt;
-  &lt;h3&gt;Simple 3-Step Daily Routine&lt;/h3&gt;
-  &lt;p&gt;Works with any gel, foam, or cream facial cleanser you already love.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Step 1 — Wet &amp;amp; Lather:&lt;/strong&gt; Dampen your face and brush, apply cleanser, and gently massage in circular motions for 60 seconds.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Step 2 — Targeted Exfoliation:&lt;/strong&gt; Flip to the thicker silicone nodules for the T-zone, nose, and chin 2–3 times a week.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Step 3 — Rinse &amp;amp; Glow:&lt;/strong&gt; Rinse face and brush with clean water, pat dry, and apply your favorite moisturizer or serum.&lt;/li&gt;&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Elevate your daily skincare ritual with Zelmiqo.&lt;/strong&gt; Enjoy &lt;strong&gt;7–8 days&lt;/strong&gt; delivery across Saudi Arabia, pay easily via &lt;strong&gt;Mada, Apple Pay, Visa, or Mastercard&lt;/strong&gt;, and shop risk-free with our &lt;strong&gt;7-Day Golden Guarantee&lt;/strong&gt; and &lt;strong&gt;1-Year Hardware Warranty&lt;/strong&gt;. Support is always here at &lt;a href=&quot;mailto:zelmiqo@gmail.com&quot;&gt;zelmiqo@gmail.com&lt;/a&gt; or &lt;strong&gt;+916359268709&lt;/strong&gt;.&lt;/p&gt;
+          <pre id="raw-en">&lt;div class=&quot;block-content&quot;&gt;
+&lt;h2&gt;✨ Deep Pore Cleansing &amp;amp; Gentle Exfoliation Without Harsh Scrubbing&lt;/h2&gt;
+&lt;p&gt;Daily dust, sunscreen, and excess oil need more than fingertips alone. The &lt;strong&gt;Zelmiqo 3D Double-Sided Silicone Facial Cleansing Brush&lt;/strong&gt; pairs ultra-soft micro-bristles with textured exfoliating nodules to leave your skin deeply cleansed, smooth, and glowing in just 60 seconds.&lt;/p&gt;
+&lt;p&gt;Crafted from hygienic, food-grade silicone with a smart standing base, it delivers a spa-like cleanse every morning and night—no batteries or replacement brush heads required.&lt;/p&gt;
+
+&lt;h2&gt;💆 Dual-Sided 3D Care for Clean, Balanced Skin&lt;/h2&gt;
+
+&lt;h3&gt;✔ Ultra-Fine Silicone Bristle Side&lt;/h3&gt;
+&lt;p&gt;Whips your favorite facial cleanser into a rich micro-foam that gently lifts dirt, makeup residue, and excess sebum from pores without irritating sensitive skin.&lt;/p&gt;
+
+&lt;h3&gt;✔ 3D Massaging &amp;amp; Exfoliating Side&lt;/h3&gt;
+&lt;p&gt;Thicker, flexible silicone nodules target stubborn blackheads and rough texture around the nose, chin, and T-zone while stimulating a fresh, healthy-looking glow.&lt;/p&gt;
+
+&lt;h3&gt;✔ Hygienic, Non-Porous &amp;amp; Quick-Dry Silicone&lt;/h3&gt;
+&lt;p&gt;Unlike nylon bristle brushes that trap moisture and bacteria, food-grade silicone rinses clean in seconds and dries fast—ideal for humid bathrooms.&lt;/p&gt;
+
+&lt;h3&gt;✔ Ergonomic Stand-Up Handle&lt;/h3&gt;
+&lt;p&gt;The flat standing base keeps both brush heads upright and off wet sink counters, while the contoured grip gives you steady control around cheeks and jawline.&lt;/p&gt;
+
+&lt;h2&gt;💡 Why You&#x27;ll Love It&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Zero Replacement Heads Needed:&lt;/strong&gt; Durable one-piece silicone lasts month after month.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Gentle on Daily Skin:&lt;/strong&gt; Safe for morning and evening cleansing routines.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Boosts Skincare Absorption:&lt;/strong&gt; Clean, exfoliated pores help serums and moisturizers absorb better.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Travel-Ready &amp;amp; Waterproof:&lt;/strong&gt; Compact, battery-free design slips easily into gym and travel pouches.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2&gt;🔋 Product Specifications&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Material:&lt;/strong&gt; 100% Hygienic Food-Grade Silicone&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Design:&lt;/strong&gt; Double-Sided 3D Head (Ultra-Fine Bristles + Exfoliating Massage Nodules)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Base Type:&lt;/strong&gt; Self-Standing Ergonomic Handle&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Power:&lt;/strong&gt; Manual (Zero charging or batteries required)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Waterproof Rating:&lt;/strong&gt; Fully Washable &amp;amp; Shower-Safe&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2&gt;📦 What&#x27;s Included&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;1 × Zelmiqo 3D Double-Sided Silicone Facial Cleansing Brush&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2&gt;⚠️ Important Usage Information&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;Apply cleanser to damp skin or directly onto the bristles and massage gently in circular motions—avoid pressing too hard on delicate areas.&lt;/li&gt;
+&lt;li&gt;Rinse thoroughly with warm water after every use and stand upright to air-dry.&lt;/li&gt;
+&lt;/ol&gt;
+
+&lt;h2&gt;✨ Glow Naturally Every Day with Zelmiqo&lt;/h2&gt;
+&lt;p&gt;Enjoy fast &lt;strong&gt;7–8 days&lt;/strong&gt; delivery across Saudi Arabia, secure payment via &lt;strong&gt;Mada, Apple Pay, Visa, or Mastercard&lt;/strong&gt;, plus our &lt;strong&gt;7-Day Golden Guarantee&lt;/strong&gt; and &lt;strong&gt;1-Year Hardware Warranty&lt;/strong&gt;. Need assistance? Contact &lt;strong&gt;zelmiqo@gmail.com&lt;/strong&gt; or &lt;strong&gt;+916359268709&lt;/strong&gt;.&lt;/p&gt;
 &lt;/div&gt;</pre>
         </details>
       </div>
@@ -291,32 +376,108 @@
           <button class="copy-html-btn" onclick="copyCode('raw-ar', this)">📋 Copy Arabic HTML</button>
         </div>
         <div class="preview-pane">
-<div class="zelmiqo-product-description" dir="rtl" style="text-align:right;">
-<h2>تنظيف عميق للمسام وتقشير لطيف بدون تهييج للبشرة</h2><p>الغبار، وبقايا واقي الشمس، والدهون اليومية تحتاج تنظيفاً أعمق من الغسل باليد فقط. <strong>فرشاة تنظيف الوجه السيليكونية ثنائية الجوانب 3D من Zelmiqo</strong> تجمع بين شعيرات سيليكون فائقة النعومة وجهة مخصصة للتقشير اللطيف لتمنحك بشرة صافية، ناعمة، ومنتعشة كل يوم.</p>
-  <h3>تصميم ثنائي الجوانب 3D لعناية متكاملة بالبشرة</h3>
-  <p>وجهان مخصصان في أداة واحدة مريحة، لتختار نوع التنظيف المناسب لبشرتك في كل غسلة.</p><ul><li><strong>جهة الشعيرات السيليكونية الدقيقة:</strong> تكوّن رغوة غنية من غسولك المفضل لإزالة الأوساخ وبقايا المكياج والدهون من المسام.</li><li><strong>جهة التدليك والتقشير ثلاثي الأبعاد:</strong> تنعم المناطق الخشنة حول الأنف والذقن والجبهة وتنشط الدورة الدموية.</li><li><strong>لطيفة على البشرة الحساسة:</strong> أطراف مرنة وناعمة تنظف بعمق بدون خدش أو جفاف.</li></ul>
-  <h3>سيليكون صحي سريع الجفاف لا يجمع البكتيريا</h3>
-  <p>على عكس الفرش التقليدية أو الإسفنجات التي تحتفظ بالرطوبة، يتميز السيليكون الصحي بسطح غير مسامي يجف بسرعة ويحافظ على نظافته.</p><ul><li><strong>مقاوم للروائح والرطوبة:</strong> مثالي للاستخدام اليومي في الحمام بدون تراكم الشوائب.</li><li><strong>لا يحتاج تغيير رؤوس:</strong> قطعة واحدة متينة تدوم طويلاً وتوفر عليك تكلفة الرؤوس البديلة.</li><li><strong>سهل الغسل:</strong> يُشطف بالماء الدافئ خلال ثوانٍ بعد كل استخدام.</li></ul>
-  <h3>مقبض مريح يقف بثبات على المغسلة</h3>
-  <p>مصممة بشكل مدروس لتناسب راحة اليد وتمنحك تحكماً ثابتاً حتى مع وجود الرغوة والماء.</p><ul><li><strong>قاعدة قائمة بحد ذاتها:</strong> تقف عمودياً على حافة المغسلة لإبقاء الشعيرات نظيفة وبعيدة عن الأسطح الرطبة.</li><li><strong>تحكم متوازن بالضغط:</strong> تسهل الوصول لثنايا الأنف والجبين والوجنتين بلطف.</li><li><strong>حجم مثالي للسفر:</strong> خفيفة وتناسب شنطة النادي أو السفر بكل سهولة.</li></ul>
-  <h3>روتين يومي بسيط من 3 خطوات</h3>
-  <p>متوافقة مع أي غسول وجه جل أو رغوي أو كريمي تستخدمه في روتينك اليومي.</p><ul><li><strong>الخطوة 1 — ترطيب ورغوة:</strong> بلل وجهك والفرشاة، ضع الغسول، ودلك بحركات دائرية لطيفة لمدة 60 ثانية.</li><li><strong>الخطوة 2 — عناية بمنطقة T:</strong> استخدم جهة التقشير 2–3 مرات أسبوعياً لمنطقة الأنف والذقن والجبهة.</li><li><strong>الخطوة 3 — شطف ونضارة:</strong> اشطف وجهك والفرشاة بالماء، وجفف بلطف ثم ضع السيروم أو المرطب.</li></ul>
-<p><strong>ارتقِ بروتين العناية ببشرتك مع Zelmiqo.</strong> اطلب الآن مع توصيل خلال <strong>7–8 أيام</strong> لكافة مدن المملكة، ودفع آمن عبر <strong>مدى، أبل باي، فيزا أو ماستركارد</strong>، مع <strong>الضمان الذهبي لمدة 7 أيام</strong> و<strong>ضمان تشغيل لمدة سنة</strong>. لخدمة العملاء تواصل على <a href="mailto:zelmiqo@gmail.com">zelmiqo@gmail.com</a> أو <strong>+916359268709</strong>.</p>
+<div class="block-content" dir="rtl" style="text-align:right;">
+<h2>✨ تنظيف عميق للمسام وتقشير لطيف لبشرة نقية ومشرقة</h2>
+<p>الغبار اليومي وبقايا واقي الشمس والزيوت الزائدة تحتاج إلى عناية أعمق من الغسيل باليد فقط. تجمع <strong>فرشاة تنظيف الوجه السيليكونية ثنائية الجوانب 3D من Zelmiqo</strong> بين شعيرات دقيقة فائقة النعومة ورؤوس تدليك وتقشير لطيفة لتمنحك بشرة نظيفة وناعمة خلال 60 ثانية فقط.</p>
+<p>مصنوعة من سيليكون صحي آمن بقاعدة قائمة تمنع ملامسة الرأس للأسطح، لتستمتعي بروتين عناية نظيف يومياً دون الحاجة لبطاريات أو تغيير رؤوس.</p>
+
+<h2>💆 تصميم 3D مزدوج لعناية متكاملة بالبشرة</h2>
+
+<h3>✔ جهة الشعيرات الدقيقة لتكوين رغوة غنية</h3>
+<p>تساعد على تحويل غسول الوجه إلى رغوة ناعمة تنظف المسام بلطف وتزيل الأوساخ وبقايا المكياج والدهون الزائدة دون تهيّج البشرة الحساسة.</p>
+
+<h3>✔ جهة النتوءات البارزة للتقشير والتدليك</h3>
+<p>مصممة لتنظيف منطقة الأنف والذقن والجبين (T-Zone) بلطف، وتقليل مظهر الرؤوس السوداء مع تنشيط البشرة لإشراقة صحية.</p>
+
+<h3>✔ سيليكون صحي سريع الجفاف ومضاد لتراكم البكتيريا</h3>
+<p>على عكس الفرش التقليدية، لا يحتفظ السيليكون غير المسامي بالرطوبة أو الروائح، ويُشطف بالماء الدافئ في ثوانٍ.</p>
+
+<h3>✔ مقبض مريح بقاعدة قائمة ثابتة</h3>
+<p>تقف الفرشاة عمودياً على حافة المغسلة للحفاظ على نظافة الجهتين، مع تصميم مريح يمنحك تحكماً ثابتاً أثناء التنظيف.</p>
+
+<h2>💡 لماذا ستحبين هذا المنتج؟</h2>
+<ul>
+<li><strong>بدون رؤوس بديلة:</strong> قطعة واحدة متينة تدوم طويلاً وتوفّر عليك تكاليف التبديل.</li>
+<li><strong>لطيفة للاستخدام اليومي:</strong> مناسبة لروتين الصباح والمساء ولمختلف أنواع البشرة.</li>
+<li><strong>تُحسّن امتصاص السيروم:</strong> البشرة النظيفة تستفيد بشكل أفضل من الكريمات والمرطبات.</li>
+<li><strong>عملية للسفر والنادي:</strong> خفيفة الوزن، مقاومة للماء بالكامل، ولا تحتاج شحناً.</li>
+</ul>
+
+<h2>🔋 مواصفات المنتج</h2>
+<ul>
+<li><strong>الخامة:</strong> سيليكون صحي عالي الجودة (Food-Grade)</li>
+<li><strong>التصميم:</strong> رأس ثنائي الجوانب 3D (شعيرات ناعمة + نتوءات تقشير وتدليك)</li>
+<li><strong>القاعدة:</strong> مقبض مريح يقف عمودياً على الأسطح</li>
+<li><strong>التشغيل:</strong> يدوي بالكامل (لا يحتاج بطاريات أو شحن)</li>
+<li><strong>المقاومة للماء:</strong> قابلة للغسل بالكامل ومناسبة للاستخدام أثناء الاستحمام</li>
+</ul>
+
+<h2>📦 محتويات العلبة</h2>
+<ul>
+<li>1 × فرشاة تنظيف الوجه السيليكونية ثنائية الجوانب 3D من Zelmiqo</li>
+</ul>
+
+<h2>⚠️ معلومات مهمة للاستخدام</h2>
+<ol>
+<li>ضعي الغسول على بشرة رطبة أو على الفرشاة ودلّكي بحركات دائرية لطيفة دون ضغط شديد.</li>
+<li>اشطفي الفرشاة جيداً بالماء بعد كل استخدام وضعيها عمودياً لتجف تماماً.</li>
+</ol>
+
+<h2>✨ دلّلي بشرتك كل يوم مع Zelmiqo</h2>
+<p>احصلي عليها الآن مع توصيل خلال <strong>7–8 أيام</strong> لكافة مدن المملكة، ودفع آمن عبر <strong>مدى، أبل باي، فيزا وماستركارد</strong>، وخدمة مضمونة بـ <strong>الضمان الذهبي لمدة 7 أيام</strong> و<strong>ضمان تشغيل لمدة سنة</strong>. للاستفسار: <strong>zelmiqo@gmail.com</strong> أو <strong>+916359268709</strong>.</p>
 </div>
         </div>
         <details class="raw-html-box">
           <summary>View / Inspect Raw Pasteable Arabic HTML</summary>
-          <pre id="raw-ar">&lt;div class=&quot;zelmiqo-product-description&quot; dir=&quot;rtl&quot; style=&quot;text-align:right;&quot;&gt;
-&lt;h2&gt;تنظيف عميق للمسام وتقشير لطيف بدون تهييج للبشرة&lt;/h2&gt;&lt;p&gt;الغبار، وبقايا واقي الشمس، والدهون اليومية تحتاج تنظيفاً أعمق من الغسل باليد فقط. &lt;strong&gt;فرشاة تنظيف الوجه السيليكونية ثنائية الجوانب 3D من Zelmiqo&lt;/strong&gt; تجمع بين شعيرات سيليكون فائقة النعومة وجهة مخصصة للتقشير اللطيف لتمنحك بشرة صافية، ناعمة، ومنتعشة كل يوم.&lt;/p&gt;
-  &lt;h3&gt;تصميم ثنائي الجوانب 3D لعناية متكاملة بالبشرة&lt;/h3&gt;
-  &lt;p&gt;وجهان مخصصان في أداة واحدة مريحة، لتختار نوع التنظيف المناسب لبشرتك في كل غسلة.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;جهة الشعيرات السيليكونية الدقيقة:&lt;/strong&gt; تكوّن رغوة غنية من غسولك المفضل لإزالة الأوساخ وبقايا المكياج والدهون من المسام.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;جهة التدليك والتقشير ثلاثي الأبعاد:&lt;/strong&gt; تنعم المناطق الخشنة حول الأنف والذقن والجبهة وتنشط الدورة الدموية.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;لطيفة على البشرة الحساسة:&lt;/strong&gt; أطراف مرنة وناعمة تنظف بعمق بدون خدش أو جفاف.&lt;/li&gt;&lt;/ul&gt;
-  &lt;h3&gt;سيليكون صحي سريع الجفاف لا يجمع البكتيريا&lt;/h3&gt;
-  &lt;p&gt;على عكس الفرش التقليدية أو الإسفنجات التي تحتفظ بالرطوبة، يتميز السيليكون الصحي بسطح غير مسامي يجف بسرعة ويحافظ على نظافته.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;مقاوم للروائح والرطوبة:&lt;/strong&gt; مثالي للاستخدام اليومي في الحمام بدون تراكم الشوائب.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;لا يحتاج تغيير رؤوس:&lt;/strong&gt; قطعة واحدة متينة تدوم طويلاً وتوفر عليك تكلفة الرؤوس البديلة.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;سهل الغسل:&lt;/strong&gt; يُشطف بالماء الدافئ خلال ثوانٍ بعد كل استخدام.&lt;/li&gt;&lt;/ul&gt;
-  &lt;h3&gt;مقبض مريح يقف بثبات على المغسلة&lt;/h3&gt;
-  &lt;p&gt;مصممة بشكل مدروس لتناسب راحة اليد وتمنحك تحكماً ثابتاً حتى مع وجود الرغوة والماء.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;قاعدة قائمة بحد ذاتها:&lt;/strong&gt; تقف عمودياً على حافة المغسلة لإبقاء الشعيرات نظيفة وبعيدة عن الأسطح الرطبة.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;تحكم متوازن بالضغط:&lt;/strong&gt; تسهل الوصول لثنايا الأنف والجبين والوجنتين بلطف.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;حجم مثالي للسفر:&lt;/strong&gt; خفيفة وتناسب شنطة النادي أو السفر بكل سهولة.&lt;/li&gt;&lt;/ul&gt;
-  &lt;h3&gt;روتين يومي بسيط من 3 خطوات&lt;/h3&gt;
-  &lt;p&gt;متوافقة مع أي غسول وجه جل أو رغوي أو كريمي تستخدمه في روتينك اليومي.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;الخطوة 1 — ترطيب ورغوة:&lt;/strong&gt; بلل وجهك والفرشاة، ضع الغسول، ودلك بحركات دائرية لطيفة لمدة 60 ثانية.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;الخطوة 2 — عناية بمنطقة T:&lt;/strong&gt; استخدم جهة التقشير 2–3 مرات أسبوعياً لمنطقة الأنف والذقن والجبهة.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;الخطوة 3 — شطف ونضارة:&lt;/strong&gt; اشطف وجهك والفرشاة بالماء، وجفف بلطف ثم ضع السيروم أو المرطب.&lt;/li&gt;&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;ارتقِ بروتين العناية ببشرتك مع Zelmiqo.&lt;/strong&gt; اطلب الآن مع توصيل خلال &lt;strong&gt;7–8 أيام&lt;/strong&gt; لكافة مدن المملكة، ودفع آمن عبر &lt;strong&gt;مدى، أبل باي، فيزا أو ماستركارد&lt;/strong&gt;، مع &lt;strong&gt;الضمان الذهبي لمدة 7 أيام&lt;/strong&gt; و&lt;strong&gt;ضمان تشغيل لمدة سنة&lt;/strong&gt;. لخدمة العملاء تواصل على &lt;a href=&quot;mailto:zelmiqo@gmail.com&quot;&gt;zelmiqo@gmail.com&lt;/a&gt; أو &lt;strong&gt;+916359268709&lt;/strong&gt;.&lt;/p&gt;
+          <pre id="raw-ar">&lt;div class=&quot;block-content&quot; dir=&quot;rtl&quot; style=&quot;text-align:right;&quot;&gt;
+&lt;h2&gt;✨ تنظيف عميق للمسام وتقشير لطيف لبشرة نقية ومشرقة&lt;/h2&gt;
+&lt;p&gt;الغبار اليومي وبقايا واقي الشمس والزيوت الزائدة تحتاج إلى عناية أعمق من الغسيل باليد فقط. تجمع &lt;strong&gt;فرشاة تنظيف الوجه السيليكونية ثنائية الجوانب 3D من Zelmiqo&lt;/strong&gt; بين شعيرات دقيقة فائقة النعومة ورؤوس تدليك وتقشير لطيفة لتمنحك بشرة نظيفة وناعمة خلال 60 ثانية فقط.&lt;/p&gt;
+&lt;p&gt;مصنوعة من سيليكون صحي آمن بقاعدة قائمة تمنع ملامسة الرأس للأسطح، لتستمتعي بروتين عناية نظيف يومياً دون الحاجة لبطاريات أو تغيير رؤوس.&lt;/p&gt;
+
+&lt;h2&gt;💆 تصميم 3D مزدوج لعناية متكاملة بالبشرة&lt;/h2&gt;
+
+&lt;h3&gt;✔ جهة الشعيرات الدقيقة لتكوين رغوة غنية&lt;/h3&gt;
+&lt;p&gt;تساعد على تحويل غسول الوجه إلى رغوة ناعمة تنظف المسام بلطف وتزيل الأوساخ وبقايا المكياج والدهون الزائدة دون تهيّج البشرة الحساسة.&lt;/p&gt;
+
+&lt;h3&gt;✔ جهة النتوءات البارزة للتقشير والتدليك&lt;/h3&gt;
+&lt;p&gt;مصممة لتنظيف منطقة الأنف والذقن والجبين (T-Zone) بلطف، وتقليل مظهر الرؤوس السوداء مع تنشيط البشرة لإشراقة صحية.&lt;/p&gt;
+
+&lt;h3&gt;✔ سيليكون صحي سريع الجفاف ومضاد لتراكم البكتيريا&lt;/h3&gt;
+&lt;p&gt;على عكس الفرش التقليدية، لا يحتفظ السيليكون غير المسامي بالرطوبة أو الروائح، ويُشطف بالماء الدافئ في ثوانٍ.&lt;/p&gt;
+
+&lt;h3&gt;✔ مقبض مريح بقاعدة قائمة ثابتة&lt;/h3&gt;
+&lt;p&gt;تقف الفرشاة عمودياً على حافة المغسلة للحفاظ على نظافة الجهتين، مع تصميم مريح يمنحك تحكماً ثابتاً أثناء التنظيف.&lt;/p&gt;
+
+&lt;h2&gt;💡 لماذا ستحبين هذا المنتج؟&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;بدون رؤوس بديلة:&lt;/strong&gt; قطعة واحدة متينة تدوم طويلاً وتوفّر عليك تكاليف التبديل.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;لطيفة للاستخدام اليومي:&lt;/strong&gt; مناسبة لروتين الصباح والمساء ولمختلف أنواع البشرة.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;تُحسّن امتصاص السيروم:&lt;/strong&gt; البشرة النظيفة تستفيد بشكل أفضل من الكريمات والمرطبات.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;عملية للسفر والنادي:&lt;/strong&gt; خفيفة الوزن، مقاومة للماء بالكامل، ولا تحتاج شحناً.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2&gt;🔋 مواصفات المنتج&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;الخامة:&lt;/strong&gt; سيليكون صحي عالي الجودة (Food-Grade)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;التصميم:&lt;/strong&gt; رأس ثنائي الجوانب 3D (شعيرات ناعمة + نتوءات تقشير وتدليك)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;القاعدة:&lt;/strong&gt; مقبض مريح يقف عمودياً على الأسطح&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;التشغيل:&lt;/strong&gt; يدوي بالكامل (لا يحتاج بطاريات أو شحن)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;المقاومة للماء:&lt;/strong&gt; قابلة للغسل بالكامل ومناسبة للاستخدام أثناء الاستحمام&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2&gt;📦 محتويات العلبة&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;1 × فرشاة تنظيف الوجه السيليكونية ثنائية الجوانب 3D من Zelmiqo&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2&gt;⚠️ معلومات مهمة للاستخدام&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;ضعي الغسول على بشرة رطبة أو على الفرشاة ودلّكي بحركات دائرية لطيفة دون ضغط شديد.&lt;/li&gt;
+&lt;li&gt;اشطفي الفرشاة جيداً بالماء بعد كل استخدام وضعيها عمودياً لتجف تماماً.&lt;/li&gt;
+&lt;/ol&gt;
+
+&lt;h2&gt;✨ دلّلي بشرتك كل يوم مع Zelmiqo&lt;/h2&gt;
+&lt;p&gt;احصلي عليها الآن مع توصيل خلال &lt;strong&gt;7–8 أيام&lt;/strong&gt; لكافة مدن المملكة، ودفع آمن عبر &lt;strong&gt;مدى، أبل باي، فيزا وماستركارد&lt;/strong&gt;، وخدمة مضمونة بـ &lt;strong&gt;الضمان الذهبي لمدة 7 أيام&lt;/strong&gt; و&lt;strong&gt;ضمان تشغيل لمدة سنة&lt;/strong&gt;. للاستفسار: &lt;strong&gt;zelmiqo@gmail.com&lt;/strong&gt; أو &lt;strong&gt;+916359268709&lt;/strong&gt;.&lt;/p&gt;
 &lt;/div&gt;</pre>
         </details>
       </div>

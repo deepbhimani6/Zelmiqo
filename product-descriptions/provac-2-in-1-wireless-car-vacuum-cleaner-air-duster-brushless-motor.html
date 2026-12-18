@@ -168,27 +168,34 @@
       padding: 22px;
     }
     .preview-pane h2 {
-      font-size: 20px;
+      font-size: 19px;
       color: var(--navy);
-      margin-bottom: 10px;
-    }
-    .preview-pane h3 {
-      font-size: 16px;
-      color: var(--navy);
-      margin: 22px 0 8px;
+      margin: 22px 0 10px;
       padding-top: 14px;
       border-top: 1px solid var(--border);
+    }
+    .preview-pane .block-content > h2:first-child {
+      margin-top: 0;
+      padding-top: 0;
+      border-top: none;
+    }
+    .preview-pane h3 {
+      font-size: 15px;
+      color: var(--navy);
+      margin: 14px 0 6px;
     }
     .preview-pane p {
       font-size: 14px;
       color: var(--text);
       margin-bottom: 10px;
     }
-    .preview-pane ul {
+    .preview-pane ul,
+    .preview-pane ol {
       margin: 8px 0 14px 20px;
       font-size: 14px;
     }
-    .preview-pane [dir="rtl"] ul {
+    .preview-pane [dir="rtl"] ul,
+    .preview-pane [dir="rtl"] ol {
       margin: 8px 20px 14px 0;
     }
     .preview-pane li {
@@ -197,8 +204,10 @@
     .preview-pane img {
       display: block;
       max-width: 100%;
+      height: auto;
       border: 1px solid var(--border);
       border-radius: 10px;
+      margin: 12px 0;
       box-shadow: 0 2px 8px rgba(0,0,0,0.06);
     }
     details.raw-html-box {
@@ -243,8 +252,8 @@
 
   <div class="container">
     <div class="meta-strip">
-      <div><strong>Pasteable HTML Format:</strong> Ready for FatherShops Product Description (English LTR &amp; Arabic RTL)</div>
-      <div><strong>Description Images Embedded:</strong> 4 images mapped to exact headings</div>
+      <div><strong>Pasteable HTML Format:</strong> <code>&lt;div class="block-content"&gt;</code> (FatherShops Ready • English LTR &amp; Arabic RTL)</div>
+      <div><strong>Description Images Embedded:</strong> 0 images (CDN URLs in Copy HTML)</div>
       <div><strong>Store Standards:</strong> 7–8 Days Delivery • Mada / Apple Pay / Visa / Mastercard • 7-Day Golden Guarantee</div>
     </div>
 
@@ -255,32 +264,92 @@
           <button class="copy-html-btn" onclick="copyCode('raw-en', this)">📋 Copy English HTML</button>
         </div>
         <div class="preview-pane">
-<div class="zelmiqo-product-description" dir="ltr">
-<h2>Deep Suction & High-Velocity Dusting in One Cordless Tool</h2><p>Keep your vehicle spotless against desert dust, fine sand, and everyday crumbs without dragging out bulky cords. The Zelmiqo ProVac 2-in-1 Wireless Car Vacuum Cleaner & Air Duster pairs a high-efficiency brushless motor with dual blow-and-suction versatility for effortless car and home detailing.</p>
-  <h3>High-Speed Brushless Motor for Relentless Suction</h3>
-  <p>Powered by a next-generation brushless motor, ProVac generates concentrated suction that lifts stubborn sand from floor mats, cup holders, and seat seams while lasting significantly longer than standard brushed motors.</p><ul><li>Brushless engineering delivers stronger suction with lower heat buildup</li><li>Pulls fine desert dust, gravel, pet hair, and snack crumbs effortlessly</li><li>Built for long-term durability and reliable everyday detailing</li></ul>
-  <h3>True 2-in-1 Vacuum Cleaner &amp; Precision Air Duster</h3>
-  <p>Flip from suction mode to high-pressure blowing mode in seconds. Blast trapped dust out of AC vents, dashboard buttons, and keyboards—then vacuum it all up cleanly.</p><ul><li>Front suction port captures debris from carpets, trunks, and sofas</li><li>Rear air-duster nozzle clears tight vents, camera gear, and electronics</li><li>Ideal for car interiors, home desks, laptops, and window tracks</li></ul>
-  <h3>Cordless Portability That Fits Your Glovebox</h3>
-  <p>Compact, lightweight, and USB rechargeable, ProVac stores neatly inside your glovebox, door pocket, or center console so you can tackle spills the moment they happen.</p><ul><li>100% wireless freedom reaches under seats and into trunk corners easily</li><li>USB rechargeable battery tops up conveniently via your car charger</li><li>Sleek handheld balance prevents wrist strain during full-car cleanups</li></ul>
-  <h3>Washable HEPA Filtration &amp; Multi-Nozzle Detailing Kit</h3>
-  <p>Trap microscopic dust particles cleanly with a reusable washable filter that saves money on replacements, paired with crevice, brush, and blower attachments for every surface.</p><ul><li>Washable fine-mesh filter captures micro-dust and rinses clean under water</li><li>Crevice nozzle, brush head, and blower tip handle every detailing angle</li><li>One-twist dust cup empties cleanly in seconds without mess</li></ul>
-<p>Keep your car showroom-clean every day with the Zelmiqo ProVac 2-in-1 Wireless Car Vacuum & Air Duster. Delivered across Saudi Arabia in 7–8 days with secure checkout via Mada, Apple Pay, Visa, or Mastercard. Backed by our 7-Day Golden Guarantee and 1-Year Hardware Warranty. Support: zelmiqo@gmail.com | +916359268709.</p>
+<div class="block-content">
+<h2>🚗 Deep Suction &amp; High-Velocity Air Dusting in One Cordless Tool</h2>
+<p>Keep your vehicle spotless against fine desert dust, sand, and everyday crumbs without dragging out bulky cords. The <strong>ProVac 2-in-1 Wireless Car Vacuum Cleaner &amp; Air Duster</strong> from Zelmiqo combines a high-efficiency brushless motor with dual suction-and-blow versatility—giving you effortless car, desk, and home detailing in seconds.</p>
+
+<h2>💡 Why You'll Love It</h2>
+<h3>⚡ High-Speed Brushless Motor for Relentless Suction</h3>
+<p>Engineered with a next-generation brushless motor, ProVac delivers concentrated suction with lower heat buildup and a longer lifespan than traditional brushed motors—lifting stubborn sand from floor mats, cup holders, and seat rails effortlessly.</p>
+<h3>💨 True 2-in-1 Vacuum &amp; Precision Air Duster</h3>
+<p>Switch from vacuuming to high-pressure blowing in seconds. Blast trapped dust out of AC vents, dashboard buttons, and laptop keyboards, then vacuum it all up cleanly in one pass.</p>
+<h3>🔋 Cordless Portability That Fits Your Glovebox</h3>
+<p>Compact, lightweight, and USB rechargeable, ProVac tucks neatly into your glovebox, door pocket, or center console so it is always ready for quick cleanups anywhere in Saudi Arabia.</p>
+<h3>🧼 Washable HEPA Filter &amp; One-Twist Dust Cup</h3>
+<p>Trap microscopic dust particles with a reusable washable filter that rinses clean under water, paired with a quick-release dust bin that empties cleanly without mess.</p>
+
+<h2>🔋 Product Specifications</h2>
+<ul>
+<li><strong>Motor Type:</strong> High-speed brushless motor (low heat, extended durability)</li>
+<li><strong>Functions:</strong> 2-in-1 Vacuum Suction &amp; High-Velocity Air Duster</li>
+<li><strong>Filtration:</strong> Reusable washable fine-mesh HEPA filter</li>
+<li><strong>Charging:</strong> USB rechargeable (compatible with car chargers &amp; power banks)</li>
+<li><strong>Design:</strong> Cordless, lightweight handheld ergonomic body</li>
+</ul>
+
+<h2>📦 What's Included</h2>
+<ul>
+<li>✔ ProVac 2-in-1 Wireless Car Vacuum &amp; Air Duster</li>
+<li>✔ Extended Crevice Nozzle</li>
+<li>✔ Soft Dusting Brush Attachment</li>
+<li>✔ Rear Air-Duster Blower Nozzle</li>
+<li>✔ Washable HEPA Filter &amp; USB Charging Cable</li>
+</ul>
+
+<h2>⚠️ Important Usage Information</h2>
+<ul>
+<li>Allow the washable HEPA filter to dry completely after rinsing before reinstalling it into the vacuum.</li>
+<li>Designed for dry dust, sand, crumbs, and pet hair—do not vacuum liquids or hot ash.</li>
+<li>Fully charge before first use for optimal brushless motor performance.</li>
+</ul>
+
+<h2>✨ Keep Your Car Showroom-Fresh Every Day</h2>
+<p>Order the <strong>ProVac 2-in-1 Wireless Car Vacuum Cleaner &amp; Air Duster</strong> from Zelmiqo today with fast <strong>7–8 days</strong> delivery across Saudi Arabia. Pay securely via <strong>Mada, Apple Pay, Visa, or Mastercard</strong>—backed by our <strong>7-Day Golden Guarantee</strong> and <strong>1-Year Hardware Warranty</strong>. Questions? Contact us at <strong>zelmiqo@gmail.com</strong> or <strong>+916359268709</strong>.</p>
 </div>
         </div>
         <details class="raw-html-box">
           <summary>View / Inspect Raw Pasteable English HTML</summary>
-          <pre id="raw-en">&lt;div class=&quot;zelmiqo-product-description&quot; dir=&quot;ltr&quot;&gt;
-&lt;h2&gt;Deep Suction &amp; High-Velocity Dusting in One Cordless Tool&lt;/h2&gt;&lt;p&gt;Keep your vehicle spotless against desert dust, fine sand, and everyday crumbs without dragging out bulky cords. The Zelmiqo ProVac 2-in-1 Wireless Car Vacuum Cleaner &amp; Air Duster pairs a high-efficiency brushless motor with dual blow-and-suction versatility for effortless car and home detailing.&lt;/p&gt;
-  &lt;h3&gt;High-Speed Brushless Motor for Relentless Suction&lt;/h3&gt;
-  &lt;p&gt;Powered by a next-generation brushless motor, ProVac generates concentrated suction that lifts stubborn sand from floor mats, cup holders, and seat seams while lasting significantly longer than standard brushed motors.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Brushless engineering delivers stronger suction with lower heat buildup&lt;/li&gt;&lt;li&gt;Pulls fine desert dust, gravel, pet hair, and snack crumbs effortlessly&lt;/li&gt;&lt;li&gt;Built for long-term durability and reliable everyday detailing&lt;/li&gt;&lt;/ul&gt;
-  &lt;h3&gt;True 2-in-1 Vacuum Cleaner &amp;amp; Precision Air Duster&lt;/h3&gt;
-  &lt;p&gt;Flip from suction mode to high-pressure blowing mode in seconds. Blast trapped dust out of AC vents, dashboard buttons, and keyboards—then vacuum it all up cleanly.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Front suction port captures debris from carpets, trunks, and sofas&lt;/li&gt;&lt;li&gt;Rear air-duster nozzle clears tight vents, camera gear, and electronics&lt;/li&gt;&lt;li&gt;Ideal for car interiors, home desks, laptops, and window tracks&lt;/li&gt;&lt;/ul&gt;
-  &lt;h3&gt;Cordless Portability That Fits Your Glovebox&lt;/h3&gt;
-  &lt;p&gt;Compact, lightweight, and USB rechargeable, ProVac stores neatly inside your glovebox, door pocket, or center console so you can tackle spills the moment they happen.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;100% wireless freedom reaches under seats and into trunk corners easily&lt;/li&gt;&lt;li&gt;USB rechargeable battery tops up conveniently via your car charger&lt;/li&gt;&lt;li&gt;Sleek handheld balance prevents wrist strain during full-car cleanups&lt;/li&gt;&lt;/ul&gt;
-  &lt;h3&gt;Washable HEPA Filtration &amp;amp; Multi-Nozzle Detailing Kit&lt;/h3&gt;
-  &lt;p&gt;Trap microscopic dust particles cleanly with a reusable washable filter that saves money on replacements, paired with crevice, brush, and blower attachments for every surface.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Washable fine-mesh filter captures micro-dust and rinses clean under water&lt;/li&gt;&lt;li&gt;Crevice nozzle, brush head, and blower tip handle every detailing angle&lt;/li&gt;&lt;li&gt;One-twist dust cup empties cleanly in seconds without mess&lt;/li&gt;&lt;/ul&gt;
-&lt;p&gt;Keep your car showroom-clean every day with the Zelmiqo ProVac 2-in-1 Wireless Car Vacuum &amp; Air Duster. Delivered across Saudi Arabia in 7–8 days with secure checkout via Mada, Apple Pay, Visa, or Mastercard. Backed by our 7-Day Golden Guarantee and 1-Year Hardware Warranty. Support: zelmiqo@gmail.com | +916359268709.&lt;/p&gt;
+          <pre id="raw-en">&lt;div class=&quot;block-content&quot;&gt;
+&lt;h2&gt;🚗 Deep Suction &amp;amp; High-Velocity Air Dusting in One Cordless Tool&lt;/h2&gt;
+&lt;p&gt;Keep your vehicle spotless against fine desert dust, sand, and everyday crumbs without dragging out bulky cords. The &lt;strong&gt;ProVac 2-in-1 Wireless Car Vacuum Cleaner &amp;amp; Air Duster&lt;/strong&gt; from Zelmiqo combines a high-efficiency brushless motor with dual suction-and-blow versatility—giving you effortless car, desk, and home detailing in seconds.&lt;/p&gt;
+
+&lt;h2&gt;💡 Why You&#x27;ll Love It&lt;/h2&gt;
+&lt;h3&gt;⚡ High-Speed Brushless Motor for Relentless Suction&lt;/h3&gt;
+&lt;p&gt;Engineered with a next-generation brushless motor, ProVac delivers concentrated suction with lower heat buildup and a longer lifespan than traditional brushed motors—lifting stubborn sand from floor mats, cup holders, and seat rails effortlessly.&lt;/p&gt;
+&lt;h3&gt;💨 True 2-in-1 Vacuum &amp;amp; Precision Air Duster&lt;/h3&gt;
+&lt;p&gt;Switch from vacuuming to high-pressure blowing in seconds. Blast trapped dust out of AC vents, dashboard buttons, and laptop keyboards, then vacuum it all up cleanly in one pass.&lt;/p&gt;
+&lt;h3&gt;🔋 Cordless Portability That Fits Your Glovebox&lt;/h3&gt;
+&lt;p&gt;Compact, lightweight, and USB rechargeable, ProVac tucks neatly into your glovebox, door pocket, or center console so it is always ready for quick cleanups anywhere in Saudi Arabia.&lt;/p&gt;
+&lt;h3&gt;🧼 Washable HEPA Filter &amp;amp; One-Twist Dust Cup&lt;/h3&gt;
+&lt;p&gt;Trap microscopic dust particles with a reusable washable filter that rinses clean under water, paired with a quick-release dust bin that empties cleanly without mess.&lt;/p&gt;
+
+&lt;h2&gt;🔋 Product Specifications&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Motor Type:&lt;/strong&gt; High-speed brushless motor (low heat, extended durability)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Functions:&lt;/strong&gt; 2-in-1 Vacuum Suction &amp;amp; High-Velocity Air Duster&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Filtration:&lt;/strong&gt; Reusable washable fine-mesh HEPA filter&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Charging:&lt;/strong&gt; USB rechargeable (compatible with car chargers &amp;amp; power banks)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Design:&lt;/strong&gt; Cordless, lightweight handheld ergonomic body&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2&gt;📦 What&#x27;s Included&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;✔ ProVac 2-in-1 Wireless Car Vacuum &amp;amp; Air Duster&lt;/li&gt;
+&lt;li&gt;✔ Extended Crevice Nozzle&lt;/li&gt;
+&lt;li&gt;✔ Soft Dusting Brush Attachment&lt;/li&gt;
+&lt;li&gt;✔ Rear Air-Duster Blower Nozzle&lt;/li&gt;
+&lt;li&gt;✔ Washable HEPA Filter &amp;amp; USB Charging Cable&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2&gt;⚠️ Important Usage Information&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Allow the washable HEPA filter to dry completely after rinsing before reinstalling it into the vacuum.&lt;/li&gt;
+&lt;li&gt;Designed for dry dust, sand, crumbs, and pet hair—do not vacuum liquids or hot ash.&lt;/li&gt;
+&lt;li&gt;Fully charge before first use for optimal brushless motor performance.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2&gt;✨ Keep Your Car Showroom-Fresh Every Day&lt;/h2&gt;
+&lt;p&gt;Order the &lt;strong&gt;ProVac 2-in-1 Wireless Car Vacuum Cleaner &amp;amp; Air Duster&lt;/strong&gt; from Zelmiqo today with fast &lt;strong&gt;7–8 days&lt;/strong&gt; delivery across Saudi Arabia. Pay securely via &lt;strong&gt;Mada, Apple Pay, Visa, or Mastercard&lt;/strong&gt;—backed by our &lt;strong&gt;7-Day Golden Guarantee&lt;/strong&gt; and &lt;strong&gt;1-Year Hardware Warranty&lt;/strong&gt;. Questions? Contact us at &lt;strong&gt;zelmiqo@gmail.com&lt;/strong&gt; or &lt;strong&gt;+916359268709&lt;/strong&gt;.&lt;/p&gt;
 &lt;/div&gt;</pre>
         </details>
       </div>
@@ -291,32 +360,92 @@
           <button class="copy-html-btn" onclick="copyCode('raw-ar', this)">📋 Copy Arabic HTML</button>
         </div>
         <div class="preview-pane">
-<div class="zelmiqo-product-description" dir="rtl" style="text-align:right;">
-<h2>قوة شفط عميقة ونفخ هواء فائق في جهاز لاسلكي واحد</h2><p>حافظ على سيارتك نظيفة تماماً من الغبار الصحراوي والرمال الناعمة وبقايا الطعام دون الحاجة للأسلاك الطويلة. يجمع جهاز ProVac 2 في 1 من Zelmiqo بين المحرك عديم الفحمات عالي الكفاءة ووظيفتي الشفط ونفخ الغبار لتنظيف سريع للسيارة والمنزل.</p>
-  <h3>محرك عديم الفحمات عالي السرعة لقوة شفط فائقة</h3>
-  <p>يعمل جهاز ProVac بمحرك متطور عديم الفحمات يولد قوة شفط مركزة تلتقط الرمال العالقة في دواسات السيارة وزوايا المقاعد وحاملات الأكواب بسهولة، مع عمر افتراضي أطول وكفاءة أعلى من المحركات التقليدية.</p><ul><li>تقنية المحرك عديم الفحمات تمنحك شفطاً أقوى وحرارة تشغيل أقل</li><li>يزيل الغبار الناعم والحصى الصغير والشعر وفتات الطعام بفعالية</li><li>مصمم لتحمل الاستخدام المتكرر والأداء المستقر طويل الأمد</li></ul>
-  <h3>جهاز 2 في 1 حقيقي: مكنسة شفط ومنفاخ هواء دقيق</h3>
-  <p>بدّل بين وضع الشفط ووضع نفخ الهواء القوي خلال ثوانٍ. انفض الغبار المتراكم داخل فتحات المكيف وأزرار الطبلون ولوحة المفاتيح، ثم اشفطه بالكامل في لحظة.</p><ul><li>منفذ شفط أمامي لجمع الأوساخ من الفرش والشنطة والكنب</li><li>فوهة نفخ خلفية لتنظيف فتحات التكييف والإلكترونيات والأماكن الضيقة</li><li>مثالي للسيارة، المكتب، اللابتوب، ومجاري النوافذ</li></ul>
-  <h3>تصميم لاسلكي مدمج يتسع بسهولة في درج السيارة</h3>
-  <p>بفضل حجمه المدمج ووزنه الخفيف وإمكانية شحنه عبر USB، يمكنك حفظ ProVac داخل درج السيارة أو جيب الباب لتكون جاهزاً لتنظيف أي فوضى فور حدوثها.</p><ul><li>حرية لاسلكية كاملة للوصول تحت المقاعد وزوايا شنطة السيارة</li><li>شحن عملي عبر USB متوافق مع منفذ السيارة أو الباور بانك</li><li>وزن متوازن ومريح لليد لتنظيف السيارة بالكامل دون تعب</li></ul>
-  <h3>فلتر قابل للغسل مع مجموعة فوهات متعددة للتنظيف الدقيق</h3>
-  <p>يحبس الفلتر القابل للغسل وإعادة الاستخدام أدق ذرات الغبار دون الحاجة لشراء فلاتر بديلة باستمرار، مع مجموعة ملحقات متكاملة تناسب جميع الأسطح والزوايا.</p><ul><li>فلتر دقيق قابل للغسل بالماء يحافظ على نقاء الهواء وقوة الشفط</li><li>فوهة للزوايا الضيقة، فرشاة للأسطح، وفوهة نفخ لتغطية كل الاحتياجات</li><li>حاوية غبار سهلة الفك والتفريغ بلفّة واحدة دون اتساخ</li></ul>
-<p>حافظ على سيارتك نظيفة كأنها جديدة كل يوم مع مكنسة ومنفاخ ProVac 2 في 1 اللاسلكية من Zelmiqo. توصيل خلال 7–8 أيام لكافة مدن المملكة ودفع آمن عبر مدى، أبل باي، فيزا أو ماستركارد، مع الضمان الذهبي لمدة 7 أيام وضمان تشغيل لمدة سنة. للدعم: zelmiqo@gmail.com | +916359268709.</p>
+<div class="block-content" dir="rtl" style="text-align:right;">
+<h2>🚗 قوة شفط عميقة ونفخ هواء فائق في جهاز لاسلكي واحد</h2>
+<p>حافظ على سيارتك نظيفة تماماً من الغبار الصحراوي والرمال الناعمة وبقايا الطعام دون الحاجة للأسلاك الطويلة. يجمع جهاز <strong>ProVac 2 في 1 اللاسلكي</strong> من Zelmiqo بين المحرك عديم الفحمات عالي الكفاءة ووظيفتي الشفط ونفخ الغبار لتنظيف سريع للسيارة والمكتب والمنزل.</p>
+
+<h2>💡 لماذا ستحبه؟</h2>
+<h3>⚡ محرك عديم الفحمات عالي السرعة لأداء قوي</h3>
+<p>يعمل بمحرك متطور عديم الفحمات يولّد قوة شفط مركزة مع حرارة تشغيل أقل وعمر افتراضي أطول من المحركات التقليدية، ليلتقط الرمال العالقة في دواسات السيارة وسكك المقاعد بكل سهولة.</p>
+<h3>💨 جهاز 2 في 1 حقيقي: مكنسة ومنفاخ هواء دقيق</h3>
+<p>بدّل بين وضع الشفط ووضع النفخ القوي خلال ثوانٍ؛ انفض الغبار المتراكم داخل فتحات المكيف وأزرار الطبلون ولوحة المفاتيح، ثم اشفطه بالكامل في لحظة.</p>
+<h3>🔋 تصميم لاسلكي مدمج يتسع في درج السيارة</h3>
+<p>بحجمه الخفيف وشحنه العملي عبر USB، يمكنك حفظ ProVac داخل درج السيارة أو جيب الباب ليكون جاهزاً لتنظيف أي فوضى فوراً في أي مكان بالمملكة.</p>
+<h3>🧼 فلتر HEPA قابل للغسل وتفريغ سريع</h3>
+<p>يحبس أدق ذرات الغبار بفضل فلتر قابل للغسل وإعادة الاستخدام، مع حاوية غبار سهلة الفك والتفريغ دون اتساخ اليدين.</p>
+
+<h2>🔋 مواصفات المنتج</h2>
+<ul>
+<li><strong>نوع المحرك:</strong> محرك عديم الفحمات عالي السرعة (حرارة أقل وعمر أطول)</li>
+<li><strong>الوظائف:</strong> 2 في 1 شفط الأوساخ + نفخ الهواء المضغوط</li>
+<li><strong>الفلترة:</strong> فلتر HEPA دقيق قابل للغسل وإعادة الاستخدام</li>
+<li><strong>الشحن:</strong> قابل للشحن عبر USB (متوافق مع شاحن السيارة والباور بانك)</li>
+<li><strong>التصميم:</strong> جسم مدمج وخفيف الوزن بمقبض مريح لليد</li>
+</ul>
+
+<h2>📦 محتويات العبوة</h2>
+<ul>
+<li>✔ جهاز ProVac 2 في 1 اللاسلكي للشفط والنفخ</li>
+<li>✔ فوهة طويلة للزوايا والأماكن الضيقة</li>
+<li>✔ رأس فرشاة ناعمة للأسطح الحساسة</li>
+<li>✔ فوهة نفخ هواء خلفية</li>
+<li>✔ فلتر HEPA قابل للغسل + كيبل شحن USB</li>
+</ul>
+
+<h2>⚠️ معلومات استخدام مهمة</h2>
+<ul>
+<li>تأكد من جفاف فلتر HEPA تماماً بعد غسله قبل إعادة تركيبه داخل الجهاز.</li>
+<li>مصمم للأتربة الجافة والرمال والفتات فقط — تجنب شفط السوائل أو الرماد الساخن.</li>
+<li>يُفضل شحن الجهاز بالكامل قبل الاستخدام الأول للحصول على أعلى كفاءة.</li>
+</ul>
+
+<h2>✨ حافظ على نظافة سيارتك يومياً بكل سهولة</h2>
+<p>اطلب <strong>مكنسة ومنفاخ ProVac 2 في 1 اللاسلكية</strong> الآن من متجر Zelmiqo مع توصيل خلال <strong>7–8 أيام</strong> لكافة مدن المملكة العربية السعودية. ادفع بأمان عبر <strong>مدى، أبل باي، فيزا وماستركارد</strong>، واستمتع بـ<strong>الضمان الذهبي لمدة 7 أيام</strong> و<strong>ضمان تشغيل لمدة سنة</strong>. للاستفسار: <strong>zelmiqo@gmail.com</strong> أو <strong>+916359268709</strong>.</p>
 </div>
         </div>
         <details class="raw-html-box">
           <summary>View / Inspect Raw Pasteable Arabic HTML</summary>
-          <pre id="raw-ar">&lt;div class=&quot;zelmiqo-product-description&quot; dir=&quot;rtl&quot; style=&quot;text-align:right;&quot;&gt;
-&lt;h2&gt;قوة شفط عميقة ونفخ هواء فائق في جهاز لاسلكي واحد&lt;/h2&gt;&lt;p&gt;حافظ على سيارتك نظيفة تماماً من الغبار الصحراوي والرمال الناعمة وبقايا الطعام دون الحاجة للأسلاك الطويلة. يجمع جهاز ProVac 2 في 1 من Zelmiqo بين المحرك عديم الفحمات عالي الكفاءة ووظيفتي الشفط ونفخ الغبار لتنظيف سريع للسيارة والمنزل.&lt;/p&gt;
-  &lt;h3&gt;محرك عديم الفحمات عالي السرعة لقوة شفط فائقة&lt;/h3&gt;
-  &lt;p&gt;يعمل جهاز ProVac بمحرك متطور عديم الفحمات يولد قوة شفط مركزة تلتقط الرمال العالقة في دواسات السيارة وزوايا المقاعد وحاملات الأكواب بسهولة، مع عمر افتراضي أطول وكفاءة أعلى من المحركات التقليدية.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;تقنية المحرك عديم الفحمات تمنحك شفطاً أقوى وحرارة تشغيل أقل&lt;/li&gt;&lt;li&gt;يزيل الغبار الناعم والحصى الصغير والشعر وفتات الطعام بفعالية&lt;/li&gt;&lt;li&gt;مصمم لتحمل الاستخدام المتكرر والأداء المستقر طويل الأمد&lt;/li&gt;&lt;/ul&gt;
-  &lt;h3&gt;جهاز 2 في 1 حقيقي: مكنسة شفط ومنفاخ هواء دقيق&lt;/h3&gt;
-  &lt;p&gt;بدّل بين وضع الشفط ووضع نفخ الهواء القوي خلال ثوانٍ. انفض الغبار المتراكم داخل فتحات المكيف وأزرار الطبلون ولوحة المفاتيح، ثم اشفطه بالكامل في لحظة.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;منفذ شفط أمامي لجمع الأوساخ من الفرش والشنطة والكنب&lt;/li&gt;&lt;li&gt;فوهة نفخ خلفية لتنظيف فتحات التكييف والإلكترونيات والأماكن الضيقة&lt;/li&gt;&lt;li&gt;مثالي للسيارة، المكتب، اللابتوب، ومجاري النوافذ&lt;/li&gt;&lt;/ul&gt;
-  &lt;h3&gt;تصميم لاسلكي مدمج يتسع بسهولة في درج السيارة&lt;/h3&gt;
-  &lt;p&gt;بفضل حجمه المدمج ووزنه الخفيف وإمكانية شحنه عبر USB، يمكنك حفظ ProVac داخل درج السيارة أو جيب الباب لتكون جاهزاً لتنظيف أي فوضى فور حدوثها.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;حرية لاسلكية كاملة للوصول تحت المقاعد وزوايا شنطة السيارة&lt;/li&gt;&lt;li&gt;شحن عملي عبر USB متوافق مع منفذ السيارة أو الباور بانك&lt;/li&gt;&lt;li&gt;وزن متوازن ومريح لليد لتنظيف السيارة بالكامل دون تعب&lt;/li&gt;&lt;/ul&gt;
-  &lt;h3&gt;فلتر قابل للغسل مع مجموعة فوهات متعددة للتنظيف الدقيق&lt;/h3&gt;
-  &lt;p&gt;يحبس الفلتر القابل للغسل وإعادة الاستخدام أدق ذرات الغبار دون الحاجة لشراء فلاتر بديلة باستمرار، مع مجموعة ملحقات متكاملة تناسب جميع الأسطح والزوايا.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;فلتر دقيق قابل للغسل بالماء يحافظ على نقاء الهواء وقوة الشفط&lt;/li&gt;&lt;li&gt;فوهة للزوايا الضيقة، فرشاة للأسطح، وفوهة نفخ لتغطية كل الاحتياجات&lt;/li&gt;&lt;li&gt;حاوية غبار سهلة الفك والتفريغ بلفّة واحدة دون اتساخ&lt;/li&gt;&lt;/ul&gt;
-&lt;p&gt;حافظ على سيارتك نظيفة كأنها جديدة كل يوم مع مكنسة ومنفاخ ProVac 2 في 1 اللاسلكية من Zelmiqo. توصيل خلال 7–8 أيام لكافة مدن المملكة ودفع آمن عبر مدى، أبل باي، فيزا أو ماستركارد، مع الضمان الذهبي لمدة 7 أيام وضمان تشغيل لمدة سنة. للدعم: zelmiqo@gmail.com | +916359268709.&lt;/p&gt;
+          <pre id="raw-ar">&lt;div class=&quot;block-content&quot; dir=&quot;rtl&quot; style=&quot;text-align:right;&quot;&gt;
+&lt;h2&gt;🚗 قوة شفط عميقة ونفخ هواء فائق في جهاز لاسلكي واحد&lt;/h2&gt;
+&lt;p&gt;حافظ على سيارتك نظيفة تماماً من الغبار الصحراوي والرمال الناعمة وبقايا الطعام دون الحاجة للأسلاك الطويلة. يجمع جهاز &lt;strong&gt;ProVac 2 في 1 اللاسلكي&lt;/strong&gt; من Zelmiqo بين المحرك عديم الفحمات عالي الكفاءة ووظيفتي الشفط ونفخ الغبار لتنظيف سريع للسيارة والمكتب والمنزل.&lt;/p&gt;
+
+&lt;h2&gt;💡 لماذا ستحبه؟&lt;/h2&gt;
+&lt;h3&gt;⚡ محرك عديم الفحمات عالي السرعة لأداء قوي&lt;/h3&gt;
+&lt;p&gt;يعمل بمحرك متطور عديم الفحمات يولّد قوة شفط مركزة مع حرارة تشغيل أقل وعمر افتراضي أطول من المحركات التقليدية، ليلتقط الرمال العالقة في دواسات السيارة وسكك المقاعد بكل سهولة.&lt;/p&gt;
+&lt;h3&gt;💨 جهاز 2 في 1 حقيقي: مكنسة ومنفاخ هواء دقيق&lt;/h3&gt;
+&lt;p&gt;بدّل بين وضع الشفط ووضع النفخ القوي خلال ثوانٍ؛ انفض الغبار المتراكم داخل فتحات المكيف وأزرار الطبلون ولوحة المفاتيح، ثم اشفطه بالكامل في لحظة.&lt;/p&gt;
+&lt;h3&gt;🔋 تصميم لاسلكي مدمج يتسع في درج السيارة&lt;/h3&gt;
+&lt;p&gt;بحجمه الخفيف وشحنه العملي عبر USB، يمكنك حفظ ProVac داخل درج السيارة أو جيب الباب ليكون جاهزاً لتنظيف أي فوضى فوراً في أي مكان بالمملكة.&lt;/p&gt;
+&lt;h3&gt;🧼 فلتر HEPA قابل للغسل وتفريغ سريع&lt;/h3&gt;
+&lt;p&gt;يحبس أدق ذرات الغبار بفضل فلتر قابل للغسل وإعادة الاستخدام، مع حاوية غبار سهلة الفك والتفريغ دون اتساخ اليدين.&lt;/p&gt;
+
+&lt;h2&gt;🔋 مواصفات المنتج&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;نوع المحرك:&lt;/strong&gt; محرك عديم الفحمات عالي السرعة (حرارة أقل وعمر أطول)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;الوظائف:&lt;/strong&gt; 2 في 1 شفط الأوساخ + نفخ الهواء المضغوط&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;الفلترة:&lt;/strong&gt; فلتر HEPA دقيق قابل للغسل وإعادة الاستخدام&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;الشحن:&lt;/strong&gt; قابل للشحن عبر USB (متوافق مع شاحن السيارة والباور بانك)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;التصميم:&lt;/strong&gt; جسم مدمج وخفيف الوزن بمقبض مريح لليد&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2&gt;📦 محتويات العبوة&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;✔ جهاز ProVac 2 في 1 اللاسلكي للشفط والنفخ&lt;/li&gt;
+&lt;li&gt;✔ فوهة طويلة للزوايا والأماكن الضيقة&lt;/li&gt;
+&lt;li&gt;✔ رأس فرشاة ناعمة للأسطح الحساسة&lt;/li&gt;
+&lt;li&gt;✔ فوهة نفخ هواء خلفية&lt;/li&gt;
+&lt;li&gt;✔ فلتر HEPA قابل للغسل + كيبل شحن USB&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2&gt;⚠️ معلومات استخدام مهمة&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;تأكد من جفاف فلتر HEPA تماماً بعد غسله قبل إعادة تركيبه داخل الجهاز.&lt;/li&gt;
+&lt;li&gt;مصمم للأتربة الجافة والرمال والفتات فقط — تجنب شفط السوائل أو الرماد الساخن.&lt;/li&gt;
+&lt;li&gt;يُفضل شحن الجهاز بالكامل قبل الاستخدام الأول للحصول على أعلى كفاءة.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2&gt;✨ حافظ على نظافة سيارتك يومياً بكل سهولة&lt;/h2&gt;
+&lt;p&gt;اطلب &lt;strong&gt;مكنسة ومنفاخ ProVac 2 في 1 اللاسلكية&lt;/strong&gt; الآن من متجر Zelmiqo مع توصيل خلال &lt;strong&gt;7–8 أيام&lt;/strong&gt; لكافة مدن المملكة العربية السعودية. ادفع بأمان عبر &lt;strong&gt;مدى، أبل باي، فيزا وماستركارد&lt;/strong&gt;، واستمتع بـ&lt;strong&gt;الضمان الذهبي لمدة 7 أيام&lt;/strong&gt; و&lt;strong&gt;ضمان تشغيل لمدة سنة&lt;/strong&gt;. للاستفسار: &lt;strong&gt;zelmiqo@gmail.com&lt;/strong&gt; أو &lt;strong&gt;+916359268709&lt;/strong&gt;.&lt;/p&gt;
 &lt;/div&gt;</pre>
         </details>
       </div>
