@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portable Bladeless Neck Fan with Digital Display and 5 Speeds | Bilingual Product Description</title>
+  <style>
+    :root {
+      --navy: #0d1c2a;
+      --gold: #c9a24b;
+      --bg: #f4f6f9;
+      --card: #ffffff;
+      --border: #e2e8f0;
+      --text: #1e293b;
+      --muted: #64748b;
+      --green: #10b981;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    header.top-header {
+      background: var(--navy);
+      color: #fff;
+      padding: 14px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      border-bottom: 2px solid var(--gold);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .brand-title {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .brand-title h1 {
+      font-size: 20px;
+      font-weight: 700;
+      color: #fff;
+      letter-spacing: 0.4px;
+    }
+    .brand-title .badge {
+      background: var(--gold);
+      color: var(--navy);
+      font-size: 11px;
+      font-weight: 800;
+      padding: 3px 10px;
+      border-radius: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .hub-link-btn {
+      background: #1e293b;
+      color: var(--gold);
+      border: 1px solid var(--gold);
+      padding: 6px 14px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 700;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.2s;
+      white-space: nowrap;
+    }
+    .hub-link-btn:hover,
+    .hub-link-btn.live-btn {
+      background: var(--gold);
+      color: var(--navy);
+    }
+    .container {
+      max-width: 1400px;
+      margin: 26px auto;
+      padding: 0 20px 60px;
+    }
+    .meta-strip {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--gold);
+      border-radius: 8px;
+      padding: 14px 18px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 24px;
+      font-size: 13px;
+    }
+    .dual-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+      align-items: start;
+    }
+    @media (max-width: 1024px) {
+      .dual-grid { grid-template-columns: 1fr; }
+    }
+    .lang-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    }
+    .lang-card-header {
+      background: var(--navy);
+      color: #fff;
+      padding: 14px 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      border-bottom: 2px solid var(--gold);
+    }
+    .lang-card-header h2 {
+      font-size: 15px;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .lang-pill {
+      background: var(--gold);
+      color: var(--navy);
+      font-size: 11px;
+      font-weight: 800;
+      padding: 2px 9px;
+      border-radius: 999px;
+    }
+    .copy-html-btn {
+      background: var(--gold);
+      color: var(--navy);
+      border: none;
+      padding: 8px 14px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 800;
+      cursor: pointer;
+      transition: all 0.2s;
+      white-space: nowrap;
+    }
+    .copy-html-btn:hover {
+      background: #e0bd52;
+    }
+    .copy-html-btn.copied {
+      background: var(--green);
+      color: #fff;
+    }
+    .preview-pane {
+      padding: 22px;
+    }
+    .preview-pane h2 {
+      font-size: 20px;
+      color: var(--navy);
+      margin-bottom: 10px;
+    }
+    .preview-pane h3 {
+      font-size: 16px;
+      color: var(--navy);
+      margin: 22px 0 8px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+    }
+    .preview-pane p {
+      font-size: 14px;
+      color: var(--text);
+      margin-bottom: 10px;
+    }
+    .preview-pane ul {
+      margin: 8px 0 14px 20px;
+      font-size: 14px;
+    }
+    .preview-pane [dir="rtl"] ul {
+      margin: 8px 20px 14px 0;
+    }
+    .preview-pane li {
+      margin-bottom: 6px;
+    }
+    .preview-pane img {
+      display: block;
+      max-width: 100%;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+    }
+    details.raw-html-box {
+      border-top: 1px solid var(--border);
+      background: #f8fafc;
+      padding: 12px 18px;
+    }
+    details.raw-html-box summary {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--navy);
+      cursor: pointer;
+    }
+    details.raw-html-box pre {
+      margin-top: 10px;
+      background: #0d1c2a;
+      color: #e2e8f0;
+      padding: 14px;
+      border-radius: 8px;
+      font-size: 11px;
+      overflow-x: auto;
+      white-space: pre-wrap;
+      word-break: break-word;
+      max-height: 360px;
+    }
+  </style>
+</head>
+<body>
+  <header class="top-header">
+    <div class="brand-title">
+      <h1>Portable Bladeless Neck Fan with Digital Display and 5 Speeds</h1>
+      <span class="badge">Bilingual Product Description (EN + AR)</span>
+    </div>
+    <div class="header-actions">
+      <a href="../new-content-html-pages/all-pages.html" class="hub-link-btn">🔗 All Pages</a>
+      <a href="../new-content-html-pages/main/index.html" class="hub-link-btn">← Back to Master Hub</a>
+      <a href="../product-images-order/portable-bladeless-neck-fan-with-digital-display-and-5-speeds.html" class="hub-link-btn">Image Order →</a>
+      <a href="../new-content-html-pages/products/portable-bladeless-neck-fan-with-digital-display-and-5-speeds.html" class="hub-link-btn">Content Edit Page →</a>
+      <a href="https://zelmiqo.com/products/portable-bladeless-neck-fan-with-digital-display-and-5-speeds" target="_blank" rel="noopener noreferrer" class="hub-link-btn live-btn">Live Site Page ↗</a>
+    </div>
+  </header>
+
+  <div class="container">
+    <div class="meta-strip">
+      <div><strong>Pasteable HTML Format:</strong> Ready for FatherShops Product Description (English LTR &amp; Arabic RTL)</div>
+      <div><strong>Description Images Embedded:</strong> 8 images mapped to exact headings</div>
+      <div><strong>Store Standards:</strong> 7–8 Days Delivery • Mada / Apple Pay / Visa / Mastercard • 7-Day Golden Guarantee</div>
+    </div>
+
+    <div class="dual-grid">
+      <div class="lang-card">
+        <div class="lang-card-header">
+          <h2>English Description <span class="lang-pill">EN • LTR</span></h2>
+          <button class="copy-html-btn" onclick="copyCode('raw-en', this)">📋 Copy English HTML</button>
+        </div>
+        <div class="preview-pane">
+<div class="zelmiqo-product-description" dir="ltr">
+<h2>Instant Hands-Free Cooling Built for the Saudi Heat</h2><p>Beat intense outdoor temperatures in Riyadh, Jeddah, and Dammam without lifting a finger. The Zelmiqo Portable Bladeless Neck Fan with Digital Display and 5 Speeds delivers a refreshing 360-degree breeze straight to your face and neck while keeping both hands completely free for errands, commuting, or workouts.</p>
+  <h3>Hands-Free Outdoor Cooling with Dual-Direction Airflow</h3>
+  <p><img src="../all-images/images/products/portable-bladeless-neck-fan-with-digital-display-and-5-speeds/5-speeds-fan_16.webp" alt="Hands-Free Outdoor Cooling with Dual-Direction Airflow" style="max-width:100%;height:auto;border-radius:10px;margin:12px 0;" /></p>
+  <p>Step outside with confidence even during peak afternoon sun. Engineered for effortless outdoor mobility, this neck-mounted fan directs balanced dual-direction airflow across your face and collar so you stay cool on walks, commutes, and weekend outings.</p><ul><li>Ergonomic wearable profile keeps both hands free for bags, phones, or steering wheels</li><li>Dual-direction vents target both upper facial cooling and lower neck ventilation</li><li>Ideal companion for Saudi summer errands, outdoor events, and travel</li></ul>
+  <h3>360° Up-and-Down Circulating Wind for 1-Second Fast Cooling</h3>
+  <p><img src="../all-images/images/products/portable-bladeless-neck-fan-with-digital-display-and-5-speeds/5-speeds-fan_17.webp" alt="360° Up-and-Down Circulating Wind for 1-Second Fast Cooling" style="max-width:100%;height:auto;border-radius:10px;margin:12px 0;" /></p>
+  <p>Feel the temperature drop the moment you power it on. High-efficiency twin turbines push 360-degree circulating air upward and downward, delivering 1-second rapid relief before heat fatigue sets in.</p><ul><li>Up-and-down surround vents eliminate hot spots around your neck and jawline</li><li>Instant 1-second wind surge engineered for rapid outdoor heat relief</li><li>Consistent air circulation prevents stuffiness during humid coastal afternoons</li></ul>
+  <h3>Lightweight USB Rechargeable Comfort for All-Day Wear</h3>
+  <p><img src="../all-images/images/products/portable-bladeless-neck-fan-with-digital-display-and-5-speeds/5-speeds-fan_18.webp" alt="Lightweight USB Rechargeable Comfort for All-Day Wear" style="max-width:100%;height:auto;border-radius:10px;margin:12px 0;" /></p>
+  <p>Designed to feel barely there, the featherlight chassis rests gently on your shoulders without neck strain. Recharge effortlessly via USB from a power bank, laptop, or wall adapter wherever your day takes you.</p><ul><li>Featherlight ergonomic balance prevents shoulder fatigue during extended wear</li><li>Universal USB rechargeable battery supports convenient top-ups on the go</li><li>Sleek minimalist silhouette pairs naturally with casual or work attire</li></ul>
+  <h3>Whisper-Quiet Silencing Motor Even on 5th Gear</h3>
+  <p><img src="../all-images/images/products/portable-bladeless-neck-fan-with-digital-display-and-5-speeds/5-speeds-fan_19.webp" alt="Whisper-Quiet Silencing Motor Even on 5th Gear" style="max-width:100%;height:auto;border-radius:10px;margin:12px 0;" /></p>
+  <p>Enjoy powerful airflow without distracting motor hum. Precision-balanced acoustic damping keeps noise remarkably low even at the 5th speed setting, making it effortless to wear in libraries, university lectures, and quiet offices.</p><ul><li>Low-noise silencing motor engineered for distraction-free focus</li><li>Smooth airflow acoustics remain library-friendly even on maximum 5th gear</li><li>Ideal for studying, remote calls, reading, and office workspaces</li></ul>
+  <h3>Leafless Hair-Safe Architecture &amp; Non-Slip Adjustable Fit</h3>
+  <p><img src="../all-images/images/products/portable-bladeless-neck-fan-with-digital-display-and-5-speeds/5-speeds-fan_20.webp" alt="Leafless Hair-Safe Architecture &amp; Non-Slip Adjustable Fit" style="max-width:100%;height:auto;border-radius:10px;margin:12px 0;" /></p>
+  <p>Move freely without worrying about tangled hair or slipping frames. The enclosed bladeless turbine design keeps hair and hijab fabrics completely safe while the flexible, non-slip neckband adapts snugly to your posture.</p><ul><li>100% bladeless enclosed air intake prevents hair entanglement</li><li>Flexible memory-fit collar adjusts smoothly to different neck sizes</li><li>Skin-friendly non-slip inner surface stays secure while walking or bending</li></ul>
+  <h3>Made for Every Routine: Sports, Shopping, Kitchen &amp; Gifting</h3>
+  <p><img src="../all-images/images/products/portable-bladeless-neck-fan-with-digital-display-and-5-speeds/5-speeds-fan_21.webp" alt="Made for Every Routine: Sports, Shopping, Kitchen &amp; Gifting" style="max-width:100%;height:auto;border-radius:10px;margin:12px 0;" /></p>
+  <p>From brisk evening walks and mall trips to hot kitchen prep, this versatile personal cooler fits seamlessly into every lifestyle. Its refined finish and practical everyday utility also make it a thoughtful gift for family and friends.</p><ul><li>Sports & Fitness: Keeps sweat in check during outdoor walks and light training</li><li>Shopping & Kitchen: Instant relief in crowded markets or beside a warm stove</li><li>Gift-Ready Appeal: A practical, modern essential loved across every age group</li></ul>
+  <h3>True Up-and-Down Double Ventilation Airflow</h3>
+  <p><img src="../all-images/images/products/portable-bladeless-neck-fan-with-digital-display-and-5-speeds/5-speeds-fan_22.webp" alt="True Up-and-Down Double Ventilation Airflow" style="max-width:100%;height:auto;border-radius:10px;margin:12px 0;" /></p>
+  <p>Unlike single-outlet fans that only blow upward, Zelmiqo's double-ventilation channel splits cool air simultaneously up toward your cheeks and down toward your collarbone for complete upper-body thermal balance.</p><ul><li>Upper vents deliver a steady facial breeze without drying your eyes</li><li>Lower vents cool the neck and chest area where body heat builds fastest</li><li>Engineered multi-aperture ducts maximize air volume per watt</li></ul>
+  <h3>5-Gear Intelligent Digital Display &amp; High-Velocity Output</h3>
+  <p><img src="../all-images/images/products/portable-bladeless-neck-fan-with-digital-display-and-5-speeds/5-speeds-fan_23.webp" alt="5-Gear Intelligent Digital Display &amp; High-Velocity Output" style="max-width:100%;height:auto;border-radius:10px;margin:12px 0;" /></p>
+  <p>Stay in full control with a crisp digital LED display that shows your active fan speed and remaining battery percentage at a glance. Cycle smoothly through 5 calibrated wind gears from a gentle indoor whisper to a strong outdoor gust.</p><ul><li>Clear digital readout displays exact speed gear (1–5) and battery status</li><li>One-button tactile control lets you switch gears effortlessly while wearing it</li><li>5 distinct airflow levels tailor cooling intensity to indoor or outdoor heat</li></ul>
+<p>Order your Zelmiqo Portable Bladeless Neck Fan today and enjoy reliable delivery across Saudi Arabia in 7–8 days. Checkout securely with Mada, Apple Pay, Visa, or Mastercard—every order is protected by our 7-Day Golden Guarantee and 1-Year Hardware Warranty. Need assistance? Reach us at zelmiqo@gmail.com or +916359268709.</p>
+</div>
+        </div>
+        <details class="raw-html-box">
+          <summary>View / Inspect Raw Pasteable English HTML</summary>
+          <pre id="raw-en">&lt;div class=&quot;zelmiqo-product-description&quot; dir=&quot;ltr&quot;&gt;
+&lt;h2&gt;Instant Hands-Free Cooling Built for the Saudi Heat&lt;/h2&gt;&lt;p&gt;Beat intense outdoor temperatures in Riyadh, Jeddah, and Dammam without lifting a finger. The Zelmiqo Portable Bladeless Neck Fan with Digital Display and 5 Speeds delivers a refreshing 360-degree breeze straight to your face and neck while keeping both hands completely free for errands, commuting, or workouts.&lt;/p&gt;
+  &lt;h3&gt;Hands-Free Outdoor Cooling with Dual-Direction Airflow&lt;/h3&gt;
+  &lt;p&gt;&lt;img src=&quot;https://cdn.fathershops.com/m/60/15974/0040/image/catalog/products-new-imgs/portable-bladeless-neck-fan-with-digital-display-and-5-speeds/5-speeds-fan_16.webp&quot; alt=&quot;Hands-Free Outdoor Cooling with Dual-Direction Airflow&quot; style=&quot;max-width:100%;height:auto;border-radius:10px;margin:12px 0;&quot; /&gt;&lt;/p&gt;
+  &lt;p&gt;Step outside with confidence even during peak afternoon sun. Engineered for effortless outdoor mobility, this neck-mounted fan directs balanced dual-direction airflow across your face and collar so you stay cool on walks, commutes, and weekend outings.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Ergonomic wearable profile keeps both hands free for bags, phones, or steering wheels&lt;/li&gt;&lt;li&gt;Dual-direction vents target both upper facial cooling and lower neck ventilation&lt;/li&gt;&lt;li&gt;Ideal companion for Saudi summer errands, outdoor events, and travel&lt;/li&gt;&lt;/ul&gt;
+  &lt;h3&gt;360° Up-and-Down Circulating Wind for 1-Second Fast Cooling&lt;/h3&gt;
+  &lt;p&gt;&lt;img src=&quot;https://cdn.fathershops.com/m/60/15974/0040/image/catalog/products-new-imgs/portable-bladeless-neck-fan-with-digital-display-and-5-speeds/5-speeds-fan_17.webp&quot; alt=&quot;360° Up-and-Down Circulating Wind for 1-Second Fast Cooling&quot; style=&quot;max-width:100%;height:auto;border-radius:10px;margin:12px 0;&quot; /&gt;&lt;/p&gt;
+  &lt;p&gt;Feel the temperature drop the moment you power it on. High-efficiency twin turbines push 360-degree circulating air upward and downward, delivering 1-second rapid relief before heat fatigue sets in.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Up-and-down surround vents eliminate hot spots around your neck and jawline&lt;/li&gt;&lt;li&gt;Instant 1-second wind surge engineered for rapid outdoor heat relief&lt;/li&gt;&lt;li&gt;Consistent air circulation prevents stuffiness during humid coastal afternoons&lt;/li&gt;&lt;/ul&gt;
+  &lt;h3&gt;Lightweight USB Rechargeable Comfort for All-Day Wear&lt;/h3&gt;
+  &lt;p&gt;&lt;img src=&quot;https://cdn.fathershops.com/m/60/15974/0040/image/catalog/products-new-imgs/portable-bladeless-neck-fan-with-digital-display-and-5-speeds/5-speeds-fan_18.webp&quot; alt=&quot;Lightweight USB Rechargeable Comfort for All-Day Wear&quot; style=&quot;max-width:100%;height:auto;border-radius:10px;margin:12px 0;&quot; /&gt;&lt;/p&gt;
+  &lt;p&gt;Designed to feel barely there, the featherlight chassis rests gently on your shoulders without neck strain. Recharge effortlessly via USB from a power bank, laptop, or wall adapter wherever your day takes you.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Featherlight ergonomic balance prevents shoulder fatigue during extended wear&lt;/li&gt;&lt;li&gt;Universal USB rechargeable battery supports convenient top-ups on the go&lt;/li&gt;&lt;li&gt;Sleek minimalist silhouette pairs naturally with casual or work attire&lt;/li&gt;&lt;/ul&gt;
+  &lt;h3&gt;Whisper-Quiet Silencing Motor Even on 5th Gear&lt;/h3&gt;
+  &lt;p&gt;&lt;img src=&quot;https://cdn.fathershops.com/m/60/15974/0040/image/catalog/products-new-imgs/portable-bladeless-neck-fan-with-digital-display-and-5-speeds/5-speeds-fan_19.webp&quot; alt=&quot;Whisper-Quiet Silencing Motor Even on 5th Gear&quot; style=&quot;max-width:100%;height:auto;border-radius:10px;margin:12px 0;&quot; /&gt;&lt;/p&gt;
+  &lt;p&gt;Enjoy powerful airflow without distracting motor hum. Precision-balanced acoustic damping keeps noise remarkably low even at the 5th speed setting, making it effortless to wear in libraries, university lectures, and quiet offices.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Low-noise silencing motor engineered for distraction-free focus&lt;/li&gt;&lt;li&gt;Smooth airflow acoustics remain library-friendly even on maximum 5th gear&lt;/li&gt;&lt;li&gt;Ideal for studying, remote calls, reading, and office workspaces&lt;/li&gt;&lt;/ul&gt;
+  &lt;h3&gt;Leafless Hair-Safe Architecture &amp;amp; Non-Slip Adjustable Fit&lt;/h3&gt;
+  &lt;p&gt;&lt;img src=&quot;https://cdn.fathershops.com/m/60/15974/0040/image/catalog/products-new-imgs/portable-bladeless-neck-fan-with-digital-display-and-5-speeds/5-speeds-fan_20.webp&quot; alt=&quot;Leafless Hair-Safe Architecture &amp;amp; Non-Slip Adjustable Fit&quot; style=&quot;max-width:100%;height:auto;border-radius:10px;margin:12px 0;&quot; /&gt;&lt;/p&gt;
+  &lt;p&gt;Move freely without worrying about tangled hair or slipping frames. The enclosed bladeless turbine design keeps hair and hijab fabrics completely safe while the flexible, non-slip neckband adapts snugly to your posture.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;100% bladeless enclosed air intake prevents hair entanglement&lt;/li&gt;&lt;li&gt;Flexible memory-fit collar adjusts smoothly to different neck sizes&lt;/li&gt;&lt;li&gt;Skin-friendly non-slip inner surface stays secure while walking or bending&lt;/li&gt;&lt;/ul&gt;
+  &lt;h3&gt;Made for Every Routine: Sports, Shopping, Kitchen &amp;amp; Gifting&lt;/h3&gt;
+  &lt;p&gt;&lt;img src=&quot;https://cdn.fathershops.com/m/60/15974/0040/image/catalog/products-new-imgs/portable-bladeless-neck-fan-with-digital-display-and-5-speeds/5-speeds-fan_21.webp&quot; alt=&quot;Made for Every Routine: Sports, Shopping, Kitchen &amp;amp; Gifting&quot; style=&quot;max-width:100%;height:auto;border-radius:10px;margin:12px 0;&quot; /&gt;&lt;/p&gt;
+  &lt;p&gt;From brisk evening walks and mall trips to hot kitchen prep, this versatile personal cooler fits seamlessly into every lifestyle. Its refined finish and practical everyday utility also make it a thoughtful gift for family and friends.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Sports &amp; Fitness: Keeps sweat in check during outdoor walks and light training&lt;/li&gt;&lt;li&gt;Shopping &amp; Kitchen: Instant relief in crowded markets or beside a warm stove&lt;/li&gt;&lt;li&gt;Gift-Ready Appeal: A practical, modern essential loved across every age group&lt;/li&gt;&lt;/ul&gt;
+  &lt;h3&gt;True Up-and-Down Double Ventilation Airflow&lt;/h3&gt;
+  &lt;p&gt;&lt;img src=&quot;https://cdn.fathershops.com/m/60/15974/0040/image/catalog/products-new-imgs/portable-bladeless-neck-fan-with-digital-display-and-5-speeds/5-speeds-fan_22.webp&quot; alt=&quot;True Up-and-Down Double Ventilation Airflow&quot; style=&quot;max-width:100%;height:auto;border-radius:10px;margin:12px 0;&quot; /&gt;&lt;/p&gt;
+  &lt;p&gt;Unlike single-outlet fans that only blow upward, Zelmiqo&#x27;s double-ventilation channel splits cool air simultaneously up toward your cheeks and down toward your collarbone for complete upper-body thermal balance.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Upper vents deliver a steady facial breeze without drying your eyes&lt;/li&gt;&lt;li&gt;Lower vents cool the neck and chest area where body heat builds fastest&lt;/li&gt;&lt;li&gt;Engineered multi-aperture ducts maximize air volume per watt&lt;/li&gt;&lt;/ul&gt;
+  &lt;h3&gt;5-Gear Intelligent Digital Display &amp;amp; High-Velocity Output&lt;/h3&gt;
+  &lt;p&gt;&lt;img src=&quot;https://cdn.fathershops.com/m/60/15974/0040/image/catalog/products-new-imgs/portable-bladeless-neck-fan-with-digital-display-and-5-speeds/5-speeds-fan_23.webp&quot; alt=&quot;5-Gear Intelligent Digital Display &amp;amp; High-Velocity Output&quot; style=&quot;max-width:100%;height:auto;border-radius:10px;margin:12px 0;&quot; /&gt;&lt;/p&gt;
+  &lt;p&gt;Stay in full control with a crisp digital LED display that shows your active fan speed and remaining battery percentage at a glance. Cycle smoothly through 5 calibrated wind gears from a gentle indoor whisper to a strong outdoor gust.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Clear digital readout displays exact speed gear (1–5) and battery status&lt;/li&gt;&lt;li&gt;One-button tactile control lets you switch gears effortlessly while wearing it&lt;/li&gt;&lt;li&gt;5 distinct airflow levels tailor cooling intensity to indoor or outdoor heat&lt;/li&gt;&lt;/ul&gt;
+&lt;p&gt;Order your Zelmiqo Portable Bladeless Neck Fan today and enjoy reliable delivery across Saudi Arabia in 7–8 days. Checkout securely with Mada, Apple Pay, Visa, or Mastercard—every order is protected by our 7-Day Golden Guarantee and 1-Year Hardware Warranty. Need assistance? Reach us at zelmiqo@gmail.com or +916359268709.&lt;/p&gt;
+&lt;/div&gt;</pre>
+        </details>
+      </div>
+
+      <div class="lang-card">
+        <div class="lang-card-header">
+          <h2>Arabic Description <span class="lang-pill">AR • RTL</span></h2>
+          <button class="copy-html-btn" onclick="copyCode('raw-ar', this)">📋 Copy Arabic HTML</button>
+        </div>
+        <div class="preview-pane">
+<div class="zelmiqo-product-description" dir="rtl" style="text-align:right;">
+<h2>تبريد فوري بدون استخدام اليدين مصمم لأجواء المملكة الحارة</h2><p>تغلب على حرارة الصيف في الرياض وجدة والدمام بكل راحة وأناقة. تمنحك مروحة الرقبة المحمولة بدون شفرات من Zelmiqo مع شاشة رقمية و5 سرعات تدفق هواء منعش بزاوية 360 درجة يغطي الوجه والرقبة مع إبقاء يديك حرتين تماماً أثناء المشي أو التسوق أو التمرين.</p>
+  <h3>تبريد خارجي بدون يدين مع تدفق هواء ثنائي الاتجاه</h3>
+  <p><img src="../all-images/images/products/portable-bladeless-neck-fan-with-digital-display-and-5-speeds/5-speeds-fan_16.webp" alt="تبريد خارجي بدون يدين مع تدفق هواء ثنائي الاتجاه" style="max-width:100%;height:auto;border-radius:10px;margin:12px 0;" /></p>
+  <p>انطلق خارج المنزل بثقة حتى في أوقات الذروة المشمسة. صُممت هذه المروحة المعلقة على الرقبة لتمنحك حرية حركة كاملة مع توزيع هواء متوازن في اتجاهين للوجه والرقبة أثناء المشي والتنقل والرحلات.</p><ul><li>تصميم عملي يلبس حول الرقبة ويبقي يديك حرتين لحمل الأغراض أو استخدام الجوال</li><li>فتحات تهوية ثنائية الاتجاه لتبريد الوجه وأعلى الرقبة في نفس الوقت</li><li>رفيق مثالي للمشاوير اليومية والفعاليات الخارجية والسفر في أجواء المملكة</li></ul>
+  <h3>هواء دائري 360 درجة للأعلى والأسفل لتبريد سريع خلال ثانية واحدة</h3>
+  <p><img src="../all-images/images/products/portable-bladeless-neck-fan-with-digital-display-and-5-speeds/5-speeds-fan_17.webp" alt="هواء دائري 360 درجة للأعلى والأسفل لتبريد سريع خلال ثانية واحدة" style="max-width:100%;height:auto;border-radius:10px;margin:12px 0;" /></p>
+  <p>اشعر بالانتعاش فور تشغيل المروحة. تدفع التوربينات المزدوجة عالية الكفاءة تياراً هوائياً محيطياً بزاوية 360 درجة للأعلى والأسفل، لتمنحك تبريداً فورياً خلال ثانية واحدة قبل أن تشعر بالإرهاق الحراري.</p><ul><li>فتحات تهوية علوية وسفلية تقضي على الإحساس بالحرارة حول الرقبة والوجه</li><li>اندفاع هواء فوري خلال ثانية واحدة لتخفيف حرارة الجو بسرعة</li><li>توزيع متواصل للهواء يقلل من الرطوبة والانزعاج في الأجواء الساحلية</li></ul>
+  <h3>خفة وزن مذهلة وبطارية قابلة للشحن عبر USB لراحة طوال اليوم</h3>
+  <p><img src="../all-images/images/products/portable-bladeless-neck-fan-with-digital-display-and-5-speeds/5-speeds-fan_18.webp" alt="خفة وزن مذهلة وبطارية قابلة للشحن عبر USB لراحة طوال اليوم" style="max-width:100%;height:auto;border-radius:10px;margin:12px 0;" /></p>
+  <p>صُممت بهيكل خفيف الوزن يستقر بلطف على كتفيك دون أي ضغط أو ثقل على الرقبة. يمكنك إعادة شحنها بسهولة عبر منفذ USB من الباور بانك أو اللابتوب أو شاحن الجدار في أي مكان.</p><ul><li>توازن مريح وخفيف الوزن يمنع إجهاد الرقبة والكتفين مع الاستخدام الطويل</li><li>شحن عملي عبر USB يتيح لك إعادة الشحن بسهولة أثناء التنقل</li><li>تصميم عصري أنيق يناسب الإطلالات اليومية والعملية</li></ul>
+  <h3>محرك هادئ وكاتم للصوت حتى على السرعة الخامسة</h3>
+  <p><img src="../all-images/images/products/portable-bladeless-neck-fan-with-digital-display-and-5-speeds/5-speeds-fan_19.webp" alt="محرك هادئ وكاتم للصوت حتى على السرعة الخامسة" style="max-width:100%;height:auto;border-radius:10px;margin:12px 0;" /></p>
+  <p>استمتع بهواء قوي ومنعش دون ضجيج مزعج. يعمل نظام العزل الصوتي الدقيق على تقليل صوت المحرك بشكل ملحوظ حتى عند ضبط المروحة على السرعة الخامسة، مما يجعلها مثالية للمكتبات وقاعات الدراسة والمكاتب الهادئة.</p><ul><li>محرك هادئ منخفض الضوضاء يحافظ على تركيزك دون أي إزعاج</li><li>أداء صوتي ناعم ومناسب لأماكن العمل والدراسة حتى على أعلى سرعة</li><li>ممتازة للمذاكرة، الاجتماعات، القراءة، وساعات العمل المكتبية</li></ul>
+  <h3>تصميم آمن بدون شفرات لا يعلق بالشعر مع ثبات مانع للانزلاق</h3>
+  <p><img src="../all-images/images/products/portable-bladeless-neck-fan-with-digital-display-and-5-speeds/5-speeds-fan_20.webp" alt="تصميم آمن بدون شفرات لا يعلق بالشعر مع ثبات مانع للانزلاق" style="max-width:100%;height:auto;border-radius:10px;margin:12px 0;" /></p>
+  <p>تحرك بحرية تامة دون القلق من تشابك الشعر أو انزلاق المروحة. يحمي التصميم المغلق الخالي من الشفرات شعرك وحجابك بالكامل، بينما يتكيف الطوق المرن المانع للانزلاق بثبات مريح مع مقاس رقبتك.</p><ul><li>مداخل هواء مغلقة بدون شفرات لمنع تشابك الشعر تماماً</li><li>طوق مرن قابل للتعديل يناسب مختلف مقاسات الرقبة براحة تامة</li><li>ملمس داخلي ناعم ومقاوم للانزلاق يثبت المروحة أثناء الحركة والمشي</li></ul>
+  <h3>مصممة لكل يومك: للرياضة والتسوق والمطبخ وكهدية مثالية</h3>
+  <p><img src="../all-images/images/products/portable-bladeless-neck-fan-with-digital-display-and-5-speeds/5-speeds-fan_21.webp" alt="مصممة لكل يومك: للرياضة والتسوق والمطبخ وكهدية مثالية" style="max-width:100%;height:auto;border-radius:10px;margin:12px 0;" /></p>
+  <p>من المشي المسائي وجولات التسوق إلى الوقوف في المطبخ، تندمج هذه المروحة العملية في كل تفاصيل يومك. كما أن مظهرها الأنيق وفائدتها اليومية تجعلها خياراً رائعاً للإهداء للأهل والأصدقاء.</p><ul><li>الرياضة والمشي: تخفف من حرارة الجسم والتعرق أثناء التمارين الخارجية</li><li>التسوق والمطبخ: انتعاش فوري في الأسواق المفتوحة أو أثناء الطهي</li><li>هدية عملية أنيقة: خيار عصري ومحبوب يناسب جميع أفراد العائلة</li></ul>
+  <h3>تهوية مزدوجة حقيقية للأعلى والأسفل لتوزيع هواء متكامل</h3>
+  <p><img src="../all-images/images/products/portable-bladeless-neck-fan-with-digital-display-and-5-speeds/5-speeds-fan_22.webp" alt="تهوية مزدوجة حقيقية للأعلى والأسفل لتوزيع هواء متكامل" style="max-width:100%;height:auto;border-radius:10px;margin:12px 0;" /></p>
+  <p>على عكس المراوح التقليدية ذات الفتحة الواحدة، تقوم قنوات التهوية المزدوجة من Zelmiqo بتوزيع الهواء البارد للأعلى نحو الوجه وللأسفل نحو الرقبة والصدر في آنٍ واحد لتحقيق توازن حراري مريح.</p><ul><li>فتحات علوية تمنح وجهك نسيماً لطيفاً دون التسبب في جفاف العينين</li><li>فتحات سفلية تبرد منطقة الرقبة وأعلى الصدر حيث تتركز حرارة الجسم</li><li>تصميم متعدد الفتحات يضاعف حجم تدفق الهواء بكفاءة عالية</li></ul>
+  <h3>شاشة رقمية ذكية مع 5 سرعات وقوة هواء عالية الدقة</h3>
+  <p><img src="../all-images/images/products/portable-bladeless-neck-fan-with-digital-display-and-5-speeds/5-speeds-fan_23.webp" alt="شاشة رقمية ذكية مع 5 سرعات وقوة هواء عالية الدقة" style="max-width:100%;height:auto;border-radius:10px;margin:12px 0;" /></p>
+  <p>تحكم في مستوى التبريد بدقة عبر الشاشة الرقمية الواضحة التي تعرض لك رقم السرعة الحالية ونسبة البطارية المتبقية بنظرة واحدة، مع إمكانية التنقل السلس بين 5 مستويات هواء من النسيم الهادئ إلى التبريد القوي.</p><ul><li>شاشة رقمية ذكية توضح مستوى السرعة (من 1 إلى 5) وحالة البطارية بدقة</li><li>زر تحكم واحد سهل الاستخدام لتغيير السرعة دون الحاجة لخلع المروحة</li><li>5 سرعات متعددة تناسب الأجواء المكتبية الهادئة أو حرارة الخارج</li></ul>
+<p>اطلب مروحة الرقبة المحمولة بدون شفرات من Zelmiqo الآن واستمتع بتوصيل موثوق لكافة مدن المملكة خلال 7–8 أيام. ادفع بأمان عبر مدى، أبل باي، فيزا أو ماستركارد، مع حماية كاملة بفضل الضمان الذهبي لمدة 7 أيام وضمان تشغيل لمدة سنة. لأي استفسار تواصل معنا عبر zelmiqo@gmail.com أو +916359268709.</p>
+</div>
+        </div>
+        <details class="raw-html-box">
+          <summary>View / Inspect Raw Pasteable Arabic HTML</summary>
+          <pre id="raw-ar">&lt;div class=&quot;zelmiqo-product-description&quot; dir=&quot;rtl&quot; style=&quot;text-align:right;&quot;&gt;
+&lt;h2&gt;تبريد فوري بدون استخدام اليدين مصمم لأجواء المملكة الحارة&lt;/h2&gt;&lt;p&gt;تغلب على حرارة الصيف في الرياض وجدة والدمام بكل راحة وأناقة. تمنحك مروحة الرقبة المحمولة بدون شفرات من Zelmiqo مع شاشة رقمية و5 سرعات تدفق هواء منعش بزاوية 360 درجة يغطي الوجه والرقبة مع إبقاء يديك حرتين تماماً أثناء المشي أو التسوق أو التمرين.&lt;/p&gt;
+  &lt;h3&gt;تبريد خارجي بدون يدين مع تدفق هواء ثنائي الاتجاه&lt;/h3&gt;
+  &lt;p&gt;&lt;img src=&quot;https://cdn.fathershops.com/m/60/15974/0040/image/catalog/products-new-imgs/portable-bladeless-neck-fan-with-digital-display-and-5-speeds/5-speeds-fan_16.webp&quot; alt=&quot;تبريد خارجي بدون يدين مع تدفق هواء ثنائي الاتجاه&quot; style=&quot;max-width:100%;height:auto;border-radius:10px;margin:12px 0;&quot; /&gt;&lt;/p&gt;
+  &lt;p&gt;انطلق خارج المنزل بثقة حتى في أوقات الذروة المشمسة. صُممت هذه المروحة المعلقة على الرقبة لتمنحك حرية حركة كاملة مع توزيع هواء متوازن في اتجاهين للوجه والرقبة أثناء المشي والتنقل والرحلات.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;تصميم عملي يلبس حول الرقبة ويبقي يديك حرتين لحمل الأغراض أو استخدام الجوال&lt;/li&gt;&lt;li&gt;فتحات تهوية ثنائية الاتجاه لتبريد الوجه وأعلى الرقبة في نفس الوقت&lt;/li&gt;&lt;li&gt;رفيق مثالي للمشاوير اليومية والفعاليات الخارجية والسفر في أجواء المملكة&lt;/li&gt;&lt;/ul&gt;
+  &lt;h3&gt;هواء دائري 360 درجة للأعلى والأسفل لتبريد سريع خلال ثانية واحدة&lt;/h3&gt;
+  &lt;p&gt;&lt;img src=&quot;https://cdn.fathershops.com/m/60/15974/0040/image/catalog/products-new-imgs/portable-bladeless-neck-fan-with-digital-display-and-5-speeds/5-speeds-fan_17.webp&quot; alt=&quot;هواء دائري 360 درجة للأعلى والأسفل لتبريد سريع خلال ثانية واحدة&quot; style=&quot;max-width:100%;height:auto;border-radius:10px;margin:12px 0;&quot; /&gt;&lt;/p&gt;
+  &lt;p&gt;اشعر بالانتعاش فور تشغيل المروحة. تدفع التوربينات المزدوجة عالية الكفاءة تياراً هوائياً محيطياً بزاوية 360 درجة للأعلى والأسفل، لتمنحك تبريداً فورياً خلال ثانية واحدة قبل أن تشعر بالإرهاق الحراري.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;فتحات تهوية علوية وسفلية تقضي على الإحساس بالحرارة حول الرقبة والوجه&lt;/li&gt;&lt;li&gt;اندفاع هواء فوري خلال ثانية واحدة لتخفيف حرارة الجو بسرعة&lt;/li&gt;&lt;li&gt;توزيع متواصل للهواء يقلل من الرطوبة والانزعاج في الأجواء الساحلية&lt;/li&gt;&lt;/ul&gt;
+  &lt;h3&gt;خفة وزن مذهلة وبطارية قابلة للشحن عبر USB لراحة طوال اليوم&lt;/h3&gt;
+  &lt;p&gt;&lt;img src=&quot;https://cdn.fathershops.com/m/60/15974/0040/image/catalog/products-new-imgs/portable-bladeless-neck-fan-with-digital-display-and-5-speeds/5-speeds-fan_18.webp&quot; alt=&quot;خفة وزن مذهلة وبطارية قابلة للشحن عبر USB لراحة طوال اليوم&quot; style=&quot;max-width:100%;height:auto;border-radius:10px;margin:12px 0;&quot; /&gt;&lt;/p&gt;
+  &lt;p&gt;صُممت بهيكل خفيف الوزن يستقر بلطف على كتفيك دون أي ضغط أو ثقل على الرقبة. يمكنك إعادة شحنها بسهولة عبر منفذ USB من الباور بانك أو اللابتوب أو شاحن الجدار في أي مكان.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;توازن مريح وخفيف الوزن يمنع إجهاد الرقبة والكتفين مع الاستخدام الطويل&lt;/li&gt;&lt;li&gt;شحن عملي عبر USB يتيح لك إعادة الشحن بسهولة أثناء التنقل&lt;/li&gt;&lt;li&gt;تصميم عصري أنيق يناسب الإطلالات اليومية والعملية&lt;/li&gt;&lt;/ul&gt;
+  &lt;h3&gt;محرك هادئ وكاتم للصوت حتى على السرعة الخامسة&lt;/h3&gt;
+  &lt;p&gt;&lt;img src=&quot;https://cdn.fathershops.com/m/60/15974/0040/image/catalog/products-new-imgs/portable-bladeless-neck-fan-with-digital-display-and-5-speeds/5-speeds-fan_19.webp&quot; alt=&quot;محرك هادئ وكاتم للصوت حتى على السرعة الخامسة&quot; style=&quot;max-width:100%;height:auto;border-radius:10px;margin:12px 0;&quot; /&gt;&lt;/p&gt;
+  &lt;p&gt;استمتع بهواء قوي ومنعش دون ضجيج مزعج. يعمل نظام العزل الصوتي الدقيق على تقليل صوت المحرك بشكل ملحوظ حتى عند ضبط المروحة على السرعة الخامسة، مما يجعلها مثالية للمكتبات وقاعات الدراسة والمكاتب الهادئة.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;محرك هادئ منخفض الضوضاء يحافظ على تركيزك دون أي إزعاج&lt;/li&gt;&lt;li&gt;أداء صوتي ناعم ومناسب لأماكن العمل والدراسة حتى على أعلى سرعة&lt;/li&gt;&lt;li&gt;ممتازة للمذاكرة، الاجتماعات، القراءة، وساعات العمل المكتبية&lt;/li&gt;&lt;/ul&gt;
+  &lt;h3&gt;تصميم آمن بدون شفرات لا يعلق بالشعر مع ثبات مانع للانزلاق&lt;/h3&gt;
+  &lt;p&gt;&lt;img src=&quot;https://cdn.fathershops.com/m/60/15974/0040/image/catalog/products-new-imgs/portable-bladeless-neck-fan-with-digital-display-and-5-speeds/5-speeds-fan_20.webp&quot; alt=&quot;تصميم آمن بدون شفرات لا يعلق بالشعر مع ثبات مانع للانزلاق&quot; style=&quot;max-width:100%;height:auto;border-radius:10px;margin:12px 0;&quot; /&gt;&lt;/p&gt;
+  &lt;p&gt;تحرك بحرية تامة دون القلق من تشابك الشعر أو انزلاق المروحة. يحمي التصميم المغلق الخالي من الشفرات شعرك وحجابك بالكامل، بينما يتكيف الطوق المرن المانع للانزلاق بثبات مريح مع مقاس رقبتك.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;مداخل هواء مغلقة بدون شفرات لمنع تشابك الشعر تماماً&lt;/li&gt;&lt;li&gt;طوق مرن قابل للتعديل يناسب مختلف مقاسات الرقبة براحة تامة&lt;/li&gt;&lt;li&gt;ملمس داخلي ناعم ومقاوم للانزلاق يثبت المروحة أثناء الحركة والمشي&lt;/li&gt;&lt;/ul&gt;
+  &lt;h3&gt;مصممة لكل يومك: للرياضة والتسوق والمطبخ وكهدية مثالية&lt;/h3&gt;
+  &lt;p&gt;&lt;img src=&quot;https://cdn.fathershops.com/m/60/15974/0040/image/catalog/products-new-imgs/portable-bladeless-neck-fan-with-digital-display-and-5-speeds/5-speeds-fan_21.webp&quot; alt=&quot;مصممة لكل يومك: للرياضة والتسوق والمطبخ وكهدية مثالية&quot; style=&quot;max-width:100%;height:auto;border-radius:10px;margin:12px 0;&quot; /&gt;&lt;/p&gt;
+  &lt;p&gt;من المشي المسائي وجولات التسوق إلى الوقوف في المطبخ، تندمج هذه المروحة العملية في كل تفاصيل يومك. كما أن مظهرها الأنيق وفائدتها اليومية تجعلها خياراً رائعاً للإهداء للأهل والأصدقاء.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;الرياضة والمشي: تخفف من حرارة الجسم والتعرق أثناء التمارين الخارجية&lt;/li&gt;&lt;li&gt;التسوق والمطبخ: انتعاش فوري في الأسواق المفتوحة أو أثناء الطهي&lt;/li&gt;&lt;li&gt;هدية عملية أنيقة: خيار عصري ومحبوب يناسب جميع أفراد العائلة&lt;/li&gt;&lt;/ul&gt;
+  &lt;h3&gt;تهوية مزدوجة حقيقية للأعلى والأسفل لتوزيع هواء متكامل&lt;/h3&gt;
+  &lt;p&gt;&lt;img src=&quot;https://cdn.fathershops.com/m/60/15974/0040/image/catalog/products-new-imgs/portable-bladeless-neck-fan-with-digital-display-and-5-speeds/5-speeds-fan_22.webp&quot; alt=&quot;تهوية مزدوجة حقيقية للأعلى والأسفل لتوزيع هواء متكامل&quot; style=&quot;max-width:100%;height:auto;border-radius:10px;margin:12px 0;&quot; /&gt;&lt;/p&gt;
+  &lt;p&gt;على عكس المراوح التقليدية ذات الفتحة الواحدة، تقوم قنوات التهوية المزدوجة من Zelmiqo بتوزيع الهواء البارد للأعلى نحو الوجه وللأسفل نحو الرقبة والصدر في آنٍ واحد لتحقيق توازن حراري مريح.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;فتحات علوية تمنح وجهك نسيماً لطيفاً دون التسبب في جفاف العينين&lt;/li&gt;&lt;li&gt;فتحات سفلية تبرد منطقة الرقبة وأعلى الصدر حيث تتركز حرارة الجسم&lt;/li&gt;&lt;li&gt;تصميم متعدد الفتحات يضاعف حجم تدفق الهواء بكفاءة عالية&lt;/li&gt;&lt;/ul&gt;
+  &lt;h3&gt;شاشة رقمية ذكية مع 5 سرعات وقوة هواء عالية الدقة&lt;/h3&gt;
+  &lt;p&gt;&lt;img src=&quot;https://cdn.fathershops.com/m/60/15974/0040/image/catalog/products-new-imgs/portable-bladeless-neck-fan-with-digital-display-and-5-speeds/5-speeds-fan_23.webp&quot; alt=&quot;شاشة رقمية ذكية مع 5 سرعات وقوة هواء عالية الدقة&quot; style=&quot;max-width:100%;height:auto;border-radius:10px;margin:12px 0;&quot; /&gt;&lt;/p&gt;
+  &lt;p&gt;تحكم في مستوى التبريد بدقة عبر الشاشة الرقمية الواضحة التي تعرض لك رقم السرعة الحالية ونسبة البطارية المتبقية بنظرة واحدة، مع إمكانية التنقل السلس بين 5 مستويات هواء من النسيم الهادئ إلى التبريد القوي.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;شاشة رقمية ذكية توضح مستوى السرعة (من 1 إلى 5) وحالة البطارية بدقة&lt;/li&gt;&lt;li&gt;زر تحكم واحد سهل الاستخدام لتغيير السرعة دون الحاجة لخلع المروحة&lt;/li&gt;&lt;li&gt;5 سرعات متعددة تناسب الأجواء المكتبية الهادئة أو حرارة الخارج&lt;/li&gt;&lt;/ul&gt;
+&lt;p&gt;اطلب مروحة الرقبة المحمولة بدون شفرات من Zelmiqo الآن واستمتع بتوصيل موثوق لكافة مدن المملكة خلال 7–8 أيام. ادفع بأمان عبر مدى، أبل باي، فيزا أو ماستركارد، مع حماية كاملة بفضل الضمان الذهبي لمدة 7 أيام وضمان تشغيل لمدة سنة. لأي استفسار تواصل معنا عبر zelmiqo@gmail.com أو +916359268709.&lt;/p&gt;
+&lt;/div&gt;</pre>
+        </details>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function copyCode(preId, btn) {
+      const txt = document.getElementById(preId).textContent;
+      navigator.clipboard.writeText(txt).then(() => {
+        const orig = btn.textContent;
+        btn.textContent = '✓ Copied HTML!';
+        btn.classList.add('copied');
+        setTimeout(() => {
+          btn.textContent = orig;
+          btn.classList.remove('copied');
+        }, 1600);
+      });
+    }
+  </script>
+</body>
+</html>
