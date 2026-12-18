@@ -252,7 +252,7 @@ html:not(.route-product-product) .block-content {
   padding-bottom: 0 !important;
 }
 
-.swiper-container {
+.module-products-grid.carousel-mode .swiper-container {
   padding-bottom: 5px;
 }
 
