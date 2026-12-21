@@ -148,6 +148,11 @@ input[name="captcha"] + img {
   display: block !important;
 }
 
+.notification-wrapper-center:has(.notification-wishlist) {
+  pointer-events: auto;
+  background: rgba(0, 0, 0, 0.75);
+}
+
 /* --------------------------------------------------------------------------------------------- */
 /* 3. Header & Navigation */
 header .header > * {
@@ -280,20 +285,11 @@ html:not(.route-product-product) .block-content {
 }
 
 /* --------------------------------------------------------------------------------------------- */
-/* 5. Product Listing & Categories Listing */
+/* 5. Product Listing & Filtering */
 .main-products.product-grid .product-labels {
   opacity: 1 !important;
   visibility: visible !important;
 }
-
-/* .products-filter {
-  padding-inline: 0;
-  padding-top: 0;
-} */
-
-/* .btn.mobile-filter-trigger:hover {
-  background: #c9a24b !important;
-} */
 
 .module-filter .filter-price .extra-controls {
   gap: 4px;
@@ -302,12 +298,6 @@ html:not(.route-product-product) .block-content {
 .module-filter .filter-price .extra-controls > input:not(:last-child) {
   margin-right: 8px;
 }
-
-/* .module-products-418 .product-grid .product-thumb .image .btn:hover,
-.module-products-345 .product-grid .product-thumb .image .btn:hover,
-.product-grid .product-thumb .image .btn:hover {
-  background-color: #c9a24b !important;
-} */
 
 .products-filter .select-group {
   gap: 10px;
@@ -319,10 +309,7 @@ html:not(.route-product-product) .block-content {
 }
 
 /* --------------------------------------------------------------------------------------------- */
-/* 6. Product Details, Bundles & Reviews */
-
-/* --------------------------------------------------------------------------------------------- */
-/* 7. Cart Drawer & Mobile Cart Container */
+/* 6. Cart Drawer & Mobile Cart Container */
 html.desktop .dropdown-menu.cart-content,
 html.mobile .mobile-cart-content-container {
   display: flex !important;
@@ -429,7 +416,7 @@ div.cart-content .cart-products tbody .td-name small::before {
 }
 
 /* --------------------------------------------------------------------------------------------- */
-/* 8. Cart Page, Checkout & Wishlist */
+/* 7. Cart Page, Checkout & Wishlist */
 .route-checkout-cart .cart-table table,
 .checkout-section .table-responsive table,
 .route-account-wishlist .table-responsive table {
@@ -452,7 +439,7 @@ div.cart-content .cart-products tbody .td-name small::before {
 }
 
 /* --------------------------------------------------------------------------------------------- */
-/* 9. Information & Contact Pages */
+/* 8. Information & Contact Pages */
 .route-information-contact .builder-column:has(form) {
   box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
 }
@@ -530,7 +517,7 @@ div.cart-content .cart-products tbody .td-name small::before {
 }
 
 /* --------------------------------------------------------------------------------------------- */
-/* 10. Blog / Posts */
+/* 9. Blog / Posts */
 .post-details .p-date.p-date-image {
   border-radius: 7px;
   background-color: #c9a24b;
@@ -555,7 +542,7 @@ div.cart-content .cart-products tbody .td-name small::before {
 }
 
 /* --------------------------------------------------------------------------------------------- */
-/* 11. Affiliate Pages */
+/* 10. Affiliate Pages */
 .route-affiliate-login .login-box > :is(*:first-child, *:last-child) > * {
   margin-bottom: 0;
 }
@@ -565,7 +552,7 @@ div.cart-content .cart-products tbody .td-name small::before {
 }
 
 /* --------------------------------------------------------------------------------------------- */
-/* 12. Footer */
+/* 11. Footer */
 footer .grid-cols {
   max-width: 1440px !important;
 }
@@ -590,7 +577,7 @@ footer a:has(img) {
 }
 
 /* --------------------------------------------------------------------------------------------- */
-/* 13. Floating Widgets */
+/* 12. Floating Widgets */
 #WAButton.floating-wpp {
   bottom: 15px !important;
   translate: none !important;
@@ -603,7 +590,7 @@ footer a:has(img) {
 }
 
 /* --------------------------------------------------------------------------------------------- */
-/* 14. Responsive Media Queries */
+/* 13. Responsive Media Queries */
 @media only screen and (max-width: 760px) {
   div.cart-content .cart-products tbody > tr > td {
     padding: 8px !important;
