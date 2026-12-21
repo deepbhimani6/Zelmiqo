@@ -206,7 +206,9 @@ li.menu-item.icons-menu-item.icon-menu-image img {
 }
 
 .breadcrumb {
-  background-position: top center;
+  background-position: center center;
+  background-size: cover;
+  background-repeat: no-repeat;
   max-width: 100%;
 }
 
