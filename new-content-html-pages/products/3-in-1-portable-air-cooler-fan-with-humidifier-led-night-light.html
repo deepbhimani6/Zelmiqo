@@ -490,16 +490,17 @@
     <div class="visual-pane">
       <div class="visual-toolbar">
         <button class="active" data-key="hero" onclick="selectSection('hero', 'card-product-hero')">1. Purchase Area</button>
-        <button data-key="faqs" onclick="selectSection('faqs', 'card-product-faqs')">2. FAQs Accordion</button>
-        <button data-key="two_col" onclick="selectSection('two_col', 'card-product-two-col')">3. Two Col Hero</button>
-        <button data-key="center_4blocks" onclick="selectSection('center_4blocks', 'card-product-center-blocks')">4. Center Img & 4 Blocks</button>
-        <button data-key="benefits_grid" onclick="selectSection('benefits_grid', 'card-product-benefits-grid')">5. 2 Col Img 4 Block</button>
-        <button data-key="table" onclick="selectSection('table', 'card-product-table')">6. Comparison Table</button>
-        <button data-key="marquee" onclick="selectSection('marquee', 'card-product-marquee')">7. Marquee Ribbon</button>
-        <button data-key="customers" onclick="selectSection('customers', 'card-product-customers')">8. Customers Gallery</button>
-        <button data-key="reviews" onclick="selectSection('reviews', 'card-product-reviews')">9. Customer Reviews</button>
-        <button data-key="related" onclick="selectSection('related', 'card-product-related')">10. Related Products</button>
-        <button data-key="full" onclick="selectSection('full', 'card-product-seo')">11. Full Page & SEO</button>
+        <button data-key="testimonial" onclick="selectSection('testimonial', 'card-product-testimonial')">2. Testimonial (3 Slides)</button>
+        <button data-key="faqs" onclick="selectSection('faqs', 'card-product-faqs')">3. FAQs Accordion</button>
+        <button data-key="two_col" onclick="selectSection('two_col', 'card-product-two-col')">4. Two Col Hero</button>
+        <button data-key="center_4blocks" onclick="selectSection('center_4blocks', 'card-product-center-blocks')">5. Center Img & 4 Blocks</button>
+        <button data-key="benefits_grid" onclick="selectSection('benefits_grid', 'card-product-benefits-grid')">6. 2 Col Img 4 Block</button>
+        <button data-key="table" onclick="selectSection('table', 'card-product-table')">7. Comparison Table</button>
+        <button data-key="marquee" onclick="selectSection('marquee', 'card-product-marquee')">8. Marquee Ribbon</button>
+        <button data-key="customers" onclick="selectSection('customers', 'card-product-customers')">9. Customers Gallery</button>
+        <button data-key="reviews" onclick="selectSection('reviews', 'card-product-reviews')">10. Customer Reviews</button>
+        <button data-key="related" onclick="selectSection('related', 'card-product-related')">11. Related Products</button>
+        <button data-key="full" onclick="selectSection('full', 'card-product-seo')">12. Full Page & SEO</button>
       </div>
 
       <div class="visual-content">
@@ -519,16 +520,17 @@
       <!-- Sticky Navigation Bar for Cards (ScrollSpy Active) -->
       <div class="section-nav-pills" id="sectionNavPills">
         <a href="javascript:void(0)" class="active" onclick="selectSection('hero', 'card-product-hero')">1. Purchase Area</a>
-        <a href="javascript:void(0)" onclick="selectSection('faqs', 'card-product-faqs')">2. FAQs</a>
-        <a href="javascript:void(0)" onclick="selectSection('two_col', 'card-product-two-col')">3. Two Col Hero</a>
-        <a href="javascript:void(0)" onclick="selectSection('center_4blocks', 'card-product-center-blocks')">4. Center & 4 Blocks</a>
-        <a href="javascript:void(0)" onclick="selectSection('benefits_grid', 'card-product-benefits-grid')">5. Benefits Grid</a>
-        <a href="javascript:void(0)" onclick="selectSection('table', 'card-product-table')">6. Comparison Table</a>
-        <a href="javascript:void(0)" onclick="selectSection('marquee', 'card-product-marquee')">7. Marquee</a>
-        <a href="javascript:void(0)" onclick="selectSection('customers', 'card-product-customers')">8. Customers</a>
-        <a href="javascript:void(0)" onclick="selectSection('reviews', 'card-product-reviews')">9. Reviews</a>
-        <a href="javascript:void(0)" onclick="selectSection('related', 'card-product-related')">10. Related</a>
-        <a href="javascript:void(0)" onclick="selectSection('full', 'card-product-seo')">11. SEO & Full Page</a>
+        <a href="javascript:void(0)" onclick="selectSection('testimonial', 'card-product-testimonial')">2. Testimonial</a>
+        <a href="javascript:void(0)" onclick="selectSection('faqs', 'card-product-faqs')">3. FAQs</a>
+        <a href="javascript:void(0)" onclick="selectSection('two_col', 'card-product-two-col')">4. Two Col Hero</a>
+        <a href="javascript:void(0)" onclick="selectSection('center_4blocks', 'card-product-center-blocks')">5. Center & 4 Blocks</a>
+        <a href="javascript:void(0)" onclick="selectSection('benefits_grid', 'card-product-benefits-grid')">6. Benefits Grid</a>
+        <a href="javascript:void(0)" onclick="selectSection('table', 'card-product-table')">7. Comparison Table</a>
+        <a href="javascript:void(0)" onclick="selectSection('marquee', 'card-product-marquee')">8. Marquee</a>
+        <a href="javascript:void(0)" onclick="selectSection('customers', 'card-product-customers')">9. Customers</a>
+        <a href="javascript:void(0)" onclick="selectSection('reviews', 'card-product-reviews')">10. Reviews</a>
+        <a href="javascript:void(0)" onclick="selectSection('related', 'card-product-related')">11. Related</a>
+        <a href="javascript:void(0)" onclick="selectSection('full', 'card-product-seo')">12. SEO & Full Page</a>
       </div>
 
       <!-- ============================================================== -->
@@ -647,13 +649,122 @@ Portable USB Low-Power Tech</div>
         </div>
       </div>
 
+
       <!-- ============================================================== -->
-      <!-- SECTION 2: FAQS ACCORDION SECTION                              -->
+      <!-- SECTION 2: TESTIMONIAL SLIDER (3 SLIDES)                       -->
+      <!-- ============================================================== -->
+      <div class="content-card" id="card-product-testimonial">
+        <div class="card-header">
+          <div class="card-header-title">
+            <span class="card-main-badge">[2]</span>
+            <h3>Product Testimonial Slider (3 Slides)</h3>
+          </div>
+          <span class="section-admin-path">FatherShops: Design &gt; Modules &gt; Testimonials / Slider</span>
+        </div>
+        <div class="card-admin-tip">
+          💡 <strong>Where to update in FatherShops:</strong> Directly below the <strong>Add to Cart / Buy Now &amp; Payment Badges</strong> box in the purchase sidebar. Add these 3 customer testimonial slides with quote + author name.
+        </div>
+        <div class="card-body">
+          <!-- [1] Slide 1 -->
+          <div class="field-row">
+            <div class="field-header">
+              <div class="field-title-wrap">
+                <span class="field-callout-pill">[1] Slide 1</span>
+                <span class="field-title-text">Customer Quote &amp; Author Name</span>
+              </div>
+              <span class="field-target-loc">Testimonial Slider &gt; Slide 1</span>
+            </div>
+            <div class="lang-grid">
+              <div class="lang-box">
+                <div class="lang-box-header"><span class="lang-label">English (LTR)</span></div>
+                <div class="new-copy-content" id="testi-1-en">Adding cold water turns the dry room air into a refreshing cool mist. The soft LED night light makes it my favorite bedside companion.
+
+— Sara Al-Ghamdi</div>
+                <div class="copy-btn-bar">
+                  <button class="copy-btn" onclick="copyFrom('testi-1-en', this)">📋 Copy English</button>
+                </div>
+              </div>
+              <div class="lang-box rtl-box" dir="rtl">
+                <div class="lang-box-header"><span class="lang-label">Arabic (RTL)</span></div>
+                <div class="new-copy-content" id="testi-1-ar">إضافة الموية الباردة تحول هوا الغرفة الجاف إلى رذاذ منعش وبارد. وإضاءتها الليلية الهادية خلتها قطعة أساسية جنب السرير.
+
+— سارة الغامدي</div>
+                <div class="copy-btn-bar">
+                  <button class="copy-btn" onclick="copyFrom('testi-1-ar', this)">📋 Copy Arabic</button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- [2] Slide 2 -->
+          <div class="field-row">
+            <div class="field-header">
+              <div class="field-title-wrap">
+                <span class="field-callout-pill">[2] Slide 2</span>
+                <span class="field-title-text">Customer Quote &amp; Author Name</span>
+              </div>
+              <span class="field-target-loc">Testimonial Slider &gt; Slide 2</span>
+            </div>
+            <div class="lang-grid">
+              <div class="lang-box">
+                <div class="lang-box-header"><span class="lang-label">English (LTR)</span></div>
+                <div class="new-copy-content" id="testi-2-en">Compact enough for my study desk yet noticeably cools down my personal space. Running it with the humidifier keeps the air comfortable all afternoon.
+
+— Fahad Al-Subaie</div>
+                <div class="copy-btn-bar">
+                  <button class="copy-btn" onclick="copyFrom('testi-2-en', this)">📋 Copy English</button>
+                </div>
+              </div>
+              <div class="lang-box rtl-box" dir="rtl">
+                <div class="lang-box-header"><span class="lang-label">Arabic (RTL)</span></div>
+                <div class="new-copy-content" id="testi-2-ar">حجمها عملي على مكتب الدراسة وتلطف الجو حولي بشكل واضح. ميزة الترطيب تخلي الهواء مريح وما يسبب جفاف.
+
+— فهد السبيعي</div>
+                <div class="copy-btn-bar">
+                  <button class="copy-btn" onclick="copyFrom('testi-2-ar', this)">📋 Copy Arabic</button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- [3] Slide 3 -->
+          <div class="field-row">
+            <div class="field-header">
+              <div class="field-title-wrap">
+                <span class="field-callout-pill">[3] Slide 3</span>
+                <span class="field-title-text">Customer Quote &amp; Author Name</span>
+              </div>
+              <span class="field-target-loc">Testimonial Slider &gt; Slide 3</span>
+            </div>
+            <div class="lang-grid">
+              <div class="lang-box">
+                <div class="lang-box-header"><span class="lang-label">English (LTR)</span></div>
+                <div class="new-copy-content" id="testi-3-en">Super quiet operation and easy to refill without any leaks. Great for relaxing in the living room or sleeping peacefully at night.
+
+— Maha Al-Mutairi</div>
+                <div class="copy-btn-bar">
+                  <button class="copy-btn" onclick="copyFrom('testi-3-en', this)">📋 Copy English</button>
+                </div>
+              </div>
+              <div class="lang-box rtl-box" dir="rtl">
+                <div class="lang-box-header"><span class="lang-label">Arabic (RTL)</span></div>
+                <div class="new-copy-content" id="testi-3-ar">صوتها هادي جداً وتعبئة الموية سهلة بدون تسريب. ممتازة وقت الاسترخاء بالصالة أو للنوم المريح بالليل.
+
+— مها المطيري</div>
+                <div class="copy-btn-bar">
+                  <button class="copy-btn" onclick="copyFrom('testi-3-ar', this)">📋 Copy Arabic</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ============================================================== -->
+      <!-- SECTION 3: FAQS ACCORDION SECTION                              -->
       <!-- ============================================================== -->
       <div class="content-card" id="card-product-faqs">
         <div class="card-header">
           <div class="card-header-title">
-            <span class="card-main-badge">[2]</span>
+            <span class="card-main-badge">[3]</span>
             <h3>FAQs Section (Accordion & Objections Resolver)</h3>
           </div>
           <span class="section-admin-path">FatherShops: Design > Modules > Product FAQs / Accordion</span>
@@ -807,7 +918,7 @@ Portable USB Low-Power Tech</div>
       <div class="content-card" id="card-product-two-col">
         <div class="card-header">
           <div class="card-header-title">
-            <span class="card-main-badge">[3]</span>
+            <span class="card-main-badge">[4]</span>
             <h3>Two Col Section (Hero Lifestyle & Trust Pillars)</h3>
           </div>
           <span class="section-admin-path">FatherShops: Design > Sections > 2-Column Banner</span>
@@ -888,7 +999,7 @@ Secure Mada & Apple Pay</div>
       <div class="content-card" id="card-product-center-blocks">
         <div class="card-header">
           <div class="card-header-title">
-            <span class="card-main-badge">[4]</span>
+            <span class="card-main-badge">[5]</span>
             <h3>Center Image & 4 Surrounding Benefit Blocks</h3>
           </div>
           <span class="section-admin-path">FatherShops: Design > Sections > 4-Block Product Focus</span>
@@ -1058,7 +1169,7 @@ Secure Mada & Apple Pay</div>
       <div class="content-card" id="card-product-benefits-grid">
         <div class="card-header">
           <div class="card-header-title">
-            <span class="card-main-badge">[5]</span>
+            <span class="card-main-badge">[6]</span>
             <h3>2 Col Img 4 Block (Everyday Benefits Grid)</h3>
           </div>
           <span class="section-admin-path">FatherShops: Design > Sections > Grid Column Benefits</span>
@@ -1228,7 +1339,7 @@ Secure Mada & Apple Pay</div>
       <div class="content-card" id="card-product-table">
         <div class="card-header">
           <div class="card-header-title">
-            <span class="card-main-badge">[6]</span>
+            <span class="card-main-badge">[7]</span>
             <h3>Table Section (Comparison Table: Zelmiqo vs Dry Desk Fans)</h3>
           </div>
           <span class="section-admin-path">FatherShops: Design > Sections > Comparison Table</span>
@@ -1336,7 +1447,7 @@ Fast KSA Delivery</div>
       <div class="content-card" id="card-product-marquee">
         <div class="card-header">
           <div class="card-header-title">
-            <span class="card-main-badge">[7]</span>
+            <span class="card-main-badge">[8]</span>
             <h3>Marquee Section (Continuous Trust Ribbon)</h3>
           </div>
           <span class="section-admin-path">FatherShops: Design > Sections > Marquee Trust Strip</span>
@@ -1392,7 +1503,7 @@ Privacy Protected & Encrypted Checkout</div>
       <div class="content-card" id="card-product-customers">
         <div class="card-header">
           <div class="card-header-title">
-            <span class="card-main-badge">[8]</span>
+            <span class="card-main-badge">[9]</span>
             <h3>Customers Section (Photo Testimonials Gallery)</h3>
           </div>
           <span class="section-admin-path">FatherShops: Design > Sections > Happy Customers Showcase</span>
@@ -1438,7 +1549,7 @@ Privacy Protected & Encrypted Checkout</div>
       <div class="content-card" id="card-product-reviews">
         <div class="card-header">
           <div class="card-header-title">
-            <span class="card-main-badge">[9]</span>
+            <span class="card-main-badge">[10]</span>
             <h3>Reviews Section (Ratings Breakdown & Customer Feedback)</h3>
           </div>
           <span class="section-admin-path">FatherShops: Catalog > Reviews > Product Reviews</span>
@@ -1484,7 +1595,7 @@ Privacy Protected & Encrypted Checkout</div>
       <div class="content-card" id="card-product-related">
         <div class="card-header">
           <div class="card-header-title">
-            <span class="card-main-badge">[10]</span>
+            <span class="card-main-badge">[11]</span>
             <h3>Related Products Section (Smart Summer Climate Companions)</h3>
           </div>
           <span class="section-admin-path">FatherShops: Design > Sections > Product Recommendations</span>
@@ -1530,7 +1641,7 @@ Privacy Protected & Encrypted Checkout</div>
       <div class="content-card" id="card-product-seo">
         <div class="card-header">
           <div class="card-header-title">
-            <span class="card-main-badge">[11]</span>
+            <span class="card-main-badge">[12]</span>
             <h3>Product SEO Architecture & Full Visual Map</h3>
           </div>
           <span class="section-admin-path">FatherShops: Catalog > Products > Edit Product > SEO Tab</span>
@@ -1635,6 +1746,10 @@ Privacy Protected & Encrypted Checkout</div>
   <script>
     // Visual Images Data Dictionary
     const visualData = {
+      testimonial: {
+        img: '../assets/product_dock_hero.jpg',
+        hint: '<strong>💬 Product Testimonial Slider (3 Slides):</strong> Compact 3-slide customer social proof card directly under the Buy Now &amp; Payment buttons.'
+      },
       hero: {
         img: '../assets/product_dock_hero.jpg',
         hint: '<strong>⚡️ Product Purchase Area & Sidebar:</strong> Main gallery, high-converting product title, SAR pricing, trusted payment badges, and purchase CTAs.'
@@ -1687,6 +1802,7 @@ Privacy Protected & Encrypted Checkout</div>
 
     const cardToVisual = {
       'card-product-hero': 'hero',
+      'card-product-testimonial': 'testimonial',
       'card-product-faqs': 'faqs',
       'card-product-two-col': 'two_col',
       'card-product-center-blocks': 'center_4blocks',
