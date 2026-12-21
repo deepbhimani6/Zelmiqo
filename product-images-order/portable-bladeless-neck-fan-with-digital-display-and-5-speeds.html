@@ -1,11 +1,9 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Portable Bladeless Neck Fan with Digital Display and 5 Speeds | Live Image Order &amp; Section Placement
-  </title>
+  <title>Portable Bladeless Neck Fan with Digital Display and 5 Speeds | Live Image Order &amp; Section Placement</title>
   <style>
     :root {
       --navy: #0d1c2a;
@@ -19,20 +17,13 @@
       --border: #e2e8f0;
       --green: #10b981;
     }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
+    * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
       background: var(--bg);
       color: var(--text);
       line-height: 1.5;
     }
-
     header.top-header {
       background: var(--navy);
       color: #fff;
@@ -44,25 +35,22 @@
       top: 0;
       z-index: 100;
       border-bottom: 2px solid var(--gold);
-      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
       gap: 16px;
       flex-wrap: wrap;
     }
-
     .brand-title {
       display: flex;
       align-items: center;
       gap: 12px;
       flex-wrap: wrap;
     }
-
     .brand-title h1 {
       font-size: 20px;
       font-weight: 700;
       color: #fff;
       letter-spacing: 0.4px;
     }
-
     .brand-title .badge {
       background: var(--gold);
       color: var(--navy);
@@ -73,14 +61,12 @@
       text-transform: uppercase;
       letter-spacing: 0.5px;
     }
-
     .header-actions {
       display: flex;
       align-items: center;
       gap: 10px;
       flex-wrap: wrap;
     }
-
     .hub-link-btn {
       background: #1e293b;
       color: var(--gold);
@@ -96,24 +82,20 @@
       transition: all 0.2s;
       white-space: nowrap;
     }
-
     .hub-link-btn:hover,
     .hub-link-btn.live-btn {
       background: var(--gold);
       color: var(--navy);
     }
-
     .hub-link-btn.live-btn:hover {
       background: #e0bd52;
       border-color: #e0bd52;
     }
-
     .container {
       max-width: 1280px;
       margin: 28px auto;
       padding: 0 20px 60px;
     }
-
     .meta-strip {
       background: var(--card);
       border: 1px solid var(--border);
@@ -126,11 +108,7 @@
       gap: 24px;
       font-size: 13px;
     }
-
-    .meta-strip strong {
-      color: var(--navy);
-    }
-
+    .meta-strip strong { color: var(--navy); }
     .section-title {
       font-size: 18px;
       font-weight: 800;
@@ -140,7 +118,6 @@
       align-items: center;
       gap: 10px;
     }
-
     .section-title .pill {
       background: var(--navy);
       color: var(--gold);
@@ -150,27 +127,23 @@
       text-transform: uppercase;
       letter-spacing: 0.5px;
     }
-
     .gallery-grid {
       display: grid;
       grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
       gap: 18px;
     }
-
     .img-card {
       background: var(--card);
       border: 1px solid var(--border);
       border-radius: 12px;
       overflow: hidden;
-      box-shadow: 0 2px 8px rgba(13, 28, 42, 0.05);
+      box-shadow: 0 2px 8px rgba(13,28,42,0.05);
       display: flex;
       flex-direction: column;
     }
-
     .img-card.red-highlight {
       border: 2px solid var(--red);
     }
-
     .img-card-top {
       background: var(--navy);
       color: #fff;
@@ -180,7 +153,6 @@
       align-items: center;
       gap: 8px;
     }
-
     .order-badge {
       background: var(--gold);
       color: var(--navy);
@@ -189,7 +161,6 @@
       padding: 2px 10px;
       border-radius: 6px;
     }
-
     .role-tag {
       font-size: 11px;
       font-weight: 700;
@@ -197,7 +168,6 @@
       text-transform: uppercase;
       letter-spacing: 0.4px;
     }
-
     .preview-box {
       background: #ffffff;
       padding: 14px;
@@ -207,14 +177,12 @@
       border-bottom: 1px solid var(--border);
       height: 240px;
     }
-
     .preview-box img {
       max-width: 100%;
       max-height: 100%;
       object-fit: contain;
       border-radius: 6px;
     }
-
     .card-info {
       padding: 14px;
       display: flex;
@@ -222,7 +190,6 @@
       gap: 8px;
       flex: 1;
     }
-
     .filename {
       font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
       font-size: 12px;
@@ -233,20 +200,17 @@
       border-radius: 6px;
       word-break: break-all;
     }
-
     .specs {
       font-size: 12px;
       color: var(--muted);
       display: flex;
       justify-content: space-between;
     }
-
     .desc {
       font-size: 12.5px;
       color: #334155;
       flex: 1;
     }
-
     .copy-btn {
       background: var(--navy);
       color: #fff;
@@ -258,35 +222,45 @@
       cursor: pointer;
       transition: background 0.15s;
     }
-
-    .copy-btn:hover {
-      background: var(--navy-light);
+    .copy-btn:hover { background: var(--navy-light); }
+    .alt-box {
+      font-size: 12px;
+      color: var(--navy);
+      background: #f8fafc;
+      border: 1px dashed var(--border);
+      border-left: 3px solid var(--gold);
+      border-radius: 6px;
+      padding: 8px 10px;
+      margin-bottom: 10px;
+      line-height: 1.45;
     }
-
-    .copy-btn.copied {
-      background: var(--green);
+    .alt-box strong { color: var(--navy); margin-right: 4px; }
+    .btn-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
     }
-
+    .alt-copy-btn {
+      background: var(--gold);
+      color: var(--navy);
+    }
+    .alt-copy-btn:hover { background: #b8913b; }
+    .copy-btn.copied { background: var(--green); }
     .sections-grid {
       display: grid;
       grid-template-columns: repeat(auto-fill, minmax(560px, 1fr));
       gap: 20px;
     }
-
     @media (max-width: 640px) {
-      .sections-grid {
-        grid-template-columns: 1fr;
-      }
+      .sections-grid { grid-template-columns: 1fr; }
     }
-
     .section-box-card {
       background: var(--card);
       border: 2px solid var(--red);
       border-radius: 12px;
       overflow: hidden;
-      box-shadow: 0 3px 10px rgba(230, 25, 25, 0.08);
+      box-shadow: 0 3px 10px rgba(230,25,25,0.08);
     }
-
     .section-box-header {
       background: var(--navy);
       color: #fff;
@@ -297,12 +271,10 @@
       border-bottom: 2px solid var(--gold);
       gap: 10px;
     }
-
     .section-box-header h3 {
       font-size: 15px;
       font-weight: 800;
     }
-
     .red-pill {
       background: var(--red);
       color: #fff;
@@ -312,7 +284,6 @@
       border-radius: 999px;
       white-space: nowrap;
     }
-
     .section-box-body {
       padding: 16px;
       display: grid;
@@ -320,13 +291,9 @@
       gap: 16px;
       align-items: center;
     }
-
     @media (max-width: 540px) {
-      .section-box-body {
-        grid-template-columns: 1fr;
-      }
+      .section-box-body { grid-template-columns: 1fr; }
     }
-
     .section-thumb {
       border: 2px solid var(--red);
       border-radius: 8px;
@@ -337,13 +304,11 @@
       align-items: center;
       justify-content: center;
     }
-
     .section-thumb img {
       max-width: 100%;
       max-height: 100%;
       object-fit: contain;
     }
-
     .layout-mini {
       font-size: 12px;
       color: var(--muted);
@@ -355,7 +320,6 @@
     }
   </style>
 </head>
-
 <body>
   <header class="top-header">
     <div class="brand-title">
@@ -365,19 +329,15 @@
     <div class="header-actions">
       <a href="../new-content-html-pages/all-pages.html" class="hub-link-btn">🔗 All Pages</a>
       <a href="../new-content-html-pages/main/index.html" class="hub-link-btn">← Back to Master Hub</a>
-      <a href="../product-descriptions/portable-bladeless-neck-fan-with-digital-display-and-5-speeds.html"
-        class="hub-link-btn">Product Description →</a>
-      <a href="../new-content-html-pages/products/portable-bladeless-neck-fan-with-digital-display-and-5-speeds.html"
-        class="hub-link-btn">Content Edit Page →</a>
-      <a href="https://zelmiqo.com/products/portable-bladeless-neck-fan-with-digital-display-and-5-speeds"
-        target="_blank" rel="noopener noreferrer" class="hub-link-btn live-btn">Live Site Page ↗</a>
+      <a href="../product-descriptions/portable-bladeless-neck-fan-with-digital-display-and-5-speeds.html" class="hub-link-btn">Product Description →</a>
+      <a href="../new-content-html-pages/products/portable-bladeless-neck-fan-with-digital-display-and-5-speeds.html" class="hub-link-btn">Content Edit Page →</a>
+      <a href="https://zelmiqo.com/products/portable-bladeless-neck-fan-with-digital-display-and-5-speeds" target="_blank" rel="noopener noreferrer" class="hub-link-btn live-btn">Live Site Page ↗</a>
     </div>
   </header>
 
   <div class="container">
     <div class="meta-strip">
-      <div><strong>Image Folder:</strong>
-        <code>all-images/images/products/portable-bladeless-neck-fan-with-digital-display-and-5-speeds/</code></div>
+      <div><strong>Image Folder:</strong> <code>all-images/images/products/portable-bladeless-neck-fan-with-digital-display-and-5-speeds/</code></div>
       <div><strong>Gallery Order Count:</strong> 11 Main Slider (#1–#11) + 9 Description + 3 Option Swatches</div>
       <div><strong>Detail Section Slots:</strong> 4 Red-Box Sections Mapped</div>
     </div>
@@ -394,9 +354,7 @@
           <span class="role-tag">Primary Hero</span>
         </div>
         <div class="preview-box">
-          <img
-            src="../all-images/images/products/portable-bladeless-neck-fan-with-digital-display-and-5-speeds/5-speeds-fan_01.webp"
-            alt="Order #1 (Main) - 5-speeds-fan_01.webp" loading="lazy">
+          <img src="../all-images/images/products/portable-bladeless-neck-fan-with-digital-display-and-5-speeds/5-speeds-fan_01.webp" alt="Order #1 (Main) - 5-speeds-fan_01.webp" loading="lazy">
         </div>
         <div class="card-info">
           <div class="filename">5-speeds-fan_01.webp</div>
@@ -411,9 +369,7 @@
           <span class="role-tag">Gallery #2</span>
         </div>
         <div class="preview-box">
-          <img
-            src="../all-images/images/products/portable-bladeless-neck-fan-with-digital-display-and-5-speeds/5-speeds-fan_02.webp"
-            alt="Order #2 - 5-speeds-fan_02.webp" loading="lazy">
+          <img src="../all-images/images/products/portable-bladeless-neck-fan-with-digital-display-and-5-speeds/5-speeds-fan_02.webp" alt="Order #2 - 5-speeds-fan_02.webp" loading="lazy">
         </div>
         <div class="card-info">
           <div class="filename">5-speeds-fan_02.webp</div>
@@ -428,9 +384,7 @@
           <span class="role-tag">Gallery #3</span>
         </div>
         <div class="preview-box">
-          <img
-            src="../all-images/images/products/portable-bladeless-neck-fan-with-digital-display-and-5-speeds/5-speeds-fan_03.webp"
-            alt="Order #3 - 5-speeds-fan_03.webp" loading="lazy">
+          <img src="../all-images/images/products/portable-bladeless-neck-fan-with-digital-display-and-5-speeds/5-speeds-fan_03.webp" alt="Order #3 - 5-speeds-fan_03.webp" loading="lazy">
         </div>
         <div class="card-info">
           <div class="filename">5-speeds-fan_03.webp</div>
@@ -445,9 +399,7 @@
           <span class="role-tag">Gallery #4</span>
         </div>
         <div class="preview-box">
-          <img
-            src="../all-images/images/products/portable-bladeless-neck-fan-with-digital-display-and-5-speeds/5-speeds-fan_04.webp"
-            alt="Order #4 - 5-speeds-fan_04.webp" loading="lazy">
+          <img src="../all-images/images/products/portable-bladeless-neck-fan-with-digital-display-and-5-speeds/5-speeds-fan_04.webp" alt="Order #4 - 5-speeds-fan_04.webp" loading="lazy">
         </div>
         <div class="card-info">
           <div class="filename">5-speeds-fan_04.webp</div>
@@ -462,9 +414,7 @@
           <span class="role-tag">Gallery #5</span>
         </div>
         <div class="preview-box">
-          <img
-            src="../all-images/images/products/portable-bladeless-neck-fan-with-digital-display-and-5-speeds/5-speeds-fan_05.webp"
-            alt="Order #5 - 5-speeds-fan_05.webp" loading="lazy">
+          <img src="../all-images/images/products/portable-bladeless-neck-fan-with-digital-display-and-5-speeds/5-speeds-fan_05.webp" alt="Order #5 - 5-speeds-fan_05.webp" loading="lazy">
         </div>
         <div class="card-info">
           <div class="filename">5-speeds-fan_05.webp</div>
@@ -479,9 +429,7 @@
           <span class="role-tag">Gallery #6</span>
         </div>
         <div class="preview-box">
-          <img
-            src="../all-images/images/products/portable-bladeless-neck-fan-with-digital-display-and-5-speeds/5-speeds-fan_06.webp"
-            alt="Order #6 - 5-speeds-fan_06.webp" loading="lazy">
+          <img src="../all-images/images/products/portable-bladeless-neck-fan-with-digital-display-and-5-speeds/5-speeds-fan_06.webp" alt="Order #6 - 5-speeds-fan_06.webp" loading="lazy">
         </div>
         <div class="card-info">
           <div class="filename">5-speeds-fan_06.webp</div>
@@ -496,9 +444,7 @@
           <span class="role-tag">Gallery #7</span>
         </div>
         <div class="preview-box">
-          <img
-            src="../all-images/images/products/portable-bladeless-neck-fan-with-digital-display-and-5-speeds/5-speeds-fan_07.webp"
-            alt="Order #7 - 5-speeds-fan_07.webp" loading="lazy">
+          <img src="../all-images/images/products/portable-bladeless-neck-fan-with-digital-display-and-5-speeds/5-speeds-fan_07.webp" alt="Order #7 - 5-speeds-fan_07.webp" loading="lazy">
         </div>
         <div class="card-info">
           <div class="filename">5-speeds-fan_07.webp</div>
@@ -513,9 +459,7 @@
           <span class="role-tag">Gallery #8</span>
         </div>
         <div class="preview-box">
-          <img
-            src="../all-images/images/products/portable-bladeless-neck-fan-with-digital-display-and-5-speeds/5-speeds-fan_08.webp"
-            alt="Order #8 - 5-speeds-fan_08.webp" loading="lazy">
+          <img src="../all-images/images/products/portable-bladeless-neck-fan-with-digital-display-and-5-speeds/5-speeds-fan_08.webp" alt="Order #8 - 5-speeds-fan_08.webp" loading="lazy">
         </div>
         <div class="card-info">
           <div class="filename">5-speeds-fan_08.webp</div>
@@ -530,9 +474,7 @@
           <span class="role-tag">Gallery #9</span>
         </div>
         <div class="preview-box">
-          <img
-            src="../all-images/images/products/portable-bladeless-neck-fan-with-digital-display-and-5-speeds/5-speeds-fan_09.webp"
-            alt="Order #9 - 5-speeds-fan_09.webp" loading="lazy">
+          <img src="../all-images/images/products/portable-bladeless-neck-fan-with-digital-display-and-5-speeds/5-speeds-fan_09.webp" alt="Order #9 - 5-speeds-fan_09.webp" loading="lazy">
         </div>
         <div class="card-info">
           <div class="filename">5-speeds-fan_09.webp</div>
@@ -547,9 +489,7 @@
           <span class="role-tag">Gallery #10</span>
         </div>
         <div class="preview-box">
-          <img
-            src="../all-images/images/products/portable-bladeless-neck-fan-with-digital-display-and-5-speeds/5-speeds-fan_10.webp"
-            alt="Order #10 - 5-speeds-fan_10.webp" loading="lazy">
+          <img src="../all-images/images/products/portable-bladeless-neck-fan-with-digital-display-and-5-speeds/5-speeds-fan_10.webp" alt="Order #10 - 5-speeds-fan_10.webp" loading="lazy">
         </div>
         <div class="card-info">
           <div class="filename">5-speeds-fan_10.webp</div>
@@ -564,9 +504,7 @@
           <span class="role-tag">Gallery #11</span>
         </div>
         <div class="preview-box">
-          <img
-            src="../all-images/images/products/portable-bladeless-neck-fan-with-digital-display-and-5-speeds/5-speeds-fan_11.webp"
-            alt="Order #11 - 5-speeds-fan_11.webp" loading="lazy">
+          <img src="../all-images/images/products/portable-bladeless-neck-fan-with-digital-display-and-5-speeds/5-speeds-fan_11.webp" alt="Order #11 - 5-speeds-fan_11.webp" loading="lazy">
         </div>
         <div class="card-info">
           <div class="filename">5-speeds-fan_11.webp</div>
@@ -581,9 +519,7 @@
           <span class="role-tag">Blue Variant</span>
         </div>
         <div class="preview-box">
-          <img
-            src="../all-images/images/products/portable-bladeless-neck-fan-with-digital-display-and-5-speeds/options/blue.webp"
-            alt="Option 1 - options/blue.webp" loading="lazy">
+          <img src="../all-images/images/products/portable-bladeless-neck-fan-with-digital-display-and-5-speeds/options/blue.webp" alt="Option 1 - options/blue.webp" loading="lazy">
         </div>
         <div class="card-info">
           <div class="filename">options/blue.webp</div>
@@ -598,9 +534,7 @@
           <span class="role-tag">Green Variant</span>
         </div>
         <div class="preview-box">
-          <img
-            src="../all-images/images/products/portable-bladeless-neck-fan-with-digital-display-and-5-speeds/options/green.webp"
-            alt="Option 2 - options/green.webp" loading="lazy">
+          <img src="../all-images/images/products/portable-bladeless-neck-fan-with-digital-display-and-5-speeds/options/green.webp" alt="Option 2 - options/green.webp" loading="lazy">
         </div>
         <div class="card-info">
           <div class="filename">options/green.webp</div>
@@ -615,9 +549,7 @@
           <span class="role-tag">White Variant</span>
         </div>
         <div class="preview-box">
-          <img
-            src="../all-images/images/products/portable-bladeless-neck-fan-with-digital-display-and-5-speeds/options/white.webp"
-            alt="Option 3 - options/white.webp" loading="lazy">
+          <img src="../all-images/images/products/portable-bladeless-neck-fan-with-digital-display-and-5-speeds/options/white.webp" alt="Option 3 - options/white.webp" loading="lazy">
         </div>
         <div class="card-info">
           <div class="filename">options/white.webp</div>
@@ -639,15 +571,12 @@
           <span class="role-tag">Description Slot #1</span>
         </div>
         <div class="preview-box">
-          <img
-            src="../all-images/images/products/portable-bladeless-neck-fan-with-digital-display-and-5-speeds/5-speeds-fan_16.webp"
-            alt="Description 1 - 5-speeds-fan_16.webp" loading="lazy">
+          <img src="../all-images/images/products/portable-bladeless-neck-fan-with-digital-display-and-5-speeds/5-speeds-fan_16.webp" alt="Description 1 - 5-speeds-fan_16.webp" loading="lazy">
         </div>
         <div class="card-info">
           <div class="filename">5-speeds-fan_16.webp</div>
           <div class="specs"><span>1440 × 1440 px</span><span>216.4 KB</span></div>
-          <div class="desc"><strong>Under: 💨 Hands-Free Outdoor Cooling with Dual-Direction Airflow</strong><br>Placed
-            right under the Hands-Free Outdoor Cooling section.</div>
+          <div class="desc"><strong>Under: 💨 Hands-Free Outdoor Cooling with Dual-Direction Airflow</strong><br>Placed right under the Hands-Free Outdoor Cooling section.</div>
           <button class="copy-btn" onclick="copyText(this, '5-speeds-fan_16.webp')">Copy Filename</button>
         </div>
       </div>
@@ -657,15 +586,12 @@
           <span class="role-tag">Description Slot #2</span>
         </div>
         <div class="preview-box">
-          <img
-            src="../all-images/images/products/portable-bladeless-neck-fan-with-digital-display-and-5-speeds/5-speeds-fan_17.webp"
-            alt="Description 2 - 5-speeds-fan_17.webp" loading="lazy">
+          <img src="../all-images/images/products/portable-bladeless-neck-fan-with-digital-display-and-5-speeds/5-speeds-fan_17.webp" alt="Description 2 - 5-speeds-fan_17.webp" loading="lazy">
         </div>
         <div class="card-info">
           <div class="filename">5-speeds-fan_17.webp</div>
           <div class="specs"><span>1254 × 1254 px</span><span>253.0 KB</span></div>
-          <div class="desc"><strong>Under: ❄️ 360° Up-and-Down Circulating Wind for 1-Second Fast
-              Cooling</strong><br>Placed right under the 360° Circulating Wind section.</div>
+          <div class="desc"><strong>Under: ❄️ 360° Up-and-Down Circulating Wind for 1-Second Fast Cooling</strong><br>Placed right under the 360° Circulating Wind section.</div>
           <button class="copy-btn" onclick="copyText(this, '5-speeds-fan_17.webp')">Copy Filename</button>
         </div>
       </div>
@@ -675,15 +601,12 @@
           <span class="role-tag">Description Slot #3</span>
         </div>
         <div class="preview-box">
-          <img
-            src="../all-images/images/products/portable-bladeless-neck-fan-with-digital-display-and-5-speeds/5-speeds-fan_18.webp"
-            alt="Description 3 - 5-speeds-fan_18.webp" loading="lazy">
+          <img src="../all-images/images/products/portable-bladeless-neck-fan-with-digital-display-and-5-speeds/5-speeds-fan_18.webp" alt="Description 3 - 5-speeds-fan_18.webp" loading="lazy">
         </div>
         <div class="card-info">
           <div class="filename">5-speeds-fan_18.webp</div>
           <div class="specs"><span>1254 × 1254 px</span><span>341.6 KB</span></div>
-          <div class="desc"><strong>Under: 🔌 Lightweight USB Rechargeable Comfort for All-Day Wear</strong><br>Placed
-            right under the Lightweight USB Rechargeable Comfort section.</div>
+          <div class="desc"><strong>Under: 🔌 Lightweight USB Rechargeable Comfort for All-Day Wear</strong><br>Placed right under the Lightweight USB Rechargeable Comfort section.</div>
           <button class="copy-btn" onclick="copyText(this, '5-speeds-fan_18.webp')">Copy Filename</button>
         </div>
       </div>
@@ -693,15 +616,12 @@
           <span class="role-tag">Description Slot #4</span>
         </div>
         <div class="preview-box">
-          <img
-            src="../all-images/images/products/portable-bladeless-neck-fan-with-digital-display-and-5-speeds/5-speeds-fan_19.webp"
-            alt="Description 4 - 5-speeds-fan_19.webp" loading="lazy">
+          <img src="../all-images/images/products/portable-bladeless-neck-fan-with-digital-display-and-5-speeds/5-speeds-fan_19.webp" alt="Description 4 - 5-speeds-fan_19.webp" loading="lazy">
         </div>
         <div class="card-info">
           <div class="filename">5-speeds-fan_19.webp</div>
           <div class="specs"><span>1600 × 1600 px</span><span>206.8 KB</span></div>
-          <div class="desc"><strong>Under: 🔇 Whisper-Quiet Silencing Motor Even on 5th Gear</strong><br>Placed right
-            under the Whisper-Quiet Silencing Motor section.</div>
+          <div class="desc"><strong>Under: 🔇 Whisper-Quiet Silencing Motor Even on 5th Gear</strong><br>Placed right under the Whisper-Quiet Silencing Motor section.</div>
           <button class="copy-btn" onclick="copyText(this, '5-speeds-fan_19.webp')">Copy Filename</button>
         </div>
       </div>
@@ -711,15 +631,12 @@
           <span class="role-tag">Description Slot #5</span>
         </div>
         <div class="preview-box">
-          <img
-            src="../all-images/images/products/portable-bladeless-neck-fan-with-digital-display-and-5-speeds/5-speeds-fan_20.webp"
-            alt="Description 5 - 5-speeds-fan_20.webp" loading="lazy">
+          <img src="../all-images/images/products/portable-bladeless-neck-fan-with-digital-display-and-5-speeds/5-speeds-fan_20.webp" alt="Description 5 - 5-speeds-fan_20.webp" loading="lazy">
         </div>
         <div class="card-info">
           <div class="filename">5-speeds-fan_20.webp</div>
           <div class="specs"><span>1700 × 1700 px</span><span>263.7 KB</span></div>
-          <div class="desc"><strong>Under: 🛡️ Leafless Hair-Safe Architecture &amp; Non-Slip Adjustable
-              Fit</strong><br>Placed right under the Leafless Hair-Safe Architecture section.</div>
+          <div class="desc"><strong>Under: 🛡️ Leafless Hair-Safe Architecture &amp; Non-Slip Adjustable Fit</strong><br>Placed right under the Leafless Hair-Safe Architecture section.</div>
           <button class="copy-btn" onclick="copyText(this, '5-speeds-fan_20.webp')">Copy Filename</button>
         </div>
       </div>
@@ -729,15 +646,12 @@
           <span class="role-tag">Description Slot #6</span>
         </div>
         <div class="preview-box">
-          <img
-            src="../all-images/images/products/portable-bladeless-neck-fan-with-digital-display-and-5-speeds/5-speeds-fan_21.webp"
-            alt="Description 6 - 5-speeds-fan_21.webp" loading="lazy">
+          <img src="../all-images/images/products/portable-bladeless-neck-fan-with-digital-display-and-5-speeds/5-speeds-fan_21.webp" alt="Description 6 - 5-speeds-fan_21.webp" loading="lazy">
         </div>
         <div class="card-info">
           <div class="filename">5-speeds-fan_21.webp</div>
           <div class="specs"><span>850 × 850 px</span><span>155.0 KB</span></div>
-          <div class="desc"><strong>Under: 🎯 Made for Every Routine: Sports, Shopping, Kitchen &amp;
-              Gifting</strong><br>Placed right under the Made for Every Routine section.</div>
+          <div class="desc"><strong>Under: 🎯 Made for Every Routine: Sports, Shopping, Kitchen &amp; Gifting</strong><br>Placed right under the Made for Every Routine section.</div>
           <button class="copy-btn" onclick="copyText(this, '5-speeds-fan_21.webp')">Copy Filename</button>
         </div>
       </div>
@@ -747,15 +661,12 @@
           <span class="role-tag">Description Slot #7</span>
         </div>
         <div class="preview-box">
-          <img
-            src="../all-images/images/products/portable-bladeless-neck-fan-with-digital-display-and-5-speeds/5-speeds-fan_22.webp"
-            alt="Description 7 - 5-speeds-fan_22.webp" loading="lazy">
+          <img src="../all-images/images/products/portable-bladeless-neck-fan-with-digital-display-and-5-speeds/5-speeds-fan_22.webp" alt="Description 7 - 5-speeds-fan_22.webp" loading="lazy">
         </div>
         <div class="card-info">
           <div class="filename">5-speeds-fan_22.webp</div>
           <div class="specs"><span>1600 × 1600 px</span><span>355.9 KB</span></div>
-          <div class="desc"><strong>Under: 🌀 True Up-and-Down Double Ventilation Airflow</strong><br>Placed right under
-            the Double Ventilation Airflow section.</div>
+          <div class="desc"><strong>Under: 🌀 True Up-and-Down Double Ventilation Airflow</strong><br>Placed right under the Double Ventilation Airflow section.</div>
           <button class="copy-btn" onclick="copyText(this, '5-speeds-fan_22.webp')">Copy Filename</button>
         </div>
       </div>
@@ -765,15 +676,12 @@
           <span class="role-tag">Description Slot #8</span>
         </div>
         <div class="preview-box">
-          <img
-            src="../all-images/images/products/portable-bladeless-neck-fan-with-digital-display-and-5-speeds/5-speeds-fan_23.webp"
-            alt="Description 8 - 5-speeds-fan_23.webp" loading="lazy">
+          <img src="../all-images/images/products/portable-bladeless-neck-fan-with-digital-display-and-5-speeds/5-speeds-fan_23.webp" alt="Description 8 - 5-speeds-fan_23.webp" loading="lazy">
         </div>
         <div class="card-info">
           <div class="filename">5-speeds-fan_23.webp</div>
           <div class="specs"><span>1700 × 1700 px</span><span>371.2 KB</span></div>
-          <div class="desc"><strong>Under: 📊 5-Gear Intelligent Digital Display &amp; High-Velocity
-              Output</strong><br>Placed right under the 5-Gear Intelligent Digital Display section.</div>
+          <div class="desc"><strong>Under: 📊 5-Gear Intelligent Digital Display &amp; High-Velocity Output</strong><br>Placed right under the 5-Gear Intelligent Digital Display section.</div>
           <button class="copy-btn" onclick="copyText(this, '5-speeds-fan_23.webp')">Copy Filename</button>
         </div>
       </div>
@@ -783,15 +691,12 @@
           <span class="role-tag">Description Slot #9</span>
         </div>
         <div class="preview-box">
-          <img
-            src="../all-images/images/products/portable-bladeless-neck-fan-with-digital-display-and-5-speeds/5-speeds-fan_24-new.webp"
-            alt="Description 9 - 5-speeds-fan_24-new.webp" loading="lazy">
+          <img src="../all-images/images/products/portable-bladeless-neck-fan-with-digital-display-and-5-speeds/5-speeds-fan_24-new.webp" alt="Description 9 - 5-speeds-fan_24-new.webp" loading="lazy">
         </div>
         <div class="card-info">
           <div class="filename">5-speeds-fan_24-new.webp</div>
           <div class="specs"><span>1024 × 1024 px</span><span>62.5 KB</span></div>
-          <div class="desc"><strong>Under: ✨ Crafted for Comfort: Skin-Friendly Matte &amp; Metallic
-              Finish</strong><br>Placed right under the Crafted for Comfort section.</div>
+          <div class="desc"><strong>Under: ✨ Crafted for Comfort: Skin-Friendly Matte &amp; Metallic Finish</strong><br>Placed right under the Crafted for Comfort section.</div>
           <button class="copy-btn" onclick="copyText(this, '5-speeds-fan_24-new.webp')">Copy Filename</button>
         </div>
       </div>
@@ -810,16 +715,18 @@
         </div>
         <div class="section-box-body">
           <div class="section-thumb">
-            <img
-              src="../all-images/images/products/portable-bladeless-neck-fan-with-digital-display-and-5-speeds/5-speeds-fan_12.webp"
-              alt="Section 2 — FAQs Accordion" loading="lazy">
+            <img src="../all-images/images/products/portable-bladeless-neck-fan-with-digital-display-and-5-speeds/5-speeds-fan_12.webp" alt="Technical cutaway of white 5-speed bladeless neck fan showing internal motor and upgraded turbine blades" loading="lazy">
           </div>
           <div class="card-info" style="padding: 0;">
             <div class="layout-mini"><strong>Layout:</strong> [ RED BOX IMAGE (Left) ] | [ Product FAQs (Right) ]</div>
             <div class="filename">5-speeds-fan_12.webp</div>
             <div class="specs"><span>1500 × 1500 px</span><span>379.9 KB</span></div>
             <div class="desc">Clean product overview shot paired with the customer FAQ accordion.</div>
-            <button class="copy-btn" onclick="copyText(this, '5-speeds-fan_12.webp')">Copy Filename</button>
+            <div class="alt-box"><strong>Alt Text:</strong> <span>Technical cutaway of white 5-speed bladeless neck fan showing internal motor and upgraded turbine blades</span></div>
+            <div class="btn-row">
+              <button class="copy-btn" onclick="copyText(this, '5-speeds-fan_12.webp')">Copy Filename</button>
+              <button class="copy-btn alt-copy-btn" onclick="copyText(this, 'Technical cutaway of white 5-speed bladeless neck fan showing internal motor and upgraded turbine blades')">Copy Alt Text</button>
+            </div>
           </div>
         </div>
       </div>
@@ -830,18 +737,18 @@
         </div>
         <div class="section-box-body">
           <div class="section-thumb">
-            <img
-              src="../all-images/images/products/portable-bladeless-neck-fan-with-digital-display-and-5-speeds/5-speeds-fan_13.webp"
-              alt="Section 3 — Two Col Section" loading="lazy">
+            <img src="../all-images/images/products/portable-bladeless-neck-fan-with-digital-display-and-5-speeds/5-speeds-fan_13.webp" alt="White 5-speed bladeless neck fan with 99 digital display, ice cubes, and icons for 5-speed cooling" loading="lazy">
           </div>
           <div class="card-info" style="padding: 0;">
-            <div class="layout-mini"><strong>Layout:</strong> [ Copy + 3 Trust Badges (Left) ] | [ RED BOX IMAGE (Right)
-              ]</div>
+            <div class="layout-mini"><strong>Layout:</strong> [ Copy + 3 Trust Badges (Left) ] | [ RED BOX IMAGE (Right) ]</div>
             <div class="filename">5-speeds-fan_13.webp</div>
             <div class="specs"><span>1700 × 1700 px</span><span>302.4 KB</span></div>
-            <div class="desc">Feature/diagram highlight paired with the two-column value proposition &amp; trust badges.
+            <div class="desc">Feature/diagram highlight paired with the two-column value proposition &amp; trust badges.</div>
+            <div class="alt-box"><strong>Alt Text:</strong> <span>White 5-speed bladeless neck fan with 99 digital display, ice cubes, and icons for 5-speed cooling</span></div>
+            <div class="btn-row">
+              <button class="copy-btn" onclick="copyText(this, '5-speeds-fan_13.webp')">Copy Filename</button>
+              <button class="copy-btn alt-copy-btn" onclick="copyText(this, 'White 5-speed bladeless neck fan with 99 digital display, ice cubes, and icons for 5-speed cooling')">Copy Alt Text</button>
             </div>
-            <button class="copy-btn" onclick="copyText(this, '5-speeds-fan_13.webp')">Copy Filename</button>
           </div>
         </div>
       </div>
@@ -852,17 +759,18 @@
         </div>
         <div class="section-box-body">
           <div class="section-thumb">
-            <img
-              src="../all-images/images/products/portable-bladeless-neck-fan-with-digital-display-and-5-speeds/5-speeds-fan_14.webp"
-              alt="Section 4 — Center Img &amp; 4 Blocks" loading="lazy">
+            <img src="../all-images/images/products/portable-bladeless-neck-fan-with-digital-display-and-5-speeds/5-speeds-fan_14.webp" alt="Smiling woman wearing navy blue 5-speed bladeless neck fan with upward cooling airflow arrows" loading="lazy">
           </div>
           <div class="card-info" style="padding: 0;">
-            <div class="layout-mini"><strong>Layout:</strong> [ 2 Blocks Left ] | [ RED BOX IMAGE (Center) ] | [ 2
-              Blocks Right ]</div>
+            <div class="layout-mini"><strong>Layout:</strong> [ 2 Blocks Left ] | [ RED BOX IMAGE (Center) ] | [ 2 Blocks Right ]</div>
             <div class="filename">5-speeds-fan_14.webp</div>
             <div class="specs"><span>1700 × 1700 px</span><span>295.3 KB</span></div>
             <div class="desc">Centerpiece product image flanked by the 4 key feature blocks.</div>
-            <button class="copy-btn" onclick="copyText(this, '5-speeds-fan_14.webp')">Copy Filename</button>
+            <div class="alt-box"><strong>Alt Text:</strong> <span>Smiling woman wearing navy blue 5-speed bladeless neck fan with upward cooling airflow arrows</span></div>
+            <div class="btn-row">
+              <button class="copy-btn" onclick="copyText(this, '5-speeds-fan_14.webp')">Copy Filename</button>
+              <button class="copy-btn alt-copy-btn" onclick="copyText(this, 'Smiling woman wearing navy blue 5-speed bladeless neck fan with upward cooling airflow arrows')">Copy Alt Text</button>
+            </div>
           </div>
         </div>
       </div>
@@ -873,17 +781,18 @@
         </div>
         <div class="section-box-body">
           <div class="section-thumb">
-            <img
-              src="../all-images/images/products/portable-bladeless-neck-fan-with-digital-display-and-5-speeds/5-speeds-fan_15.webp"
-              alt="Section 5 — Benefits Grid" loading="lazy">
+            <img src="../all-images/images/products/portable-bladeless-neck-fan-with-digital-display-and-5-speeds/5-speeds-fan_15.webp" alt="Woman at beach wearing navy blue ergonomic 5-speed neck fan with 360-degree flexible twist diagram" loading="lazy">
           </div>
           <div class="card-info" style="padding: 0;">
-            <div class="layout-mini"><strong>Layout:</strong> [ RED BOX IMAGE (Left) ] | [ 2×2 Benefits Cards (Right) ]
-            </div>
+            <div class="layout-mini"><strong>Layout:</strong> [ RED BOX IMAGE (Left) ] | [ 2×2 Benefits Cards (Right) ]</div>
             <div class="filename">5-speeds-fan_15.webp</div>
             <div class="specs"><span>1700 × 1700 px</span><span>343.8 KB</span></div>
             <div class="desc">Lifestyle/benefit visual paired with the 2×2 customer benefits grid.</div>
-            <button class="copy-btn" onclick="copyText(this, '5-speeds-fan_15.webp')">Copy Filename</button>
+            <div class="alt-box"><strong>Alt Text:</strong> <span>Woman at beach wearing navy blue ergonomic 5-speed neck fan with 360-degree flexible twist diagram</span></div>
+            <div class="btn-row">
+              <button class="copy-btn" onclick="copyText(this, '5-speeds-fan_15.webp')">Copy Filename</button>
+              <button class="copy-btn alt-copy-btn" onclick="copyText(this, 'Woman at beach wearing navy blue ergonomic 5-speed neck fan with 360-degree flexible twist diagram')">Copy Alt Text</button>
+            </div>
           </div>
         </div>
       </div>
@@ -904,5 +813,4 @@
     }
   </script>
 </body>
-
 </html>

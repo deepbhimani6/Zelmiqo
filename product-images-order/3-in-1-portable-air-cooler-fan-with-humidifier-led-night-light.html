@@ -223,6 +223,28 @@
       transition: background 0.15s;
     }
     .copy-btn:hover { background: var(--navy-light); }
+    .alt-box {
+      font-size: 12px;
+      color: var(--navy);
+      background: #f8fafc;
+      border: 1px dashed var(--border);
+      border-left: 3px solid var(--gold);
+      border-radius: 6px;
+      padding: 8px 10px;
+      margin-bottom: 10px;
+      line-height: 1.45;
+    }
+    .alt-box strong { color: var(--navy); margin-right: 4px; }
+    .btn-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    .alt-copy-btn {
+      background: var(--gold);
+      color: var(--navy);
+    }
+    .alt-copy-btn:hover { background: #b8913b; }
     .copy-btn.copied { background: var(--green); }
     .sections-grid {
       display: grid;
@@ -558,14 +580,18 @@
         </div>
         <div class="section-box-body">
           <div class="section-thumb">
-            <img src="../all-images/images/products/3-in-1-portable-air-cooler-fan-with-humidifier-led-night-light/portable-cooler_12.webp" alt="Section 2 — FAQs Accordion" loading="lazy">
+            <img src="../all-images/images/products/3-in-1-portable-air-cooler-fan-with-humidifier-led-night-light/portable-cooler_12.webp" alt="Black 3-in-1 portable air cooler fan with transparent water tank, carry strap, cool mist, and ice cubes" loading="lazy">
           </div>
           <div class="card-info" style="padding: 0;">
             <div class="layout-mini"><strong>Layout:</strong> [ RED BOX IMAGE (Left) ] | [ Product FAQs (Right) ]</div>
             <div class="filename">portable-cooler_12.webp</div>
             <div class="specs"><span>939 × 939 px</span><span>139.5 KB</span></div>
             <div class="desc">Clean product overview shot paired with the customer FAQ accordion.</div>
-            <button class="copy-btn" onclick="copyText(this, 'portable-cooler_12.webp')">Copy Filename</button>
+            <div class="alt-box"><strong>Alt Text:</strong> <span>Black 3-in-1 portable air cooler fan with transparent water tank, carry strap, cool mist, and ice cubes</span></div>
+            <div class="btn-row">
+              <button class="copy-btn" onclick="copyText(this, 'portable-cooler_12.webp')">Copy Filename</button>
+              <button class="copy-btn alt-copy-btn" onclick="copyText(this, 'Black 3-in-1 portable air cooler fan with transparent water tank, carry strap, cool mist, and ice cubes')">Copy Alt Text</button>
+            </div>
           </div>
         </div>
       </div>
@@ -576,14 +602,18 @@
         </div>
         <div class="section-box-body">
           <div class="section-thumb">
-            <img src="../all-images/images/products/3-in-1-portable-air-cooler-fan-with-humidifier-led-night-light/portable-cooler_13.webp" alt="Section 3 — Two Col Section" loading="lazy">
+            <img src="../all-images/images/products/3-in-1-portable-air-cooler-fan-with-humidifier-led-night-light/portable-cooler_13.webp" alt="3-in-1 portable air cooler specs showing 600mL tank, 360-degree fan, 3 mist settings, and Type-C port" loading="lazy">
           </div>
           <div class="card-info" style="padding: 0;">
             <div class="layout-mini"><strong>Layout:</strong> [ Copy + 3 Trust Badges (Left) ] | [ RED BOX IMAGE (Right) ]</div>
             <div class="filename">portable-cooler_13.webp</div>
             <div class="specs"><span>1500 × 1500 px</span><span>423.6 KB</span></div>
             <div class="desc">Feature/diagram highlight paired with the two-column value proposition &amp; trust badges.</div>
-            <button class="copy-btn" onclick="copyText(this, 'portable-cooler_13.webp')">Copy Filename</button>
+            <div class="alt-box"><strong>Alt Text:</strong> <span>3-in-1 portable air cooler specs showing 600mL tank, 360-degree fan, 3 mist settings, and Type-C port</span></div>
+            <div class="btn-row">
+              <button class="copy-btn" onclick="copyText(this, 'portable-cooler_13.webp')">Copy Filename</button>
+              <button class="copy-btn alt-copy-btn" onclick="copyText(this, '3-in-1 portable air cooler specs showing 600mL tank, 360-degree fan, 3 mist settings, and Type-C port')">Copy Alt Text</button>
+            </div>
           </div>
         </div>
       </div>
@@ -594,14 +624,18 @@
         </div>
         <div class="section-box-body">
           <div class="section-thumb">
-            <img src="../all-images/images/products/3-in-1-portable-air-cooler-fan-with-humidifier-led-night-light/portable-cooler_14.webp" alt="Section 4 — Center Img &amp; 4 Blocks" loading="lazy">
+            <img src="../all-images/images/products/3-in-1-portable-air-cooler-fan-with-humidifier-led-night-light/portable-cooler_14.webp" alt="Hand refilling portable air cooler water tank beside insets of 1-hole, 3-hole, and 5-hole mist modes" loading="lazy">
           </div>
           <div class="card-info" style="padding: 0;">
             <div class="layout-mini"><strong>Layout:</strong> [ 2 Blocks Left ] | [ RED BOX IMAGE (Center) ] | [ 2 Blocks Right ]</div>
             <div class="filename">portable-cooler_14.webp</div>
             <div class="specs"><span>1500 × 1500 px</span><span>403.6 KB</span></div>
             <div class="desc">Centerpiece product image flanked by the 4 key feature blocks.</div>
-            <button class="copy-btn" onclick="copyText(this, 'portable-cooler_14.webp')">Copy Filename</button>
+            <div class="alt-box"><strong>Alt Text:</strong> <span>Hand refilling portable air cooler water tank beside insets of 1-hole, 3-hole, and 5-hole mist modes</span></div>
+            <div class="btn-row">
+              <button class="copy-btn" onclick="copyText(this, 'portable-cooler_14.webp')">Copy Filename</button>
+              <button class="copy-btn alt-copy-btn" onclick="copyText(this, 'Hand refilling portable air cooler water tank beside insets of 1-hole, 3-hole, and 5-hole mist modes')">Copy Alt Text</button>
+            </div>
           </div>
         </div>
       </div>
@@ -612,14 +646,18 @@
         </div>
         <div class="section-box-body">
           <div class="section-thumb">
-            <img src="../all-images/images/products/3-in-1-portable-air-cooler-fan-with-humidifier-led-night-light/portable-cooler_15.webp" alt="Section 5 — Benefits Grid" loading="lazy">
+            <img src="../all-images/images/products/3-in-1-portable-air-cooler-fan-with-humidifier-led-night-light/portable-cooler_15.webp" alt="White 3-in-1 portable air cooler fan on wooden office desk beside monitor blowing refreshing mist" loading="lazy">
           </div>
           <div class="card-info" style="padding: 0;">
             <div class="layout-mini"><strong>Layout:</strong> [ RED BOX IMAGE (Left) ] | [ 2×2 Benefits Cards (Right) ]</div>
             <div class="filename">portable-cooler_15.webp</div>
             <div class="specs"><span>1024 × 1024 px</span><span>110.5 KB</span></div>
             <div class="desc">Lifestyle/benefit visual paired with the 2×2 customer benefits grid.</div>
-            <button class="copy-btn" onclick="copyText(this, 'portable-cooler_15.webp')">Copy Filename</button>
+            <div class="alt-box"><strong>Alt Text:</strong> <span>White 3-in-1 portable air cooler fan on wooden office desk beside monitor blowing refreshing mist</span></div>
+            <div class="btn-row">
+              <button class="copy-btn" onclick="copyText(this, 'portable-cooler_15.webp')">Copy Filename</button>
+              <button class="copy-btn alt-copy-btn" onclick="copyText(this, 'White 3-in-1 portable air cooler fan on wooden office desk beside monitor blowing refreshing mist')">Copy Alt Text</button>
+            </div>
           </div>
         </div>
       </div>

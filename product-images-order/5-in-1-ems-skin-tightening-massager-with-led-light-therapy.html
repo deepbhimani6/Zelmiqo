@@ -223,6 +223,28 @@
       transition: background 0.15s;
     }
     .copy-btn:hover { background: var(--navy-light); }
+    .alt-box {
+      font-size: 12px;
+      color: var(--navy);
+      background: #f8fafc;
+      border: 1px dashed var(--border);
+      border-left: 3px solid var(--gold);
+      border-radius: 6px;
+      padding: 8px 10px;
+      margin-bottom: 10px;
+      line-height: 1.45;
+    }
+    .alt-box strong { color: var(--navy); margin-right: 4px; }
+    .btn-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    .alt-copy-btn {
+      background: var(--gold);
+      color: var(--navy);
+    }
+    .alt-copy-btn:hover { background: #b8913b; }
     .copy-btn.copied { background: var(--green); }
     .sections-grid {
       display: grid;
@@ -663,14 +685,18 @@
         </div>
         <div class="section-box-body">
           <div class="section-thumb">
-            <img src="../all-images/images/products/5-in-1-ems-skin-tightening-massager-with-led-light-therapy/tightening-massager_12.webp" alt="Section 2 — FAQs Accordion" loading="lazy">
+            <img src="../all-images/images/products/5-in-1-ems-skin-tightening-massager-with-led-light-therapy/tightening-massager_12.webp" alt="Black EMS skin tightening massager diagram showing 160-degree curved head, 45C heat, LED modes, and USB charging" loading="lazy">
           </div>
           <div class="card-info" style="padding: 0;">
             <div class="layout-mini"><strong>Layout:</strong> [ RED BOX IMAGE (Left) ] | [ Product FAQs (Right) ]</div>
             <div class="filename">tightening-massager_12.webp</div>
             <div class="specs"><span>1500 × 1500 px</span><span>228.6 KB</span></div>
             <div class="desc">Clean product overview shot paired with the customer FAQ accordion.</div>
-            <button class="copy-btn" onclick="copyText(this, 'tightening-massager_12.webp')">Copy Filename</button>
+            <div class="alt-box"><strong>Alt Text:</strong> <span>Black EMS skin tightening massager diagram showing 160-degree curved head, 45C heat, LED modes, and USB charging</span></div>
+            <div class="btn-row">
+              <button class="copy-btn" onclick="copyText(this, 'tightening-massager_12.webp')">Copy Filename</button>
+              <button class="copy-btn alt-copy-btn" onclick="copyText(this, 'Black EMS skin tightening massager diagram showing 160-degree curved head, 45C heat, LED modes, and USB charging')">Copy Alt Text</button>
+            </div>
           </div>
         </div>
       </div>
@@ -681,14 +707,18 @@
         </div>
         <div class="section-box-body">
           <div class="section-thumb">
-            <img src="../all-images/images/products/5-in-1-ems-skin-tightening-massager-with-led-light-therapy/tightening-massager_13.webp" alt="Section 3 — Two Col Section" loading="lazy">
+            <img src="../all-images/images/products/5-in-1-ems-skin-tightening-massager-with-led-light-therapy/tightening-massager_13.webp" alt="Four-step facial and neck massage guide using EMS skin tightening massager from chin, cheeks, neck, and forehead" loading="lazy">
           </div>
           <div class="card-info" style="padding: 0;">
             <div class="layout-mini"><strong>Layout:</strong> [ Copy + 3 Trust Badges (Left) ] | [ RED BOX IMAGE (Right) ]</div>
             <div class="filename">tightening-massager_13.webp</div>
             <div class="specs"><span>1500 × 1500 px</span><span>95.3 KB</span></div>
             <div class="desc">Feature/diagram highlight paired with the two-column value proposition &amp; trust badges.</div>
-            <button class="copy-btn" onclick="copyText(this, 'tightening-massager_13.webp')">Copy Filename</button>
+            <div class="alt-box"><strong>Alt Text:</strong> <span>Four-step facial and neck massage guide using EMS skin tightening massager from chin, cheeks, neck, and forehead</span></div>
+            <div class="btn-row">
+              <button class="copy-btn" onclick="copyText(this, 'tightening-massager_13.webp')">Copy Filename</button>
+              <button class="copy-btn alt-copy-btn" onclick="copyText(this, 'Four-step facial and neck massage guide using EMS skin tightening massager from chin, cheeks, neck, and forehead')">Copy Alt Text</button>
+            </div>
           </div>
         </div>
       </div>
@@ -699,14 +729,18 @@
         </div>
         <div class="section-box-body">
           <div class="section-thumb">
-            <img src="../all-images/images/products/5-in-1-ems-skin-tightening-massager-with-led-light-therapy/tightening-massager_14.webp" alt="Section 4 — Center Img &amp; 4 Blocks" loading="lazy">
+            <img src="../all-images/images/products/5-in-1-ems-skin-tightening-massager-with-led-light-therapy/tightening-massager_14.webp" alt="Curved EMS massager head emitting purple LED light to boost iontophoresis serum absorption into skin layers" loading="lazy">
           </div>
           <div class="card-info" style="padding: 0;">
             <div class="layout-mini"><strong>Layout:</strong> [ 2 Blocks Left ] | [ RED BOX IMAGE (Center) ] | [ 2 Blocks Right ]</div>
             <div class="filename">tightening-massager_14.webp</div>
             <div class="specs"><span>1000 × 1000 px</span><span>59.9 KB</span></div>
             <div class="desc">Centerpiece product image flanked by the 4 key feature blocks.</div>
-            <button class="copy-btn" onclick="copyText(this, 'tightening-massager_14.webp')">Copy Filename</button>
+            <div class="alt-box"><strong>Alt Text:</strong> <span>Curved EMS massager head emitting purple LED light to boost iontophoresis serum absorption into skin layers</span></div>
+            <div class="btn-row">
+              <button class="copy-btn" onclick="copyText(this, 'tightening-massager_14.webp')">Copy Filename</button>
+              <button class="copy-btn alt-copy-btn" onclick="copyText(this, 'Curved EMS massager head emitting purple LED light to boost iontophoresis serum absorption into skin layers')">Copy Alt Text</button>
+            </div>
           </div>
         </div>
       </div>
@@ -717,14 +751,18 @@
         </div>
         <div class="section-box-body">
           <div class="section-thumb">
-            <img src="../all-images/images/products/5-in-1-ems-skin-tightening-massager-with-led-light-therapy/tightening-massager_15.webp" alt="Section 5 — Benefits Grid" loading="lazy">
+            <img src="../all-images/images/products/5-in-1-ems-skin-tightening-massager-with-led-light-therapy/tightening-massager_15.webp" alt="White and gold 160-degree curved EMS massager boosting cream absorption compared to manual finger application" loading="lazy">
           </div>
           <div class="card-info" style="padding: 0;">
             <div class="layout-mini"><strong>Layout:</strong> [ RED BOX IMAGE (Left) ] | [ 2×2 Benefits Cards (Right) ]</div>
             <div class="filename">tightening-massager_15.webp</div>
             <div class="specs"><span>1080 × 1080 px</span><span>58.0 KB</span></div>
             <div class="desc">Lifestyle/benefit visual paired with the 2×2 customer benefits grid.</div>
-            <button class="copy-btn" onclick="copyText(this, 'tightening-massager_15.webp')">Copy Filename</button>
+            <div class="alt-box"><strong>Alt Text:</strong> <span>White and gold 160-degree curved EMS massager boosting cream absorption compared to manual finger application</span></div>
+            <div class="btn-row">
+              <button class="copy-btn" onclick="copyText(this, 'tightening-massager_15.webp')">Copy Filename</button>
+              <button class="copy-btn alt-copy-btn" onclick="copyText(this, 'White and gold 160-degree curved EMS massager boosting cream absorption compared to manual finger application')">Copy Alt Text</button>
+            </div>
           </div>
         </div>
       </div>

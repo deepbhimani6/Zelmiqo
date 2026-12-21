@@ -223,6 +223,28 @@
       transition: background 0.15s;
     }
     .copy-btn:hover { background: var(--navy-light); }
+    .alt-box {
+      font-size: 12px;
+      color: var(--navy);
+      background: #f8fafc;
+      border: 1px dashed var(--border);
+      border-left: 3px solid var(--gold);
+      border-radius: 6px;
+      padding: 8px 10px;
+      margin-bottom: 10px;
+      line-height: 1.45;
+    }
+    .alt-box strong { color: var(--navy); margin-right: 4px; }
+    .btn-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    .alt-copy-btn {
+      background: var(--gold);
+      color: var(--navy);
+    }
+    .alt-copy-btn:hover { background: #b8913b; }
     .copy-btn.copied { background: var(--green); }
     .sections-grid {
       display: grid;
@@ -447,14 +469,18 @@
         </div>
         <div class="section-box-body">
           <div class="section-thumb">
-            <img src="../all-images/images/products/provac-2-in-1-wireless-car-vacuum-cleaner-air-duster-brushless-motor/wireless-car-vacuum_02.webp" alt="Section 2 — FAQs Accordion" loading="lazy">
+            <img src="../all-images/images/products/provac-2-in-1-wireless-car-vacuum-cleaner-air-duster-brushless-motor/wireless-car-vacuum_02.webp" alt="ProVac 2-in-1 wireless car vacuum suctioning debris from a black car seat with ergonomic grip" loading="lazy">
           </div>
           <div class="card-info" style="padding: 0;">
             <div class="layout-mini"><strong>Layout:</strong> [ RED BOX IMAGE (Left) ] | [ Product FAQs (Right) ]</div>
             <div class="filename">wireless-car-vacuum_02.webp</div>
             <div class="specs"><span>800 × 800 px</span><span>170.1 KB</span></div>
             <div class="desc">Clean product overview shot paired with the customer FAQ accordion.</div>
-            <button class="copy-btn" onclick="copyText(this, 'wireless-car-vacuum_02.webp')">Copy Filename</button>
+            <div class="alt-box"><strong>Alt Text:</strong> <span>ProVac 2-in-1 wireless car vacuum suctioning debris from a black car seat with ergonomic grip</span></div>
+            <div class="btn-row">
+              <button class="copy-btn" onclick="copyText(this, 'wireless-car-vacuum_02.webp')">Copy Filename</button>
+              <button class="copy-btn alt-copy-btn" onclick="copyText(this, 'ProVac 2-in-1 wireless car vacuum suctioning debris from a black car seat with ergonomic grip')">Copy Alt Text</button>
+            </div>
           </div>
         </div>
       </div>
@@ -465,14 +491,18 @@
         </div>
         <div class="section-box-body">
           <div class="section-thumb">
-            <img src="../all-images/images/products/provac-2-in-1-wireless-car-vacuum-cleaner-air-duster-brushless-motor/wireless-car-vacuum_04.webp" alt="Section 3 — Two Col Section" loading="lazy">
+            <img src="../all-images/images/products/provac-2-in-1-wireless-car-vacuum-cleaner-air-duster-brushless-motor/wireless-car-vacuum_04.webp" alt="Compact ProVac wireless car vacuum stored inside vehicle cup holder, glove box, and door pocket" loading="lazy">
           </div>
           <div class="card-info" style="padding: 0;">
             <div class="layout-mini"><strong>Layout:</strong> [ Copy + 3 Trust Badges (Left) ] | [ RED BOX IMAGE (Right) ]</div>
             <div class="filename">wireless-car-vacuum_04.webp</div>
             <div class="specs"><span>1254 × 1254 px</span><span>105.9 KB</span></div>
             <div class="desc">Feature/diagram highlight paired with the two-column value proposition &amp; trust badges.</div>
-            <button class="copy-btn" onclick="copyText(this, 'wireless-car-vacuum_04.webp')">Copy Filename</button>
+            <div class="alt-box"><strong>Alt Text:</strong> <span>Compact ProVac wireless car vacuum stored inside vehicle cup holder, glove box, and door pocket</span></div>
+            <div class="btn-row">
+              <button class="copy-btn" onclick="copyText(this, 'wireless-car-vacuum_04.webp')">Copy Filename</button>
+              <button class="copy-btn alt-copy-btn" onclick="copyText(this, 'Compact ProVac wireless car vacuum stored inside vehicle cup holder, glove box, and door pocket')">Copy Alt Text</button>
+            </div>
           </div>
         </div>
       </div>
@@ -483,14 +513,18 @@
         </div>
         <div class="section-box-body">
           <div class="section-thumb">
-            <img src="../all-images/images/products/provac-2-in-1-wireless-car-vacuum-cleaner-air-duster-brushless-motor/wireless-car-vacuum_03.webp" alt="Section 4 — Center Img &amp; 4 Blocks" loading="lazy">
+            <img src="../all-images/images/products/provac-2-in-1-wireless-car-vacuum-cleaner-air-duster-brushless-motor/wireless-car-vacuum_03.webp" alt="ProVac cordless handheld vacuum cleaning crumbs off a perforated tan leather car seat" loading="lazy">
           </div>
           <div class="card-info" style="padding: 0;">
             <div class="layout-mini"><strong>Layout:</strong> [ 2 Blocks Left ] | [ RED BOX IMAGE (Center) ] | [ 2 Blocks Right ]</div>
             <div class="filename">wireless-car-vacuum_03.webp</div>
             <div class="specs"><span>800 × 800 px</span><span>153.6 KB</span></div>
             <div class="desc">Centerpiece product image flanked by the 4 key feature blocks.</div>
-            <button class="copy-btn" onclick="copyText(this, 'wireless-car-vacuum_03.webp')">Copy Filename</button>
+            <div class="alt-box"><strong>Alt Text:</strong> <span>ProVac cordless handheld vacuum cleaning crumbs off a perforated tan leather car seat</span></div>
+            <div class="btn-row">
+              <button class="copy-btn" onclick="copyText(this, 'wireless-car-vacuum_03.webp')">Copy Filename</button>
+              <button class="copy-btn alt-copy-btn" onclick="copyText(this, 'ProVac cordless handheld vacuum cleaning crumbs off a perforated tan leather car seat')">Copy Alt Text</button>
+            </div>
           </div>
         </div>
       </div>
@@ -501,14 +535,18 @@
         </div>
         <div class="section-box-body">
           <div class="section-thumb">
-            <img src="../all-images/images/products/provac-2-in-1-wireless-car-vacuum-cleaner-air-duster-brushless-motor/wireless-car-vacuum_05.webp" alt="Section 5 — Benefits Grid" loading="lazy">
+            <img src="../all-images/images/products/provac-2-in-1-wireless-car-vacuum-cleaner-air-duster-brushless-motor/wireless-car-vacuum_05.webp" alt="ProVac wireless vacuum with extended crevice nozzle cleaning fine dust on a white marble surface" loading="lazy">
           </div>
           <div class="card-info" style="padding: 0;">
             <div class="layout-mini"><strong>Layout:</strong> [ RED BOX IMAGE (Left) ] | [ 2×2 Benefits Cards (Right) ]</div>
             <div class="filename">wireless-car-vacuum_05.webp</div>
             <div class="specs"><span>800 × 800 px</span><span>47.6 KB</span></div>
             <div class="desc">Lifestyle/benefit visual paired with the 2×2 customer benefits grid.</div>
-            <button class="copy-btn" onclick="copyText(this, 'wireless-car-vacuum_05.webp')">Copy Filename</button>
+            <div class="alt-box"><strong>Alt Text:</strong> <span>ProVac wireless vacuum with extended crevice nozzle cleaning fine dust on a white marble surface</span></div>
+            <div class="btn-row">
+              <button class="copy-btn" onclick="copyText(this, 'wireless-car-vacuum_05.webp')">Copy Filename</button>
+              <button class="copy-btn alt-copy-btn" onclick="copyText(this, 'ProVac wireless vacuum with extended crevice nozzle cleaning fine dust on a white marble surface')">Copy Alt Text</button>
+            </div>
           </div>
         </div>
       </div>

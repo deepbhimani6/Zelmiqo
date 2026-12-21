@@ -223,6 +223,28 @@
       transition: background 0.15s;
     }
     .copy-btn:hover { background: var(--navy-light); }
+    .alt-box {
+      font-size: 12px;
+      color: var(--navy);
+      background: #f8fafc;
+      border: 1px dashed var(--border);
+      border-left: 3px solid var(--gold);
+      border-radius: 6px;
+      padding: 8px 10px;
+      margin-bottom: 10px;
+      line-height: 1.45;
+    }
+    .alt-box strong { color: var(--navy); margin-right: 4px; }
+    .btn-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    .alt-copy-btn {
+      background: var(--gold);
+      color: var(--navy);
+    }
+    .alt-copy-btn:hover { background: #b8913b; }
     .copy-btn.copied { background: var(--green); }
     .sections-grid {
       display: grid;
@@ -507,14 +529,18 @@
         </div>
         <div class="section-box-body">
           <div class="section-thumb">
-            <img src="../all-images/images/products/thermodesk-smart-heated-beverage-coaster-mug-warmer-with-3-temps/mug-warmer_07.webp" alt="Section 2 — FAQs Accordion" loading="lazy">
+            <img src="../all-images/images/products/thermodesk-smart-heated-beverage-coaster-mug-warmer-with-3-temps/mug-warmer_07.webp" alt="White coffee mug on ThermoDesk smart heated coaster showing glowing 55C constant PTC heating rings" loading="lazy">
           </div>
           <div class="card-info" style="padding: 0;">
             <div class="layout-mini"><strong>Layout:</strong> [ RED BOX IMAGE (Left) ] | [ Product FAQs (Right) ]</div>
             <div class="filename">mug-warmer_07.webp</div>
             <div class="specs"><span>800 × 800 px</span><span>280.0 KB</span></div>
             <div class="desc">Clean product overview shot paired with the customer FAQ accordion.</div>
-            <button class="copy-btn" onclick="copyText(this, 'mug-warmer_07.webp')">Copy Filename</button>
+            <div class="alt-box"><strong>Alt Text:</strong> <span>White coffee mug on ThermoDesk smart heated coaster showing glowing 55C constant PTC heating rings</span></div>
+            <div class="btn-row">
+              <button class="copy-btn" onclick="copyText(this, 'mug-warmer_07.webp')">Copy Filename</button>
+              <button class="copy-btn alt-copy-btn" onclick="copyText(this, 'White coffee mug on ThermoDesk smart heated coaster showing glowing 55C constant PTC heating rings')">Copy Alt Text</button>
+            </div>
           </div>
         </div>
       </div>
@@ -525,14 +551,18 @@
         </div>
         <div class="section-box-body">
           <div class="section-thumb">
-            <img src="../all-images/images/products/thermodesk-smart-heated-beverage-coaster-mug-warmer-with-3-temps/mug-warmer_03.webp" alt="Section 3 — Two Col Section" loading="lazy">
+            <img src="../all-images/images/products/thermodesk-smart-heated-beverage-coaster-mug-warmer-with-3-temps/mug-warmer_03.webp" alt="ThermoDesk mug warmer with black cup showing 3 temperature stages from 40C to 60C and heating chart" loading="lazy">
           </div>
           <div class="card-info" style="padding: 0;">
             <div class="layout-mini"><strong>Layout:</strong> [ Copy + 3 Trust Badges (Left) ] | [ RED BOX IMAGE (Right) ]</div>
             <div class="filename">mug-warmer_03.webp</div>
             <div class="specs"><span>1000 × 1000 px</span><span>87.2 KB</span></div>
             <div class="desc">Feature/diagram highlight paired with the two-column value proposition &amp; trust badges.</div>
-            <button class="copy-btn" onclick="copyText(this, 'mug-warmer_03.webp')">Copy Filename</button>
+            <div class="alt-box"><strong>Alt Text:</strong> <span>ThermoDesk mug warmer with black cup showing 3 temperature stages from 40C to 60C and heating chart</span></div>
+            <div class="btn-row">
+              <button class="copy-btn" onclick="copyText(this, 'mug-warmer_03.webp')">Copy Filename</button>
+              <button class="copy-btn alt-copy-btn" onclick="copyText(this, 'ThermoDesk mug warmer with black cup showing 3 temperature stages from 40C to 60C and heating chart')">Copy Alt Text</button>
+            </div>
           </div>
         </div>
       </div>
@@ -543,14 +573,18 @@
         </div>
         <div class="section-box-body">
           <div class="section-thumb">
-            <img src="../all-images/images/products/thermodesk-smart-heated-beverage-coaster-mug-warmer-with-3-temps/mug-warmer_04.webp" alt="Section 4 — Center Img &amp; 4 Blocks" loading="lazy">
+            <img src="../all-images/images/products/thermodesk-smart-heated-beverage-coaster-mug-warmer-with-3-temps/mug-warmer_04.webp" alt="ThermoDesk waterproof glass mug warmer being wiped clean with 8-hour auto shut-off safety timer" loading="lazy">
           </div>
           <div class="card-info" style="padding: 0;">
             <div class="layout-mini"><strong>Layout:</strong> [ 2 Blocks Left ] | [ RED BOX IMAGE (Center) ] | [ 2 Blocks Right ]</div>
             <div class="filename">mug-warmer_04.webp</div>
             <div class="specs"><span>1000 × 1000 px</span><span>70.4 KB</span></div>
             <div class="desc">Centerpiece product image flanked by the 4 key feature blocks.</div>
-            <button class="copy-btn" onclick="copyText(this, 'mug-warmer_04.webp')">Copy Filename</button>
+            <div class="alt-box"><strong>Alt Text:</strong> <span>ThermoDesk waterproof glass mug warmer being wiped clean with 8-hour auto shut-off safety timer</span></div>
+            <div class="btn-row">
+              <button class="copy-btn" onclick="copyText(this, 'mug-warmer_04.webp')">Copy Filename</button>
+              <button class="copy-btn alt-copy-btn" onclick="copyText(this, 'ThermoDesk waterproof glass mug warmer being wiped clean with 8-hour auto shut-off safety timer')">Copy Alt Text</button>
+            </div>
           </div>
         </div>
       </div>
@@ -561,14 +595,18 @@
         </div>
         <div class="section-box-body">
           <div class="section-thumb">
-            <img src="../all-images/images/products/thermodesk-smart-heated-beverage-coaster-mug-warmer-with-3-temps/mug-warmer_02.webp" alt="Section 5 — Benefits Grid" loading="lazy">
+            <img src="../all-images/images/products/thermodesk-smart-heated-beverage-coaster-mug-warmer-with-3-temps/mug-warmer_02.webp" alt="Steaming black coffee mug on ThermoDesk USB heated coaster beside a laptop on a wooden office desk" loading="lazy">
           </div>
           <div class="card-info" style="padding: 0;">
             <div class="layout-mini"><strong>Layout:</strong> [ RED BOX IMAGE (Left) ] | [ 2×2 Benefits Cards (Right) ]</div>
             <div class="filename">mug-warmer_02.webp</div>
             <div class="specs"><span>1000 × 1000 px</span><span>70.7 KB</span></div>
             <div class="desc">Lifestyle/benefit visual paired with the 2×2 customer benefits grid.</div>
-            <button class="copy-btn" onclick="copyText(this, 'mug-warmer_02.webp')">Copy Filename</button>
+            <div class="alt-box"><strong>Alt Text:</strong> <span>Steaming black coffee mug on ThermoDesk USB heated coaster beside a laptop on a wooden office desk</span></div>
+            <div class="btn-row">
+              <button class="copy-btn" onclick="copyText(this, 'mug-warmer_02.webp')">Copy Filename</button>
+              <button class="copy-btn alt-copy-btn" onclick="copyText(this, 'Steaming black coffee mug on ThermoDesk USB heated coaster beside a laptop on a wooden office desk')">Copy Alt Text</button>
+            </div>
           </div>
         </div>
       </div>
