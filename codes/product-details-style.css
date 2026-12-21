@@ -40,6 +40,10 @@ html.route-product-product .zm-viewer {
   translate: none !important;
 }
 
+.route-product-product #review .fs-rv__card .fs-rv__date {
+  display: none;
+}
+
 @media (max-width: 760px) {
   .route-product-product:not(:has(.box-productbundles)) .scroll-top {
     bottom: 118px !important;

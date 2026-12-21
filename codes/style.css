@@ -14,6 +14,10 @@ header .desktop-search-wrapper {
 .swiper-buttons > *.swiper-button-prev {
   margin-right: 10px !important;
 }
+
+.products-filter .select-group > * select.form-control {
+  left: 0 !important;
+}
 /* End Only For English */
 
 /* --------------------------------------------------------------------------------------------- */
@@ -304,6 +308,15 @@ html:not(.route-product-product) .block-content {
 .module-products-345 .product-grid .product-thumb .image .btn:hover,
 .product-grid .product-thumb .image .btn:hover {
   background-color: #c9a24b !important;
+}
+
+.products-filter .select-group {
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.products-filter .select-group > * {
+  margin: 0 !important;
 }
 
 /* --------------------------------------------------------------------------------------------- */
@@ -774,7 +787,6 @@ footer a:has(img) {
   .products-filter .select-group > * select.form-control {
     padding-inline: 12px !important;
     height: 100%;
-    left: 0 !important;
   }
 }
 
