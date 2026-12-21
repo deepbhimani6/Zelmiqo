@@ -10,6 +10,10 @@ html.route-product-product .zm-viewer {
   border-radius: 10px;
 }
 
+html.mobile .product-blocks .expand-block {
+  margin-bottom: 0;
+}
+
 .route-product-product:has(.box-productbundles) .product-right > .product-details :where(.product-price-group, .button-group-page, .product-blocks-details),
 .route-product-product:has(.box-productbundles) .product-right > .title.module-title {
   display: none !important;
@@ -44,6 +48,27 @@ html.route-product-product .zm-viewer {
   display: none;
 }
 
+.box-productbundles .pb_tier_card {
+  margin-bottom: 16px;
+  gap: 14px;
+}
+
+.box-productbundles .PB_modal {
+  padding: 0;
+}
+
+.box-productbundles .PB_modal .PB_options_product_item.PB_item--open .PB_options {
+  padding: 16px;
+}
+
+.box-productbundles .pb_options_accordion_container {
+  margin-top: 0 !important;
+}
+
+#review .table.table-striped:has(+ .pagination-results) {
+  border-bottom-width: 1px !important;
+}
+
 @media (max-width: 760px) {
   .route-product-product:not(:has(.box-productbundles)) .scroll-top {
     bottom: 118px !important;
@@ -54,6 +79,16 @@ html.route-product-product .zm-viewer {
   }
 }
 
+@media only screen and (max-width: 520px) {
+  .box-productbundles .pb_tier_card {
+    padding: 14px 16px !important;
+  }
+
+  .box-productbundles .PB_modal #ProductBundlesOptionsForm {
+    gap: 14px;
+  }
+}
+
 @media screen and (max-width: 480px) {
   .product-blocks-default > [data-row="7"] .module-body.info_blocks > * {
     width: calc(100% / 3 - 0.01px - 35px);
@@ -61,5 +96,11 @@ html.route-product-product .zm-viewer {
 
   .product-blocks-default > [data-row="7"] .module-body.info_blocks > *:nth-child(3n + 1) {
     width: calc(100% / 3 - 0.01px + 70px);
+  }
+}
+
+@media only screen and (max-width: 470px) {
+  .box-productbundles .box-content .box-products {
+    padding: 16px;
   }
 }
