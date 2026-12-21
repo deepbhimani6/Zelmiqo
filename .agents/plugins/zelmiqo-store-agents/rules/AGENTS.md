@@ -1,11 +1,13 @@
 # Zelmiqo Store Workspace Agents & Rules (`Test` Folder Only)
 
-This workspace bundles four specialized custom subagents for every conversation in the `Test` repository (`Downloads/Test`), without affecting other folders:
+This workspace bundles six specialized custom subagents for every conversation in the `Test` repository (`Downloads/Test`), without affecting other folders:
 
 1. **`content_creator_agent`**: Bilingual English + Gulf Arabic e-commerce copywriter for product pages, policies, headers/footers, and FatherShops pasteable HTML.
 2. **`image_creation_agent`**: Visual screenshot annotator (`#e61919` 3px red bounding boxes + numbered pills) and icon cropper (`default-icons/` -> `new-content-html-pages/assets/default-icons/`).
-3. **`qa_testing_agent`**: End-to-end HTML/asset/copy validator and runner of `qa_audit_runner.py`.
-4. **`saudi_market_analyst_agent`**: Saudi Arabia (KSA) product & market research analyst evaluating demand, SAR pricing, competitors, compliance, and Zelmiqo store fit.
+3. **`image_editor_agent`**: 10-year senior image editor & retoucher (`Pillow`/`sips`/`cwebp`) for full-resolution retouching, compositing, color grading, and lossless exports without reducing dimensions or quality.
+4. **`qa_testing_agent`**: End-to-end HTML/asset/copy validator and runner of `qa_audit_runner.py`.
+5. **`saudi_market_analyst_agent`**: Saudi Arabia (KSA) product & market research analyst evaluating demand, SAR pricing, competitors, compliance, and Zelmiqo store fit.
+6. **`video_editor_agent`**: 10-year senior video editor & post-production engineer (`ffmpeg`/`ffprobe`) for lossless/visually-lossless cutting, cleaning, grading, overlays, and mastering without reducing resolution, frame rate, or quality.
 
 ## Mandatory Store & Workflow Standards
 - **Delivery**: Strictly `7–8 days` across Saudi Arabia (never 24–48h or same-day).
