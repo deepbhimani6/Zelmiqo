@@ -23,7 +23,24 @@ ET.register_namespace("", NS)
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 DEFAULT_XLSX = os.path.join(BASE_DIR, "KSA-R36S-Meta-Ads-Tracker.xlsx")
+DEFAULT_ENV_FILE = os.path.expanduser("~/.gemini/config/meta_ads.env")
 START_DATE = datetime.date(2026, 12, 23)
+
+
+def load_private_env(env_path: str = DEFAULT_ENV_FILE) -> None:
+    """Load META_ACCESS_TOKEN and META_AD_ACCOUNT_ID from ~/.gemini/config/meta_ads.env if present."""
+    if not os.path.exists(env_path):
+        return
+    with open(env_path, "r", encoding="utf-8") as f:
+        for line in f:
+            line = line.strip()
+            if not line or line.startswith("#") or "=" not in line:
+                continue
+            k, v = line.split("=", 1)
+            k = k.strip()
+            v = v.strip().strip('"').strip("'")
+            if k and v and k not in os.environ:
+                os.environ[k] = v
 
 
 def excel_date(dt: datetime.date) -> int:
@@ -267,10 +284,13 @@ def main():
     if args.csv:
         records = load_csv_records(args.csv)
     elif args.fetch_api:
+        load_private_env()
         token = os.environ.get("META_ACCESS_TOKEN", "").strip()
         acct = os.environ.get("META_AD_ACCOUNT_ID", "").strip()
         if not token or not acct:
-            raise SystemExit("Set META_ACCESS_TOKEN and META_AD_ACCOUNT_ID environment variables first.")
+            raise SystemExit(
+                "Missing Meta credentials. Save META_ACCESS_TOKEN and META_AD_ACCOUNT_ID in ~/.gemini/config/meta_ads.env"
+            )
         records = fetch_meta_api_records(token, acct)
     else:
         raise SystemExit("Specify either --csv <file.csv> or --fetch-api")
