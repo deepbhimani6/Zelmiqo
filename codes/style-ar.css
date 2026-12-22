@@ -18,6 +18,11 @@ header .desktop-search-wrapper {
 .products-filter .select-group > * select.form-control {
   right: 0 !important;
 }
+
+.scroll-top {
+  right: 10px;
+  left: auto;
+}
 /* End Only For Arabic */
 
 /* --------------------------------------------------------------------------------------------- */
