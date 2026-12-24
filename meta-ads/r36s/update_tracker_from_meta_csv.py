@@ -71,20 +71,6 @@ def parse_num(v) -> float:
         return 0.0
 
 
-def get_cell_num(root: ET.Element, cell_ref: str) -> float:
-    """Read numeric value from an existing cell in worksheet XML."""
-    for c in root.findall(f".//{{{NS}}}sheetData/{{{NS}}}row/{{{NS}}}c"):
-        if c.attrib.get("r") == cell_ref:
-            v_el = c.find(f"{{{NS}}}v")
-            if v_el is not None and v_el.text is not None:
-                return parse_num(v_el.text)
-            t_el = c.find(f"{{{NS}}}is/{{{NS}}}t")
-            if t_el is not None and t_el.text is not None:
-                return parse_num(t_el.text)
-            return 0.0
-    return 0.0
-
-
 def set_cell_value(root: ET.Element, cell_ref: str, value) -> None:
     """Update an existing cell's value while keeping its style attribute intact."""
     for c in root.findall(f".//{{{NS}}}sheetData/{{{NS}}}row/{{{NS}}}c"):
@@ -114,32 +100,26 @@ def pick_col(row: dict, candidates: list[str]) -> str:
     return ""
 
 
-def load_csv_records(csv_path: str, xlsx_path: Optional[str] = None) -> dict:
+def load_csv_records(csv_path: str) -> dict:
     """
     Parse Meta Ads Manager exported CSV into:
       - daily_campaign[day_idx]
       - daily_adset[day_idx]
       - daily_ads[(day_idx, ad_name)]
-
-    Supports both:
-      1) Per-day exports ("Day" column or Reporting starts == Reporting ends)
-      2) Cumulative campaign summary exports (no "Day" column, Reporting ends in campaign window)
     """
     daily_campaign: dict[int, dict] = {}
     daily_adset: dict[int, dict] = {}
     daily_ads: dict[tuple[int, str], dict] = {}
-    cumulative_rows: list[tuple[int, dict, str, str]] = []
 
     with open(csv_path, "r", encoding="utf-8-sig") as f:
         reader = csv.DictReader(f)
         for row in reader:
-            campaign_name = pick_col(row, ["Campaign name", "Campaign"]).strip()
-            if campaign_name and "r36s" not in campaign_name.lower():
+            dt = parse_date(pick_col(row, ["Day", "Reporting starts", "Date"]))
+            if not dt:
                 continue
-
-            day_col = pick_col(row, ["Day", "Date"])
-            start_dt = parse_date(day_col or pick_col(row, ["Reporting starts"]))
-            end_dt = parse_date(pick_col(row, ["Reporting ends"]))
+            day_idx = (dt - START_DATE).days + 1
+            if not (1 <= day_idx <= 14):
+                continue
 
             ad_name = pick_col(row, ["Ad name", "Ad"]).strip()
             adset_name = pick_col(row, ["Ad set name", "Ad Set"]).strip()
@@ -156,66 +136,20 @@ def load_csv_records(csv_path: str, xlsx_path: Optional[str] = None) -> dict:
                 "value": parse_num(pick_col(row, ["Purchases conversion value", "Website purchase conversion value", "Purchase Value (SAR)"])),
             }
 
-            is_single_day = bool(day_col) or (start_dt is not None and (end_dt is None or start_dt == end_dt))
-            if is_single_day and start_dt:
-                day_idx = (start_dt - START_DATE).days + 1
-                if not (1 <= day_idx <= 14):
-                    continue
-                if ad_name:
-                    daily_ads[(day_idx, ad_name)] = metrics
-                    for target in (daily_campaign, daily_adset):
-                        cur = target.setdefault(day_idx, {k: 0 for k in metrics})
-                        for k, v in metrics.items():
-                            cur[k] += v
-                elif adset_name:
-                    daily_adset[day_idx] = metrics
-                    cur = daily_campaign.setdefault(day_idx, {k: 0 for k in metrics})
+            if ad_name:
+                daily_ads[(day_idx, ad_name)] = metrics
+                # Aggregate into campaign & ad set totals for that day
+                for target in (daily_campaign, daily_adset):
+                    cur = target.setdefault(day_idx, {k: 0 for k in metrics})
                     for k, v in metrics.items():
                         cur[k] += v
-                else:
-                    daily_campaign[day_idx] = metrics
-                    daily_adset[day_idx] = metrics
-            elif end_dt:
-                end_idx = (end_dt - START_DATE).days + 1
-                if 1 <= end_idx <= 14:
-                    cumulative_rows.append((end_idx, metrics, adset_name, ad_name))
-
-    if not daily_campaign and cumulative_rows and xlsx_path and os.path.exists(xlsx_path):
-        with zipfile.ZipFile(xlsx_path, "r") as zin:
-            s2 = ET.fromstring(zin.read("xl/worksheets/sheet2.xml"))
-        for end_idx, tot, adset_name, ad_name in cumulative_rows:
-            prior = {k: 0.0 for k in tot}
-            col_map = {
-                "spend": "E",
-                "impr": "F",
-                "reach": "G",
-                "clicks": "I",
-                "lpv": "L",
-                "atc": "M",
-                "ic": "N",
-                "purchases": "O",
-                "value": "P",
-            }
-            for prev_day in range(1, end_idx):
-                r = 4 + prev_day
-                for metric, col in col_map.items():
-                    prior[metric] += get_cell_num(s2, f"{col}{r}")
-
-            delta = {
-                "spend": max(0.0, round(tot["spend"] - prior["spend"], 2)),
-                "impr": max(0, int(tot["impr"] - prior["impr"])),
-                "reach": max(0, int(tot["reach"] - prior["reach"])),
-                "clicks": max(0, int(tot["clicks"] - prior["clicks"])),
-                "lpv": max(0, int(tot["lpv"] - prior["lpv"])),
-                "atc": max(0, int(tot["atc"] - prior["atc"])),
-                "ic": max(0, int(tot["ic"] - prior["ic"])),
-                "purchases": max(0, int(tot["purchases"] - prior["purchases"])),
-                "value": max(0.0, round(tot["value"] - prior["value"], 2)),
-            }
-            daily_campaign[end_idx] = delta
-            daily_adset[end_idx] = delta
-            if ad_name:
-                daily_ads[(end_idx, ad_name)] = delta
+            elif adset_name:
+                daily_adset[day_idx] = metrics
+                cur = daily_campaign.setdefault(day_idx, {k: 0 for k in metrics})
+                for k, v in metrics.items():
+                    cur[k] += v
+            else:
+                daily_campaign[day_idx] = metrics
 
     return {"campaign": daily_campaign, "adset": daily_adset, "ads": daily_ads}
 
@@ -348,7 +282,7 @@ def main():
     args = parser.parse_args()
 
     if args.csv:
-        records = load_csv_records(args.csv, args.xlsx)
+        records = load_csv_records(args.csv)
     elif args.fetch_api:
         load_private_env()
         token = os.environ.get("META_ACCESS_TOKEN", "").strip()
