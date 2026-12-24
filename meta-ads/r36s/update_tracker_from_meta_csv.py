@@ -114,15 +114,20 @@ def load_csv_records(csv_path: str) -> dict:
     with open(csv_path, "r", encoding="utf-8-sig") as f:
         reader = csv.DictReader(f)
         for row in reader:
-            dt = parse_date(pick_col(row, ["Day", "Reporting starts", "Date"]))
+            dt = parse_date(pick_col(row, ["Day", "Date", "Reporting ends", "Reporting starts"]))
             if not dt:
                 continue
             day_idx = (dt - START_DATE).days + 1
             if not (1 <= day_idx <= 14):
                 continue
 
+            campaign_name = pick_col(row, ["Campaign name", "Campaign"]).strip()
             ad_name = pick_col(row, ["Ad name", "Ad"]).strip()
             adset_name = pick_col(row, ["Ad set name", "Ad Set"]).strip()
+
+            combined_names = " ".join((campaign_name, adset_name, ad_name)).lower()
+            if combined_names.strip() and "r36s" not in combined_names:
+                continue
 
             metrics = {
                 "spend": parse_num(pick_col(row, ["Amount spent (INR)", "Amount spent", "Spend (INR)", "Spend"])),
@@ -138,7 +143,6 @@ def load_csv_records(csv_path: str) -> dict:
 
             if ad_name:
                 daily_ads[(day_idx, ad_name)] = metrics
-                # Aggregate into campaign & ad set totals for that day
                 for target in (daily_campaign, daily_adset):
                     cur = target.setdefault(day_idx, {k: 0 for k in metrics})
                     for k, v in metrics.items():
@@ -148,8 +152,9 @@ def load_csv_records(csv_path: str) -> dict:
                 cur = daily_campaign.setdefault(day_idx, {k: 0 for k in metrics})
                 for k, v in metrics.items():
                     cur[k] += v
-            else:
+            elif campaign_name:
                 daily_campaign[day_idx] = metrics
+                daily_adset[day_idx] = metrics
 
     return {"campaign": daily_campaign, "adset": daily_adset, "ads": daily_ads}
 
